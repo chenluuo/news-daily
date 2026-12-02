@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-02T08:49:57.923948+00:00",
+  "updated": "2026-12-02T08:56:54.269651+00:00",
   "timezone": "Asia/Shanghai",
   "archive_date": "2026-12-02",
   "window_hours": 24,
-  "window_start": "2026-12-01T08:49:57.923948+00:00",
+  "window_start": "2026-12-01T08:56:54.269651+00:00",
   "sources": {
     "reuters": {
       "name": "Reuters",
       "name_cn": "路透社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
       "count": 15,
       "articles": [
         {
@@ -110,7 +110,7 @@
       "name_cn": "彭博社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
       "count": 15,
       "articles": [
         {
@@ -210,9 +210,15 @@
       "name_cn": "华尔街日报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
-      "count": 18,
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "count": 21,
       "articles": [
+        {
+          "title": "Japanese Yen’s Slide Raises Intervention Risk - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5",
+          "published": "Wed, 02 Dec 2026 08:48:45 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5\" target=\"_blank\">Japanese Yen’s Slide Raises Intervention Risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
         {
           "title": "Inside the Luxury Senior Community Where Everyone Lives Like Royals - WSJ",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91TmtrUXNVYTQ0X1BpSy1tVThNam9RbkxlNThiY2M5UVY5QWZ5VmszSUdaUE1MQ0xENjVMLUx2ZGxsc0ZXVWpEb2t5R2pkWlZLTFRxN1NtUDUwTUJ1SVlyYWtHZ05IQks4cmJpUVhB?oc=5",
@@ -224,6 +230,12 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjNzTzlWV25QcGRHdVFYc3FVX2p1bG9yb2dPRzZpbmFTSFpEaEJkZk5Nd1ZTZVdfcnBab1RIb182c1JpT3c0eXNFbFlHMHM5V1dSTEE5TjBuVUl6NnJxVms4Y1VKaFh3UWlWNGVHbDJXdEhIM2trV1hjYkZwYWk4ZHJnQWVUbFpncTFwQnhZTU9MYlVhc2w4YkFUUFFpQ014WTBMZmhfUER6WHM?oc=5",
           "published": "Wed, 02 Dec 2026 08:22:11 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjNzTzlWV25QcGRHdVFYc3FVX2p1bG9yb2dPRzZpbmFTSFpEaEJkZk5Nd1ZTZVdfcnBab1RIb182c1JpT3c0eXNFbFlHMHM5V1dSTEE5TjBuVUl6NnJxVms4Y1VKaFh3UWlWNGVHbDJXdEhIM2trV1hjYkZwYWk4ZHJnQWVUbFpncTFwQnhZTU9MYlVhc2w4YkFUUFFpQ014WTBMZmhfUER6WHM?oc=5\" target=\"_blank\">Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
+          "title": "Opinion | This Is How Much Voters Hate Inflation - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXhuZFNpYXJiandtMkQwRUdwVHh1Sng3NjB1MlZXRWE1dzZwa1A0Rm9wVVBRQ3Z6MjVQUVFNV3RfUzVORXVsb0pfbndPYngzbTNvdHVCTVNNa0xoMDdjalNwX250YnljQWpDQmN1Mzh4UTdVbk1qd25qNGhidEd0ZQ?oc=5",
+          "published": "Wed, 02 Dec 2026 08:03:58 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXhuZFNpYXJiandtMkQwRUdwVHh1Sng3NjB1MlZXRWE1dzZwa1A0Rm9wVVBRQ3Z6MjVQUVFNV3RfUzVORXVsb0pfbndPYngzbTNvdHVCTVNNa0xoMDdjalNwX250YnljQWpDQmN1Mzh4UTdVbk1qd25qNGhidEd0ZQ?oc=5\" target=\"_blank\">Opinion | This Is How Much Voters Hate Inflation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
           "title": "Opinion | U.S. Firms in China, Watch Out - WSJ",
@@ -256,6 +268,12 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHJ0QUJ5VWplMXhVS1FodXBoRXRwYk1OemZMTW5tYllZQTdSTDRGeXQwOTVwQU5ucmVadGZSLWFfZ1lJTk9famxmbm52U0VmWklJczVIMU1XUTVGUGxwd3ZCOS01SkdjU0g4S2NZeXRRaGpvRXp6WXlOSHh6UWxqRDhqSUV6STkxYUdaMXVRWE9RQQ?oc=5\" target=\"_blank\">Asian Equities Off Their Highs After Nvidia CEO’s Testimony</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
+          "title": "Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0NCU19EbDZ0VERYb2V2WEpPb0VyTW9fd093alBESnNVWmtlVDZSbHV6S1FsOHQ3MEx0Ykc2NzFXMmpBVFZFRllOcDVadG0tSWFHdFc1ejFBRHF3cnpJWVQtcWoxeVY5bmFIcFp5NTdrTEd2U3BCb3BEel9sbEc3T2JaenY2ZDM3WmdIeTBQNGlLMEFrbV95dTY0RFNsRWRhTm8tQ2xCcGFEWVlVX1M0UUF6QQ?oc=5",
+          "published": "Wed, 02 Dec 2026 05:19:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0NCU19EbDZ0VERYb2V2WEpPb0VyTW9fd093alBESnNVWmtlVDZSbHV6S1FsOHQ3MEx0Ykc2NzFXMmpBVFZFRllOcDVadG0tSWFHdFc1ejFBRHF3cnpJWVQtcWoxeVY5bmFIcFp5NTdrTEd2U3BCb3BEel9sbEc3T2JaenY2ZDM3WmdIeTBQNGlLMEFrbV95dTY0RFNsRWRhTm8tQ2xCcGFEWVlVX1M0UUF6QQ?oc=5\" target=\"_blank\">Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
           "title": "Russian Experts Are Helping Iran With ICBM Technologies - WSJ",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUdJOHhLYlFwUkhkYXJPbUhWb2hvQU5Pb0Qtc2VoeEU1VGNwLXlWWmlqOGhIZkRGX0FYTkp3SmdiWDA2eldwblBVWHhPbGREb3duU29yMEhlUTE0QXF0Y3NMT29OQXFha0tQSXdKNDlGN05rVFdMdzBPcWxucXN3aE9DVUpIZW5NSmhQOGdsSzhsNTkz?oc=5",
           "published": "Wed, 02 Dec 2026 05:00:00 GMT",
@@ -282,7 +300,7 @@
         {
           "title": "Gold Expected to Average $4,600 in 2027, UBS Says - WSJ",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2pLSGVldVZ1RFZ1aTB0TndMWVJKSkdGbnNycS12aWg2WE9qOUo3bWx0NUVxcVQ5SXdfQTQ3SEoxcjZGcTdjNXF6Rm5XSE1rd1oyVkZZd3RpZHUzdkNOV2ItWkxsY2NSZHRhOFZ1bUYtZS04RkJJbjh6UGllbXd6WG1GanFrNUMxSFRWQnlKVzdnRmhzSXVwTnVNUnZoUFpIRzRoMzF5WDNtd3cxUTRTSg?oc=5",
-          "published": "Wed, 02 Dec 2026 04:23:00 GMT",
+          "published": "Wed, 02 Dec 2026 04:24:37 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2pLSGVldVZ1RFZ1aTB0TndMWVJKSkdGbnNycS12aWg2WE9qOUo3bWx0NUVxcVQ5SXdfQTQ3SEoxcjZGcTdjNXF6Rm5XSE1rd1oyVkZZd3RpZHUzdkNOV2ItWkxsY2NSZHRhOFZ1bUYtZS04RkJJbjh6UGllbXd6WG1GanFrNUMxSFRWQnlKVzdnRmhzSXVwTnVNUnZoUFpIRzRoMzF5WDNtd3cxUTRTSg?oc=5\" target=\"_blank\">Gold Expected to Average $4,600 in 2027, UBS Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
@@ -328,8 +346,8 @@
       "name_cn": "金融时报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "count": 17,
       "articles": [
         {
           "title": "The six deals that shaped Warren Buffett’s career - Financial Times",
@@ -354,6 +372,18 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUFPbDJiQ3lxa0F1azFhQTdnazFnMmlsMFZ5UVZTY1RjNzlQM2hGVlVpSVF0OVAzTVo0clh1eWJ3a3hZVGN2YmdIUlpTc1JHUmpoYkNBN2gybDZKcW1xRUhqd0dFQndTdFRvNUJGRHZGS0dwZzNWN1Y0VXVfcDdHQ0VjbEpmYVBnWVVUd2ZMZFNMbVFM?oc=5",
           "published": "Wed, 02 Dec 2026 07:00:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNdUFPbDJiQ3lxa0F1azFhQTdnazFnMmlsMFZ5UVZTY1RjNzlQM2hGVlVpSVF0OVAzTVo0clh1eWJ3a3hZVGN2YmdIUlpTc1JHUmpoYkNBN2gybDZKcW1xRUhqd0dFQndTdFRvNUJGRHZGS0dwZzNWN1Y0VXVfcDdHQ0VjbEpmYVBnWVVUd2ZMZFNMbVFM?oc=5\" target=\"_blank\">Robeco UCITS ICAV - Net Asset Value(s) – Company Announcement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+        },
+        {
+          "title": "BlackRock Smaller Companies Trust Plc - Total Voting Rights - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXBpU0xWcGtDaTlTMExwNHBrNVVvVTBRcmpNZFpvOGtjUnM4eVNiNi1ORUJmaENvalhXRFl2UDJMTkROb3RNVXVLNnRqVEpfSGR0TkctVV91RThiZXB3Z3pIcDF6aXBqdUdRUi11UU82NDB2Zm1BcmtvSWcyTG9pOThXbVNnOUEwVVA3NHc0cFFQcy1R?oc=5",
+          "published": "Wed, 02 Dec 2026 07:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNSXBpU0xWcGtDaTlTMExwNHBrNVVvVTBRcmpNZFpvOGtjUnM4eVNiNi1ORUJmaENvalhXRFl2UDJMTkROb3RNVXVLNnRqVEpfSGR0TkctVV91RThiZXB3Z3pIcDF6aXBqdUdRUi11UU82NDB2Zm1BcmtvSWcyTG9pOThXbVNnOUEwVVA3NHc0cFFQcy1R?oc=5\" target=\"_blank\">BlackRock Smaller Companies Trust Plc - Total Voting Rights</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+        },
+        {
+          "title": "ARK Invest UCITS ICAV - Net Asset Value(s) – Company Announcement - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdW1WbFNEMzV4d0FuQ1p1NXdjcGJzNEd5enZTeG52RW9FUGNsWTlJRGpZLWJPSndZRkdSaWlWRnEtWkgtQkg2QlJLLVRnbHppVHFydHE2dXN5VE9FVm5KbDRWdTcyQXF3NHNOc3d4MWx5REkwaW82VkRyVHlPTzd3cDUyVXlFU0pXOFZUZU5hYnVqWHJD?oc=5",
+          "published": "Wed, 02 Dec 2026 07:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOdW1WbFNEMzV4d0FuQ1p1NXdjcGJzNEd5enZTeG52RW9FUGNsWTlJRGpZLWJPSndZRkdSaWlWRnEtWkgtQkg2QlJLLVRnbHppVHFydHE2dXN5VE9FVm5KbDRWdTcyQXF3NHNOc3d4MWx5REkwaW82VkRyVHlPTzd3cDUyVXlFU0pXOFZUZU5hYnVqWHJD?oc=5\" target=\"_blank\">ARK Invest UCITS ICAV - Net Asset Value(s) – Company Announcement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
           "title": "FTAV’s further reading - Financial Times",
@@ -428,8 +458,8 @@
       "name_cn": "CNBC",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "count": 16,
       "articles": [
         {
           "title": "Warren Buffett's big Japan bet: The legacy of a winning investment strategy - CNBC",
@@ -520,6 +550,12 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXJJNWlteXRJS293M1lCcWdYTm1xS3pUWlZySV93Nm5LeXN5RlBwRmd6MFlkZ2dYbXlxbnBMUWt3eng2d05tREV4QzlVbmhpanZ4V296XzBxNG5BNWd3Z2VReFVwWlZCMEE3clNlR0xmcjdYdzhURU1Ec2hZc1V2OWpNTlFOaWl5WDVyQ2ZLRWlTUTVVMkZ5M2VnQ1ZRTTBiY1ZoZ1pyaC03el9HbFQ4cDJSWHhLa0F3YmEwS0dxNDN3YzU1V1FZ?oc=5",
           "published": "Tue, 01 Dec 2026 23:53:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXJJNWlteXRJS293M1lCcWdYTm1xS3pUWlZySV93Nm5LeXN5RlBwRmd6MFlkZ2dYbXlxbnBMUWt3eng2d05tREV4QzlVbmhpanZ4V296XzBxNG5BNWd3Z2VReFVwWlZCMEE3clNlR0xmcjdYdzhURU1Ec2hZc1V2OWpNTlFOaWl5WDVyQ2ZLRWlTUTVVMkZ5M2VnQ1ZRTTBiY1ZoZ1pyaC03el9HbFQ4cDJSWHhLa0F3YmEwS0dxNDN3YzU1V1FZ?oc=5\" target=\"_blank\">Warren Buffett 'was always there for the little investor,' says Allianz' Mohamed El-Erian</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
+        },
+        {
+          "title": "Warren Buffett was a 'brilliant teacher,' says Ariel Investments' John Rogers - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnVadmxPOXBQMEN6ZWcwWnN1aDNUUThxRVZBbGpCME5GMkRIX0NLMjhjTk5JZ2VtalVwUVVnMmoycHlDc0tFRzZvRUVWaXRKM1lKaDU0QW8yZVdFTS1PNG5Icm1tZW01V3RsYS10TDlpdDNuaUY0ZmNGeFNGekZqZ1FqWk5OeTNNbUUtQ0FBbHUwSW5rZGVQY2otQzFPLU5vbG9sU0lKdHNlM2Zma0E2RGdpZGphMDQ?oc=5",
+          "published": "Tue, 01 Dec 2026 23:41:46 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnVadmxPOXBQMEN6ZWcwWnN1aDNUUThxRVZBbGpCME5GMkRIX0NLMjhjTk5JZ2VtalVwUVVnMmoycHlDc0tFRzZvRUVWaXRKM1lKaDU0QW8yZVdFTS1PNG5Icm1tZW01V3RsYS10TDlpdDNuaUY0ZmNGeFNGekZqZ1FqWk5OeTNNbUUtQ0FBbHUwSW5rZGVQY2otQzFPLU5vbG9sU0lKdHNlM2Zma0E2RGdpZGphMDQ?oc=5\" target=\"_blank\">Warren Buffett was a 'brilliant teacher,' says Ariel Investments' John Rogers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>"
         }
       ]
     },
@@ -528,8 +564,8 @@
       "name_cn": "南华早报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "count": 16,
       "articles": [
         {
           "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips - South China Morning Post",
@@ -604,6 +640,12 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNVklJZE5ybm1uaUpWdWxmNG5uaUI1NmltUWFxZW1uWTVJM05WVXJaZHpQbFZGMGJzZERwVUlKTTRtZXRtN1RtMGtjdzZxMzdycV9mNDhHZFVtWVlBdktBODFpRUVtMUNUSzBfOVhfMnNBOTRyVi1TdjkxejlYSnB1RmhRMllCTXI2cnRueVRqTXVBYTBaWFkxcEs3ZTBoWU94QXg0T2tJb0E2cml4RDBPdXdya1NBMW9rd0HSAboBQVVfeXFMTVpHRjdWQ21HZWN5N2FzY1FiNncxbXVYOWotemJoUDFtT3lSU003YV9IXzlQOTNqZ0dZdElqTHZUZ2E4bmlfS1ZLTklTaXV5ZW55U0RkUXZPbDVySk5tZ1NMbHRiajQzNlpGRFZSdkRJeWFiN3JZd2g0SDVtSEtRYkFhUFA0VzhFOXNlVDJ2ajB6OEVvdWdUTk1ld09OMFRDMjRsVFZNMG43c1lDclNUX0p2SXhtLWYzZTB3?oc=5\" target=\"_blank\">Activists convicted in UK over custard attack on Crown Jewels display</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
         },
         {
+          "title": "As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2xES0JZSXl0VjZvYnJrWEJneElpM25kQUxPSDBFQmpMWDJRc3lkZVMydDYwZGhZWE1XWmVsTVY5LWpjNFFJQXhJQ3M4cVB1RzhJb0ZuaGs0WGQ3SlpWTGtYM3plcGxNenJnMTlIUzNNMXBDeDlpV2xJVnluS0hyMzlvTVBFeFpNMFBLbWFGTHRacFYtOVFJZjZPaHFINnZDVGMtYVdYbEpBSlQ5V252T1ZERWtOdXpfajZsNFNoQ1ZhZWVBVF9nczhMeGN0Z9IBzgFBVV95cUxQSThrb3U0SEgwWE41QWFSVGM0YUVnZlZScENIalllMWlHYWRXZS1wT0RyTjhBdXZWUFh6Sm9ZNXp4T0hmVXNjcXNwTUJpZ21mcGYxX2tvNlhQNkE4ZFNoY2JoLThUSTE0U2JJUmUtQXV3VG9PZGtMNkNxZjNram05M1ZxMlFoUGg0WE1iYnJXalNJTGRBdVl4VU5FMkJKNVJtSUcyV0prRl96YVltc1dFZXV4Uk8zM1c4dmJiVmVzWDF1aGhKdFdSdmRIcjJVZw?oc=5",
+          "published": "Wed, 02 Dec 2026 06:00:13 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNb2xES0JZSXl0VjZvYnJrWEJneElpM25kQUxPSDBFQmpMWDJRc3lkZVMydDYwZGhZWE1XWmVsTVY5LWpjNFFJQXhJQ3M4cVB1RzhJb0ZuaGs0WGQ3SlpWTGtYM3plcGxNenJnMTlIUzNNMXBDeDlpV2xJVnluS0hyMzlvTVBFeFpNMFBLbWFGTHRacFYtOVFJZjZPaHFINnZDVGMtYVdYbEpBSlQ5V252T1ZERWtOdXpfajZsNFNoQ1ZhZWVBVF9nczhMeGN0Z9IBzgFBVV95cUxQSThrb3U0SEgwWE41QWFSVGM0YUVnZlZScENIalllMWlHYWRXZS1wT0RyTjhBdXZWUFh6Sm9ZNXp4T0hmVXNjcXNwTUJpZ21mcGYxX2tvNlhQNkE4ZFNoY2JoLThUSTE0U2JJUmUtQXV3VG9PZGtMNkNxZjNram05M1ZxMlFoUGg0WE1iYnJXalNJTGRBdVl4VU5FMkJKNVJtSUcyV0prRl96YVltc1dFZXV4Uk8zM1c4dmJiVmVzWDF1aGhKdFdSdmRIcjJVZw?oc=5\" target=\"_blank\">As customers become biotech rivals, Hong Kong-listed Insilico revamps strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>"
+        },
+        {
           "title": "Hong Kong police arrest man over hidden card reader on HSBC cash machine - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYldNMjhWWTljSWVMaFJqXzhXM2xXMnJwclRIQi04MUc1c1BZeGFkUXg2Ul9OTFoxeW1uYzVpMm1RWVpIaUx0WEN2eFF6V0REX1VMUmtZMmVTbzNKTl9TaV81Y3dtMXllRURDTUV6WHFNLXdmWUhmdHFzaFVrLWJSM3o1c3dZeFJ3c055bGJKQXVxTm44NkJqSTlmVkEtbDctaURKU01lUmRxQVZPSHdQMDkwWFU0TXRHUFhKMlIyMzhjc2NCTVljY09rbDBOYnh40gHQAUFVX3lxTE5iV00yOFZZOWNJZUxoUmpfOFczbFcycnByVEhCLTgxRzVzUFl4YWRReDZSX05MWjF5bW5jNWkybVFZWkhpTHRYQ3Z4UXpXRERfVUxSa1kyZVNvM0pOX1NpXzVjd20xeWVFRENNRXpYcU0td2ZZSGZ0cXNoVWstYlIzejVzd1l4UndzTnlsYkpBdXFObjg2QmpJOWZWQS1sNy1pREpTTWVSZHFBVk9Id1AwOTBYVTRNdEdQWEoyUjIzOGNzY0JNWWNjT2tsME5ieHg?oc=5",
           "published": "Wed, 02 Dec 2026 05:45:54 GMT",
@@ -628,8 +670,8 @@
       "name_cn": "MarketWatch",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "count": 19,
       "articles": [
         {
           "title": "Investing News - Investment Articles - Investing Research - MarketWatch",
@@ -720,6 +762,30 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYl9udlRiWVRDTGcxMFVKclYxSVpqcVBzZWdBVkg4UFpvdkJKUWN2bXExNE1VTU4wT2JGa0pTYW1ibGgyOVRfQjJwcXQ1aUdfWG9fcno3WGdoV2o5WkhVQmFlalE5LUk1bVFDOF8zWlZRLVdIQnRqcGphZVRPTDdTc0tneUhXX3ZMeURxU2ZWNjZud1IzVExXdGVBamZWU193TDRmZlkyOFFqUHRQZzExMWxzMWZ0eG9VUHN5alFGcw?oc=5",
           "published": "Tue, 01 Dec 2026 23:21:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPYl9udlRiWVRDTGcxMFVKclYxSVpqcVBzZWdBVkg4UFpvdkJKUWN2bXExNE1VTU4wT2JGa0pTYW1ibGgyOVRfQjJwcXQ1aUdfWG9fcno3WGdoV2o5WkhVQmFlalE5LUk1bVFDOF8zWlZRLVdIQnRqcGphZVRPTDdTc0tneUhXX3ZMeURxU2ZWNjZud1IzVExXdGVBamZWU193TDRmZlkyOFFqUHRQZzExMWxzMWZ0eG9VUHN5alFGcw?oc=5\" target=\"_blank\">EIG's MidOcean Acquires 13.05% Interest in Australia's Santos -- Update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
+        },
+        {
+          "title": "Zoom Communications Inc. stock rises Tuesday, outperforms market - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT1ZUUTc5ajhIODJlY09ETXBsWllFS2dkYUlnbEx4YUlEUkRnRmlfTGl3VmRqbUdxVWtVWDRnSXZHYXpNOFpQb1AwM2ZQejAxQjhYY1NQRk1za0d1RDFDbmNTVEpkNkZJX2JESFo1eFdyYmFOdE13ZElidDdEa3JfdnN6ZzZ3eThPNzRLSlF0OUhGTVpUVzg3VndRQmhtcUFsMEJIYXZTZjI0cDNLdmthaXI4S0VObHZET0p1TzdyNDhvdWJicVEtSDNJcWxWUjNoWmxXVnFyVQ?oc=5",
+          "published": "Tue, 01 Dec 2026 22:33:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT1ZUUTc5ajhIODJlY09ETXBsWllFS2dkYUlnbEx4YUlEUkRnRmlfTGl3VmRqbUdxVWtVWDRnSXZHYXpNOFpQb1AwM2ZQejAxQjhYY1NQRk1za0d1RDFDbmNTVEpkNkZJX2JESFo1eFdyYmFOdE13ZElidDdEa3JfdnN6ZzZ3eThPNzRLSlF0OUhGTVpUVzg3VndRQmhtcUFsMEJIYXZTZjI0cDNLdmthaXI4S0VObHZET0p1TzdyNDhvdWJicVEtSDNJcWxWUjNoWmxXVnFyVQ?oc=5\" target=\"_blank\">Zoom Communications Inc. stock rises Tuesday, outperforms market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
+        },
+        {
+          "title": "NIO Inc. ADR falls Tuesday, underperforms market - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWURsSTk3bFFNV1R4UndXczZ4bUl2Y3kzRWJHeTNpQTdUdGF3Q3luTGNvTkZ2Y2JQOWlQZ1IwZng5dXhkcUI3dXFKVVlhNlhpbGFvVVZHQVloNkEwUjRzQTg0Tlo1eFNNeUdsX1VGaWdvQTc2SUFyX2hyckxzb0o4UXFaQk05TFNJQjVaNXJBWm9zVUhqUHYyR1h4WWFfV3R6ZGd1R1ltTkY1SHdQQ0pVbXhqcFFWRXcxVnU3QzdhS1d2QQ?oc=5",
+          "published": "Tue, 01 Dec 2026 22:29:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWURsSTk3bFFNV1R4UndXczZ4bUl2Y3kzRWJHeTNpQTdUdGF3Q3luTGNvTkZ2Y2JQOWlQZ1IwZng5dXhkcUI3dXFKVVlhNlhpbGFvVVZHQVloNkEwUjRzQTg0Tlo1eFNNeUdsX1VGaWdvQTc2SUFyX2hyckxzb0o4UXFaQk05TFNJQjVaNXJBWm9zVUhqUHYyR1h4WWFfV3R6ZGd1R1ltTkY1SHdQQ0pVbXhqcFFWRXcxVnU3QzdhS1d2QQ?oc=5\" target=\"_blank\">NIO Inc. ADR falls Tuesday, underperforms market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
+        },
+        {
+          "title": "Molina Healthcare Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMlZFRlBnZDBfY2UtbnB6aWRlUlpLV3BSOE1GUkY3LXdTT1Nwa1dqYmZSa3J0cjVIS29zR3RWZE1od1lRY3pVSjJ5RndEWkQwazlEcW5TdVpvNm9hQmstWWJsRmRmLWRKUHVtMjNjbkFHT3BUZzNCVm1nMV9vZ1FUYklUeWwzVjZ5YnE2S3BZaWdOS1RmWlFzb2lRNkVvSWcybng1bk42U1BDRGZnbWw1T2Q3enl2N05TSVV0OEU1R1dRaGJyQlJRLUx1VnFQMUVvSEN5eEVJVmxFVHUxd05kTDMtYU1zcnpRMXVDSQ?oc=5",
+          "published": "Tue, 01 Dec 2026 22:28:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMlZFRlBnZDBfY2UtbnB6aWRlUlpLV3BSOE1GUkY3LXdTT1Nwa1dqYmZSa3J0cjVIS29zR3RWZE1od1lRY3pVSjJ5RndEWkQwazlEcW5TdVpvNm9hQmstWWJsRmRmLWRKUHVtMjNjbkFHT3BUZzNCVm1nMV9vZ1FUYklUeWwzVjZ5YnE2S3BZaWdOS1RmWlFzb2lRNkVvSWcybng1bk42U1BDRGZnbWw1T2Q3enl2N05TSVV0OEU1R1dRaGJyQlJRLUx1VnFQMUVvSEN5eEVJVmxFVHUxd05kTDMtYU1zcnpRMXVDSQ?oc=5\" target=\"_blank\">Molina Healthcare Inc. stock underperforms Tuesday when compared to competitors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
+        },
+        {
+          "title": "Cronos Group Inc. stock rises Tuesday, outperforms market - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDBSYi0yaFZHWjhxZU9vdHRkRmpJR0VkelFyNGxqaDk5eURDdzFNN2FhY01CSWtlelYzci1ON2w5VGZHbklBcHF2TklUVkh5ODdscHdhODBrYW5tR01sT1cydTFsY1RBZDRwQ1VoV3VQbWlMaWlqMmY5ZmxsNFB6NUIzTmlLNGZLaHA5S3JtRkstLWx3X3pHVTd1OGtrZnpMZjNWMmE3XzhCOElkcUZDdVowQ0FHYzRJZnlMMVpwZVFzSENTQnR5ZER3Uzlldw?oc=5",
+          "published": "Tue, 01 Dec 2026 22:22:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDBSYi0yaFZHWjhxZU9vdHRkRmpJR0VkelFyNGxqaDk5eURDdzFNN2FhY01CSWtlelYzci1ON2w5VGZHbklBcHF2TklUVkh5ODdscHdhODBrYW5tR01sT1cydTFsY1RBZDRwQ1VoV3VQbWlMaWlqMmY5ZmxsNFB6NUIzTmlLNGZLaHA5S3JtRkstLWx3X3pHVTd1OGtrZnpMZjNWMmE3XzhCOElkcUZDdVowQ0FHYzRJZnlMMVpwZVFzSENTQnR5ZER3Uzlldw?oc=5\" target=\"_blank\">Cronos Group Inc. stock rises Tuesday, outperforms market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
         }
       ]
     },
@@ -728,8 +794,8 @@
       "name_cn": "雅虎财经",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:49:57.923948+00:00",
-      "count": 20,
+      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "count": 21,
       "articles": [
         {
           "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters - Yahoo Finance",
@@ -778,6 +844,12 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUVDRW9ROGFxVnBxWVg2bHJIc096TmVyVjhxYjEwVmQwRTNicy0xNWdVQUg4RXhxbEZZOHVhd1pMTkZ2LXVsV2szN2RxNlFDVVRBTmU2WmhuYlRpLXlBYkg2OWtqZmgyVkNHZllSZVZEZUh6aGJjb213X0RNMk5zTms2WEp4bnQ1cGh4UHMyLXhfZGlWekJDWlZkdkVvbGc?oc=5",
           "published": "Wed, 02 Dec 2026 01:15:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUVDRW9ROGFxVnBxWVg2bHJIc096TmVyVjhxYjEwVmQwRTNicy0xNWdVQUg4RXhxbEZZOHVhd1pMTkZ2LXVsV2szN2RxNlFDVVRBTmU2WmhuYlRpLXlBYkg2OWtqZmgyVkNHZllSZVZEZUh6aGJjb213X0RNMk5zTms2WEp4bnQ1cGh4UHMyLXhfZGlWekJDWlZkdkVvbGc?oc=5\" target=\"_blank\">Berkshire Hathaway (BRK.A) Names Greg Abel CEO After Warren Buffett Dies At 96</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
+        },
+        {
+          "title": "Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTN1X1gzZk5ibDVrX3BNWEtuaEpWaFBBWnNkTE5DLWpPd2pKR3k5ZjVNWjFzOWpqcm0yOGxnUTBIZklYSXdIRldnbjZZdkhFalJWSDFGWHB2WDREaW1kT2xtdERJTThxcFhXOVIyMHhiRlIwekhSSk1pOHNzX3VtcE4wYzdoUVJ2MnVpUGtYUUlucFJt?oc=5",
+          "published": "Wed, 02 Dec 2026 01:11:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNWTN1X1gzZk5ibDVrX3BNWEtuaEpWaFBBWnNkTE5DLWpPd2pKR3k5ZjVNWjFzOWpqcm0yOGxnUTBIZklYSXdIRldnbjZZdkhFalJWSDFGWHB2WDREaW1kT2xtdERJTThxcFhXOVIyMHhiRlIwekhSSk1pOHNzX3VtcE4wYzdoUVJ2MnVpUGtYUUlucFJt?oc=5\" target=\"_blank\">Micron (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         },
         {
           "title": "Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade? - Yahoo Finance",
