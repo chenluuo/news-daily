@@ -5,10 +5,21 @@ on:
     # 每天 UTC 0:00 和 12:00 运行（北京时间 8:00 和 20:00）
     - cron: '0 0,12 * * *'
   workflow_dispatch:  # 允许手动触发
+    inputs:
+      hours:
+        description: 新闻发布时间范围（小时，1–168）
+        default: '24'
+        required: true
+        type: string
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
 
 jobs:
   fetch-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     
@@ -22,16 +33,21 @@ jobs:
           python-version: '3.11'
 
       - name: 安装依赖
-        run: pip install feedparser
+        run: python -m pip install -r requirements.txt
+
+      - name: 检查时间过滤和日期归档
+        run: python -m unittest discover -s tests -v
 
       - name: 抓取新闻
-        run: python fetch_news.py
+        env:
+          NEWS_HOURS: ${{ inputs.hours || '24' }}
+        run: python fetch_news.py --hours "$NEWS_HOURS"
 
       - name: 提交更新
         run: |
           git config --global user.name "News Bot"
           git config --global user.email "news-bot@github.com"
-          git add news.json news.md
+          git add news.json news.md archive/
           if git diff --staged --quiet; then
             echo "没有新内容，跳过提交"
           else
