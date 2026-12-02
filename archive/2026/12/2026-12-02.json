@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-02T08:42:25.375441+00:00",
+  "updated": "2026-12-02T08:49:57.923948+00:00",
   "timezone": "Asia/Shanghai",
   "archive_date": "2026-12-02",
   "window_hours": 24,
-  "window_start": "2026-12-01T08:42:25.375441+00:00",
+  "window_start": "2026-12-01T08:49:57.923948+00:00",
   "sources": {
     "reuters": {
       "name": "Reuters",
       "name_cn": "路透社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
       "count": 15,
       "articles": [
         {
@@ -110,7 +110,7 @@
       "name_cn": "彭博社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
       "count": 15,
       "articles": [
         {
@@ -210,8 +210,8 @@
       "name_cn": "华尔街日报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
+      "count": 18,
       "articles": [
         {
           "title": "Inside the Luxury Senior Community Where Everyone Lives Like Royals - WSJ",
@@ -232,12 +232,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBMSGcycld6S0dWcXMwc0xGVnhZR25OM1hUbFpWdXZUQTNQQjBlZmh3WFRpU1pWdW11MVZabUdrai0zbHh6d1dRUXoydUkteTRSRU9kWllOWHAxN3ZQNm12OGZYTDVnd05FbFk2YzB4ZkRiWEU?oc=5\" target=\"_blank\">Opinion | U.S. Firms in China, Watch Out</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
-          "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
-          "published": "Wed, 02 Dec 2026 07:02:41 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5\" target=\"_blank\">Yen Crumbles Past 160, Putting Markets on Intervention Watch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
-        },
-        {
           "title": "A Handgun on His Hip, Colombia’s New President Turns Drug War Into Theater - WSJ",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGl5OUZtUUp6NzdlNjQwUWt2bVAtVFJVdGdYNTVfNFdoeHVGXzRiXzZIVTZheERsZkY3YlpmSTVyTlBWak1MbnhZT3duZ3NsQ3pkQ0MxbWlaTTR3S0Z4LUtQdW5ZTVZta0tXSlQzbnU1MWE4QmMtSjBEWVZPUFhkRjdoTndBem41UjhPWmlOVkd6U2JEWVl1VlBaek1mQnc?oc=5",
           "published": "Wed, 02 Dec 2026 06:01:10 GMT",
@@ -256,6 +250,12 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGhocDBPcnh5alJQUTkzNC1wRWJuOUFpUWQzeEt1XzBydTAyNmpfV2NrNHdvZDZHMTh2eWRIWjBWaVc1Zm9qMkN2cGtLNXhZU3FFMWdqZ1k2MW1haWdBdkQ0Tms1akZoUnpJVG9ZWndSTEdCYndTMFhpTF9XNkxDUA?oc=5\" target=\"_blank\">Xi Jinping Has Made His Government Afraid to Govern</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
+          "title": "Asian Equities Off Their Highs After Nvidia CEO’s Testimony - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHJ0QUJ5VWplMXhVS1FodXBoRXRwYk1OemZMTW5tYllZQTdSTDRGeXQwOTVwQU5ucmVadGZSLWFfZ1lJTk9famxmbm52U0VmWklJczVIMU1XUTVGUGxwd3ZCOS01SkdjU0g4S2NZeXRRaGpvRXp6WXlOSHh6UWxqRDhqSUV6STkxYUdaMXVRWE9RQQ?oc=5",
+          "published": "Wed, 02 Dec 2026 05:23:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQRHJ0QUJ5VWplMXhVS1FodXBoRXRwYk1OemZMTW5tYllZQTdSTDRGeXQwOTVwQU5ucmVadGZSLWFfZ1lJTk9famxmbm52U0VmWklJczVIMU1XUTVGUGxwd3ZCOS01SkdjU0g4S2NZeXRRaGpvRXp6WXlOSHh6UWxqRDhqSUV6STkxYUdaMXVRWE9RQQ?oc=5\" target=\"_blank\">Asian Equities Off Their Highs After Nvidia CEO’s Testimony</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
           "title": "Russian Experts Are Helping Iran With ICBM Technologies - WSJ",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUdJOHhLYlFwUkhkYXJPbUhWb2hvQU5Pb0Qtc2VoeEU1VGNwLXlWWmlqOGhIZkRGX0FYTkp3SmdiWDA2eldwblBVWHhPbGREb3duU29yMEhlUTE0QXF0Y3NMT29OQXFha0tQSXdKNDlGN05rVFdMdzBPcWxucXN3aE9DVUpIZW5NSmhQOGdsSzhsNTkz?oc=5",
           "published": "Wed, 02 Dec 2026 05:00:00 GMT",
@@ -266,6 +266,12 @@
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDlXQzNucDJKVE5RVGdndi1tUzlvLU9OU0plMGFoYkRzUlF1aEZJeTZ3V1VxWHkyUWp6UG1uaG1lMUFJaDN5NjFHcGVCb0RyTW03R1ZSblRNdjctQllMZ2tHUF9ta1JuYXl6V0ZDbk9VdmJzSFdzZ1ZkNkNocjJMVGVLQnhsdl9RNWlieGF2SzBaaEMxSWhxM3ZDNkxrdjBhUmdtbm9mN3U?oc=5",
           "published": "Wed, 02 Dec 2026 04:59:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDlXQzNucDJKVE5RVGdndi1tUzlvLU9OU0plMGFoYkRzUlF1aEZJeTZ3V1VxWHkyUWp6UG1uaG1lMUFJaDN5NjFHcGVCb0RyTW03R1ZSblRNdjctQllMZ2tHUF9ta1JuYXl6V0ZDbk9VdmJzSFdzZ1ZkNkNocjJMVGVLQnhsdl9RNWlieGF2SzBaaEMxSWhxM3ZDNkxrdjBhUmdtbm9mN3U?oc=5\" target=\"_blank\">Warren Buffett’s Advice for Living a Financially Savvy Life</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
+          "title": "Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5",
+          "published": "Wed, 02 Dec 2026 04:33:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPMEFaZi1VMmd4ZGZ4Q1NxWG8xY3Bxc3AzTE84bVktZzQyc1h2eEd6czlpaUY2ZEN4NVZyZ08td0xrd0ZUZVlPdTZiUUh0Y0dyMV8wYndTQi1zLUNENng5TG5LRGFuaUY3SHQ1T2NjUVR6M0h1LXVrTGhDSGp4U1NsNngyZEY2UURkM21rMjdGTmtNMnNEeGszcTFvbzVpaWtndm1FVmU4RQ?oc=5\" target=\"_blank\">Yen Crumbles Past 160, Putting Markets on Intervention Watch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         },
         {
           "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India - WSJ",
@@ -302,6 +308,18 @@
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkUwcDhMa0NodU40LUVBZmpUREM3WjBiYzJjQ21PR3ZRU18wTnlpbWdueGd5dENzVmotekRWTkhzN1hsNjdQQi1oYlhTYzVMek9mUlJVUGRxVDFJZ3JfMW9hVUV2UzVPZXBFdVc1SzF5am5PYl9hMlFGNGFCLWk3bWUyeVlXOWJSaGlfVmdWdlNtRVZnX0w5cTRqVHJnU3VYWFRF?oc=5",
           "published": "Wed, 02 Dec 2026 02:24:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxONkUwcDhMa0NodU40LUVBZmpUREM3WjBiYzJjQ21PR3ZRU18wTnlpbWdueGd5dENzVmotekRWTkhzN1hsNjdQQi1oYlhTYzVMek9mUlJVUGRxVDFJZ3JfMW9hVUV2UzVPZXBFdVc1SzF5am5PYl9hMlFGNGFCLWk3bWUyeVlXOWJSaGlfVmdWdlNtRVZnX0w5cTRqVHJnU3VYWFRF?oc=5\" target=\"_blank\">House Passes Bill Promising More Access to Epstein Files</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
+          "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5",
+          "published": "Wed, 02 Dec 2026 02:20:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2hmSGM0dDNNNDU4bUtTZjAzcTlNVFNTWGRaQUVrUlNNMXJoaGtOcjJnY0pJZnY1Q3YtM1drTHRQRjVMODU2XzAyUWpUS1F5X2lVRGpJOVVzV1kzSXFUbmVLN3VhZElGUjJJRV9VWE1WbnE5OXFpb09HenF1WVlVbmdaMml5OUlUXzZHN2pTOFhvaWpHR1NvbHhBdWJPZmRFNl85MVdNX3c5REVkS055QXMyUnAzWFN1VEpXcU9kWllQN204QlR6X3ZKYw?oc=5\" target=\"_blank\">Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
+        },
+        {
+          "title": "Australia’s Economic Growth More Sluggish Than Expected - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY20xRml2VG1CUktldzRRSzM3Ym0ycXFFYTNCaG0za0F0SDVpZk11b25wUzlqLVZWUEkwV2JVd09nQ2hIenFMLTUxbDgtM3ZRaHhtOUtwa3A1YmxlbmF1WkZoYTR1UFZ4VHZOdDZLeTVXakh5ZjJWbTNEeFhRRDhJbEtvYTg2M3hJbEQ0QjRHc1ZfMXFwbEE?oc=5",
+          "published": "Wed, 02 Dec 2026 02:17:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPY20xRml2VG1CUktldzRRSzM3Ym0ycXFFYTNCaG0za0F0SDVpZk11b25wUzlqLVZWUEkwV2JVd09nQ2hIenFMLTUxbDgtM3ZRaHhtOUtwa3A1YmxlbmF1WkZoYTR1UFZ4VHZOdDZLeTVXakh5ZjJWbTNEeFhRRDhJbEtvYTg2M3hJbEQ0QjRHc1ZfMXFwbEE?oc=5\" target=\"_blank\">Australia’s Economic Growth More Sluggish Than Expected</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>"
         }
       ]
     },
@@ -310,7 +328,7 @@
       "name_cn": "金融时报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
       "count": 15,
       "articles": [
         {
@@ -362,12 +380,6 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9wSXVEdW1KM18tY2JndzRyZ3FVVmdfZ1hpc05ZdERhNzdMYl9OTjRFa0xpNEVjbWF3eUNCb1JzbUFPZmJGX2R2aUotMXJrTFZ6Mk96NFppMU55UXc4V3VDMzFyT0FWMENZenIyWlpENjU?oc=5\" target=\"_blank\">Downsizing? No, we’re retired and upsizing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
-          "title": "Ukraine’s shadow war in the Mediterranean - Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0ljRHl5eFpZYzVvYjVoMXlrNGRmMk1kNnhJVDJ4VlpZTENqdjNoUVk4MFg1QjFSNnd6V3VCUzRtSTNrX2gwUW42RHRPaGk5cnozMzMyLVJhRHZsZERic3V0TXNyemQ4SGhxTTVRVzE1MzNaQTlDOFo5UFJoQ2hjNld6aTE?oc=5",
-          "published": "Wed, 02 Dec 2026 05:02:05 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0ljRHl5eFpZYzVvYjVoMXlrNGRmMk1kNnhJVDJ4VlpZTENqdjNoUVk4MFg1QjFSNnd6V3VCUzRtSTNrX2gwUW42RHRPaGk5cnozMzMyLVJhRHZsZERic3V0TXNyemQ4SGhxTTVRVzE1MzNaQTlDOFo5UFJoQ2hjNld6aTE?oc=5\" target=\"_blank\">Ukraine’s shadow war in the Mediterranean</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
-        },
-        {
           "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOC1qUlgxNVpfVGtRVzZ3SFJjUzJ3RWhSa2d2b0w3UUpjdlh5a3dzRjgxUzExdzhtTU9DLUhlQXk5cDhJUlVnc1hjVV9jRTc1cDN6aEN5cDBTNHZ5UzRyOFUtRDNjeXM5LVJXUUdxc05PdGxsM19iZFNnOXZiNkd2eXZPWWg?oc=5",
           "published": "Wed, 02 Dec 2026 05:01:01 GMT",
@@ -384,6 +396,12 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3l5bWNHcHM0ME5yUUJJTEVycllDaHpmaVVNQWJ3VU02a2lpdmpvNG5ydlMtZ01naHpZS1dGM1AyTDhKUW5fTXM0NFVvd2ZBbHVaaHhiLThQRW52WDNlMkVmMk5pZlZpbUktN2Ria3M0b3J0VlpJdkRhQjd5YmFuc2hDN2M?oc=5",
           "published": "Wed, 02 Dec 2026 05:00:21 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNR3l5bWNHcHM0ME5yUUJJTEVycllDaHpmaVVNQWJ3VU02a2lpdmpvNG5ydlMtZ01naHpZS1dGM1AyTDhKUW5fTXM0NFVvd2ZBbHVaaHhiLThQRW52WDNlMkVmMk5pZlZpbUktN2Ria3M0b3J0VlpJdkRhQjd5YmFuc2hDN2M?oc=5\" target=\"_blank\">Palantir chief’s tax residency in Liechtenstein draws scrutiny</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
+        },
+        {
+          "title": "Ukraine’s shadow war in the Mediterranean - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0ljRHl5eFpZYzVvYjVoMXlrNGRmMk1kNnhJVDJ4VlpZTENqdjNoUVk4MFg1QjFSNnd6V3VCUzRtSTNrX2gwUW42RHRPaGk5cnozMzMyLVJhRHZsZERic3V0TXNyemQ4SGhxTTVRVzE1MzNaQTlDOFo5UFJoQ2hjNld6aTE?oc=5",
+          "published": "Wed, 02 Dec 2026 05:00:12 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0ljRHl5eFpZYzVvYjVoMXlrNGRmMk1kNnhJVDJ4VlpZTENqdjNoUVk4MFg1QjFSNnd6V3VCUzRtSTNrX2gwUW42RHRPaGk5cnozMzMyLVJhRHZsZERic3V0TXNyemQ4SGhxTTVRVzE1MzNaQTlDOFo5UFJoQ2hjNld6aTE?oc=5\" target=\"_blank\">Ukraine’s shadow war in the Mediterranean</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>"
         },
         {
           "title": "Stamp duty is just another reason to avoid UK shares - Financial Times",
@@ -410,7 +428,7 @@
       "name_cn": "CNBC",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
       "count": 15,
       "articles": [
         {
@@ -510,7 +528,7 @@
       "name_cn": "南华早报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
       "count": 15,
       "articles": [
         {
@@ -610,20 +628,20 @@
       "name_cn": "MarketWatch",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
       "count": 15,
       "articles": [
+        {
+          "title": "Investing News - Investment Articles - Investing Research - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUVY2dUg5SnJzM3NBRjBBSkNtLURrU2xENGt1TjVZMy1YTEFuUDJJaDU2SXNJQjFCQkVCOS1zR3FkTzRIc0phXzVHejY1UQ?oc=5",
+          "published": "Wed, 02 Dec 2026 08:22:55 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUVY2dUg5SnJzM3NBRjBBSkNtLURrU2xENGt1TjVZMy1YTEFuUDJJaDU2SXNJQjFCQkVCOS1zR3FkTzRIc0phXzVHejY1UQ?oc=5\" target=\"_blank\">Investing News - Investment Articles - Investing Research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
+        },
         {
           "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook - MarketWatch",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmdENEZFWXItSGlnbFBsOW9FUTVOdTRvVlNLM2YzR3p1XzliWHFVUmlpNU9pYklNVHZ2R1VEM1pSVWJCRVhGMThFWHpNaHBHNGtoeXVHb2toMEpDN0x6VXQzaGkzYU1icEdyUFR2bmFSUDlXNV8wT29NYXJOdk5ubF8zWVdZSTFmR1FFdkE1UGRlUUJuak1aU3VUX2d5bTdQby1nUWtYR0FUVE1fc3RKNTBmNEJudjFuV1NUWVFjeE4tdw?oc=5",
           "published": "Wed, 02 Dec 2026 07:15:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYmdENEZFWXItSGlnbFBsOW9FUTVOdTRvVlNLM2YzR3p1XzliWHFVUmlpNU9pYklNVHZ2R1VEM1pSVWJCRVhGMThFWHpNaHBHNGtoeXVHb2toMEpDN0x6VXQzaGkzYU1icEdyUFR2bmFSUDlXNV8wT29NYXJOdk5ubF8zWVdZSTFmR1FFdkE1UGRlUUJuak1aU3VUX2d5bTdQby1nUWtYR0FUVE1fc3RKNTBmNEJudjFuV1NUWVFjeE4tdw?oc=5\" target=\"_blank\">U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
-        },
-        {
-          "title": "Investing News - Investment Articles - Investing Research - MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUVY2dUg5SnJzM3NBRjBBSkNtLURrU2xENGt1TjVZMy1YTEFuUDJJaDU2SXNJQjFCQkVCOS1zR3FkTzRIc0phXzVHejY1UQ?oc=5",
-          "published": "Wed, 02 Dec 2026 06:41:35 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUVY2dUg5SnJzM3NBRjBBSkNtLURrU2xENGt1TjVZMy1YTEFuUDJJaDU2SXNJQjFCQkVCOS1zR3FkTzRIc0phXzVHejY1UQ?oc=5\" target=\"_blank\">Investing News - Investment Articles - Investing Research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>"
         },
         {
           "title": "Mammy Mart FY Net Y5.53B Vs Net Y5.25B - MarketWatch",
@@ -710,8 +728,8 @@
       "name_cn": "雅虎财经",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:42:25.375441+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T08:49:57.923948+00:00",
+      "count": 20,
       "articles": [
         {
           "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters - Yahoo Finance",
@@ -732,10 +750,22 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmFYVEpKNDJMZ0lYazlraW9xMmR4anZYRUhzREpuVzNVSUFEeS10Um9TNmRRNUYtT01QZ2s0MHNDT1Q4c3RaT3JZTDR0X1NjX1FYYzZ6LTJ4M0NNakJkRGdHN0VMWmZMcnpGd2hDaTltQzVXb2VENExvbG41ZW1VRVJyY2pKc0hXekRmNVU3SWRVa3c?oc=5\" target=\"_blank\">Oil prices extend gains on shipping attacks in Strait of Hormuz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         },
         {
+          "title": "SHOP 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2YV9ReHk2TVFQU1R3NnZIRXBNYTlkdDYxTmlVb29MVXlnNG12TEdWVU8yS0lBcU5IaUc4RFN0dkpIZWVla185dFNUUWxrMy1jTTlXRWI3US15TUtDLVZTWVl6ZFdHa1VEYW9MRHpRamlvMVJCSXI5TEJR?oc=5",
+          "published": "Wed, 02 Dec 2026 04:12:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFB2YV9ReHk2TVFQU1R3NnZIRXBNYTlkdDYxTmlVb29MVXlnNG12TEdWVU8yS0lBcU5IaUc4RFN0dkpIZWVla185dFNUUWxrMy1jTTlXRWI3US15TUtDLVZTWVl6ZFdHa1VEYW9MRHpRamlvMVJCSXI5TEJR?oc=5\" target=\"_blank\">SHOP 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
+        },
+        {
           "title": "Trump Media borrows $450M against bitcoin to pay off debts - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGFkLW9OMC1mYlNmb3I3dmdHVE54ajIxQzIxeTl4dDBmUGVVUG8xcHFaNUJqWWFrRy1mX3dJWUNHRGFoejRPSExZSDVoamFjVDI2UmxDUURoRzNxdnpCTl9KbkpPZTdoY2p4SHhRMU1KbDgxQjZQTTNkWTRrX1pteS0zZ3A1dw?oc=5",
           "published": "Wed, 02 Dec 2026 04:00:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQcGFkLW9OMC1mYlNmb3I3dmdHVE54ajIxQzIxeTl4dDBmUGVVUG8xcHFaNUJqWWFrRy1mX3dJWUNHRGFoejRPSExZSDVoamFjVDI2UmxDUURoRzNxdnpCTl9KbkpPZTdoY2p4SHhRMU1KbDgxQjZQTTNkWTRrX1pteS0zZ3A1dw?oc=5\" target=\"_blank\">Trump Media borrows $450M against bitcoin to pay off debts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
+        },
+        {
+          "title": "CSL Limited (CSLLY) Seasonal returns chart - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVEJWSUQ4LVU1b0hiNGRlZF9GVXJ2dDJ2dy12VVNVakJSLTNwZnZwTmNDV18xNkZEamdhNXhRUGEtWHhWWXZPeG1VTFBXZEpWMDBZWUxzc3RRNnpBYlRYYVB3Zw?oc=5",
+          "published": "Wed, 02 Dec 2026 03:35:04 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVEJWSUQ4LVU1b0hiNGRlZF9GVXJ2dDJ2dy12VVNVakJSLTNwZnZwTmNDV18xNkZEamdhNXhRUGEtWHhWWXZPeG1VTFBXZEpWMDBZWUxzc3RRNnpBYlRYYVB3Zw?oc=5\" target=\"_blank\">CSL Limited (CSLLY) Seasonal returns chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>"
         },
         {
           "title": "MU, SNDK, SKHY Start December Hot — Micron Inks Deals Past 2031, Says Even Minimum Prices Can Beat Past Margin Highs - Yahoo Finance",
@@ -756,6 +786,12 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcURnR3pjUWYwUEhxYThEbjRLdFhTcWVqdnljS0p0N05zcm9DWi1hVFBsZVZ5aUUtQU1TSDkwb1BXTTVKeVRMX3M5akp0blNSZHdncWFlMDVxZE5zdXdObk1aSXdYZ3hvbEVnVU94NFBRZU1WX0hWaU5nMU5ETGdpeHNUSUtiUkJ3Q2N6Q0hYSndmZzNEaDVUeExlMnEwQQ?oc=5\" target=\"_blank\">Warren Buffett Dead at 96: Will the Berkshire Hathaway Premium Now Fade?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         },
         {
+          "title": "XE 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wY1FtV1EySEVKM3NVVkg1bHVqbHdjNnpiYmRlNFRZNG5KTV9PSXV0LTd1TzVtbXNuTGhaeVNOQ3NMVUcydHRBODgtc0VnZE5YUmVEbUIyVEFQalZMVlc2MU9WUmtSdV9kMnpRRXBOZVp3d3FUbDln?oc=5",
+          "published": "Wed, 02 Dec 2026 00:50:30 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE4wY1FtV1EySEVKM3NVVkg1bHVqbHdjNnpiYmRlNFRZNG5KTV9PSXV0LTd1TzVtbXNuTGhaeVNOQ3NMVUcydHRBODgtc0VnZE5YUmVEbUIyVEFQalZMVlc2MU9WUmtSdV9kMnpRRXBOZVp3d3FUbDln?oc=5\" target=\"_blank\">XE 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
+        },
+        {
           "title": "Microsoft CEO Satya Nadella honors Warren Buffett - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFNjV3lfODFyUnRubEJ4ZVRmVGowZndhaGJLRmVvNXNfdTVBUU9WSXhEWVNXRkM5MVRPd1dEMGRkWngzRWVUTDVhdktXTjFRcjY5QUNQSUtiaVQ0MFFTZ1R5c2R6X1RCdllQMXlDZG9lRXBSZGM3SjhQV3FsT1Byc2FvaUdnMk9ucFdaYTg1TmJfNnBLR0hEaUpVYldKcVhVM2JURFlPU0F6dzdPU3c?oc=5",
           "published": "Wed, 02 Dec 2026 00:43:00 GMT",
@@ -768,10 +804,22 @@
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaVI1TWE4bDZUeUZJTUczUGM0dDFoeTZHVkJzQTc4bEdIazBwWGdUUVhQTGwzVFdfaG5nbTZTaUVFdDVZczQtUUViRmc2UFRZUTFydFc4c0hXeE5OSGFiQU9UWjdhUXFsV2haMHZVbjhBWGF0VU1NTlp1REgzUGNJZ21wcG9qWVFUXzZjWURHdUpUQzI1cGlOelEzVThlTzF1Q0VHcld5blVEajhjOXNCZzFHT2hGZ0EyaFpoVHR2ZXhDV3NTYnBvczAxWTVHbmg4bktINjlUcm4?oc=5\" target=\"_blank\">Wall Street will remember Warren Buffett as an investing genius. I'll remember the man.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         },
         {
+          "title": "Financial calendars - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTDd4Yi1OVEs3NkloZzc2eGlUTmUzR1ZzbnRSd3hGVlJweXN0U2tWZ2ZjQlA1SHdTcW1JanFLdm5iZ1VyRlRfd21SSmxXQ2E4ZlN4dHBPWUxFZlFkMkdzemtn?oc=5",
+          "published": "Wed, 02 Dec 2026 00:25:28 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zTDd4Yi1OVEs3NkloZzc2eGlUTmUzR1ZzbnRSd3hGVlJweXN0U2tWZ2ZjQlA1SHdTcW1JanFLdm5iZ1VyRlRfd21SSmxXQ2E4ZlN4dHBPWUxFZlFkMkdzemtn?oc=5\" target=\"_blank\">Financial calendars</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>"
+        },
+        {
           "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkR5NjI1TGp4UUVBeW5vb2R5UmJTNzNqbEg1c2o3Sk41a1htUXlLS1dpb2ZMMGFTRllmbmpKTGVqY2NrY09IM3B0bXQ5bWZtZ1c2c094VzNVb1Zwc0VYNE9ZRURnWlQtMFFlY1ppaDMtRjl4OUx4c3BpQ19HSThULVp3dE5naWw0dUU0cUV6Zw?oc=5",
           "published": "Wed, 02 Dec 2026 00:22:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkR5NjI1TGp4UUVBeW5vb2R5UmJTNzNqbEg1c2o3Sk41a1htUXlLS1dpb2ZMMGFTRllmbmpKTGVqY2NrY09IM3B0bXQ5bWZtZ1c2c094VzNVb1Zwc0VYNE9ZRURnWlQtMFFlY1ppaDMtRjl4OUx4c3BpQ19HSThULVp3dE5naWw0dUU0cUV6Zw?oc=5\" target=\"_blank\">J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
+        },
+        {
+          "title": "Front Office Sports eyes $20M in revenue - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVFHd2NVN09MSlY5QnVDcm93T3dva1BCZU1OQnkwUGFUVlN4aXpZRnZNS0F6eFJkYUM0TEc3ckNmQXRSbzJob3lOUTlOLVIyYkQ0U08zUDlxVTFmY2o2QTF5ZTJXdk1NSWhnalpHb1oyMUdOMFRSUE96TEFiMEc5bnFkdkd4cWszSmtzYVF6VDVsdXFHcW9wUDBtMlY?oc=5",
+          "published": "Wed, 02 Dec 2026 00:20:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVFHd2NVN09MSlY5QnVDcm93T3dva1BCZU1OQnkwUGFUVlN4aXpZRnZNS0F6eFJkYUM0TEc3ckNmQXRSbzJob3lOUTlOLVIyYkQ0U08zUDlxVTFmY2o2QTF5ZTJXdk1NSWhnalpHb1oyMUdOMFRSUE96TEFiMEc5bnFkdkd4cWszSmtzYVF6VDVsdXFHcW9wUDBtMlY?oc=5\" target=\"_blank\">Front Office Sports eyes $20M in revenue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>"
         },
         {
           "title": "Apple chair and former CEO Tim Cook says Buffett was 'one of a kind' - Yahoo Finance",
