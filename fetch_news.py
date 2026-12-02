@@ -6,9 +6,11 @@ import argparse
 import copy
 import json
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
@@ -61,6 +63,34 @@ SOURCES = {
 OUTPUT_DIR = Path(__file__).parent
 MAX_ARTICLES = 15
 BEIJING = timezone(timedelta(hours=8))
+REQUEST_ATTEMPTS = 3
+
+
+def download_feed(request):
+    """对临时网络错误有限重试；较长的限流等待交给下一次定时运行。"""
+    for attempt in range(REQUEST_ATTEMPTS):
+        try:
+            with urlopen(request, timeout=20) as response:
+                return response.read()
+        except (HTTPError, URLError, TimeoutError) as exc:
+            if isinstance(exc, HTTPError) and exc.code not in {408, 429, 500, 502, 503, 504}:
+                raise
+            if attempt == REQUEST_ATTEMPTS - 1:
+                raise
+            delay = 2 ** (attempt + 1)
+            retry_after = exc.headers.get("Retry-After") if isinstance(exc, HTTPError) and exc.headers else None
+            if retry_after:
+                try:
+                    delay = max(delay, int(retry_after))
+                except ValueError:
+                    try:
+                        delay = max(delay, (parsedate_to_datetime(retry_after) - datetime.now(timezone.utc)).total_seconds())
+                    except (TypeError, ValueError, OverflowError):
+                        pass
+            if delay > 30:
+                raise
+            print(f"  临时请求错误，{delay:.0f} 秒后重试（{attempt + 2}/{REQUEST_ATTEMPTS}）", flush=True)
+            time.sleep(delay)
 
 
 def publication_time(value):
@@ -108,8 +138,7 @@ def fetch_source(config, now, hours):
     query["q"] = f"{query.get('q', '')} when:{hours}h".strip()
     url = urlunsplit(parts._replace(query=urlencode(query)))
     request = Request(url, headers={"User-Agent": "news-daily/1.0"})
-    with urlopen(request, timeout=30) as response:
-        feed = feedparser.parse(response.read())
+    feed = feedparser.parse(download_feed(request))
     if feed.bozo or not feed.version:
         raise ValueError(f"无效的 RSS: {feed.get('bozo_exception', '无法识别格式')}")
     articles = [

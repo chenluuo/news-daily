@@ -4,6 +4,8 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
+from urllib.error import HTTPError
+from urllib.request import Request
 
 import fetch_news as news
 
@@ -59,13 +61,57 @@ class TimeFilterTests(unittest.TestCase):
             result = news.fetch_source(CONFIG, NOW, 24)
             self.assertEqual(len(result), 1)
             self.assertIn("when%3A24h", opener.call_args.args[0].full_url)
-            self.assertEqual(opener.call_args.kwargs["timeout"], 30)
+            self.assertEqual(opener.call_args.kwargs["timeout"], 20)
 
     def test_invalid_rss_is_failure(self):
         with patch.object(news, "urlopen") as opener:
             opener.return_value.__enter__.return_value.read.return_value = b"<html>Error</html>"
             with self.assertRaises(ValueError):
                 news.fetch_source(CONFIG, NOW, 24)
+
+
+class RetryTests(unittest.TestCase):
+    def test_temporary_error_retries_and_recovers(self):
+        error = HTTPError("https://example.com", 503, "unavailable", {}, None)
+        with patch.object(news, "urlopen") as opener, patch.object(news.time, "sleep") as sleep:
+            response = opener.return_value
+            response.__enter__.return_value.read.return_value = b"rss"
+            opener.side_effect = [error, response]
+            self.assertEqual(news.download_feed(Request("https://example.com")), b"rss")
+            self.assertEqual(opener.call_count, 2)
+            sleep.assert_called_once_with(2)
+
+    def test_exhausted_retries_fail(self):
+        with patch.object(news, "urlopen", side_effect=TimeoutError("offline")) as opener, patch.object(news.time, "sleep") as sleep:
+            with self.assertRaises(TimeoutError):
+                news.download_feed(Request("https://example.com"))
+            self.assertEqual(opener.call_count, 3)
+            self.assertEqual([call.args[0] for call in sleep.call_args_list], [2, 4])
+
+    def test_permanent_error_does_not_retry(self):
+        error = HTTPError("https://example.com", 404, "missing", {}, None)
+        with patch.object(news, "urlopen", side_effect=error) as opener, patch.object(news.time, "sleep") as sleep:
+            with self.assertRaises(HTTPError):
+                news.download_feed(Request("https://example.com"))
+            self.assertEqual(opener.call_count, 1)
+            sleep.assert_not_called()
+
+    def test_retry_after_is_respected(self):
+        error = HTTPError("https://example.com", 429, "limited", {"Retry-After": "5"}, None)
+        with patch.object(news, "urlopen") as opener, patch.object(news.time, "sleep") as sleep:
+            response = opener.return_value
+            response.__enter__.return_value.read.return_value = b"rss"
+            opener.side_effect = [error, response]
+            self.assertEqual(news.download_feed(Request("https://example.com")), b"rss")
+            sleep.assert_called_once_with(5)
+
+    def test_long_retry_after_preserves_limit(self):
+        error = HTTPError("https://example.com", 429, "limited", {"Retry-After": "60"}, None)
+        with patch.object(news, "urlopen", side_effect=error) as opener, patch.object(news.time, "sleep") as sleep:
+            with self.assertRaises(HTTPError):
+                news.download_feed(Request("https://example.com"))
+            self.assertEqual(opener.call_count, 1)
+            sleep.assert_not_called()
 
 
 class OutputTests(unittest.TestCase):
