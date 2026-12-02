@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-02T08:56:54.269651+00:00",
+  "updated": "2026-12-02T09:07:24.930568+00:00",
   "timezone": "Asia/Shanghai",
   "archive_date": "2026-12-02",
   "window_hours": 24,
-  "window_start": "2026-12-01T08:56:54.269651+00:00",
+  "window_start": "2026-12-01T09:07:24.930568+00:00",
   "sources": {
     "reuters": {
       "name": "Reuters",
       "name_cn": "路透社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
       "count": 15,
       "articles": [
         {
@@ -125,15 +125,22 @@
       "name_cn": "彭博社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
-      "count": 15,
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
+      "count": 18,
       "articles": [
         {
           "title": "All the Bonds Are for AI - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXdCWUpLX3kzanUwTGxBNHZ3OXZDV1RpZDhpbVVfUmVETlRwSGs2LTUtY2pqcVJCLTRzT0pCQkQtM0E5YlpaNjdqMkp6ak5lVXVFRFFZdWFTY3NEdFRVWTZVV2lGVDVpcHhnQkFxZWNGazQyU0hzaUprbWtVTkpLSVdYcWhSZ1lo?oc=5",
-          "published": "Wed, 02 Dec 2026 08:24:04 GMT",
+          "published": "Wed, 02 Dec 2026 08:59:30 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXdCWUpLX3kzanUwTGxBNHZ3OXZDV1RpZDhpbVVfUmVETlRwSGs2LTUtY2pqcVJCLTRzT0pCQkQtM0E5YlpaNjdqMkp6ak5lVXVFRFFZdWFTY3NEdFRVWTZVV2lGVDVpcHhnQkFxZWNGazQyU0hzaUprbWtVTkpLSVdYcWhSZ1lo?oc=5\" target=\"_blank\">All the Bonds Are for AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
           "title_cn": "所有债券都是为了人工智能"
+        },
+        {
+          "title": "Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
+          "published": "Wed, 02 Dec 2026 08:46:08 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5\" target=\"_blank\">Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+          "title_cn": "亚洲股市将因人工智能上涨而上涨，美国国债下跌：市场总结"
         },
         {
           "title": "Nvidia’s Huang Accused of ‘Willful Blindness’ by US Lawmakers - Bloomberg.com",
@@ -157,11 +164,25 @@
           "title_cn": "欧洲的天然气缓冲正在以十年来最快的速度暴跌"
         },
         {
+          "title": "Stock Bulls Look Wary of Betting 2026 Gains on Year-End Rally - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2lBN2YtX3RHcWRQWlloY1VrY0UwNzJfYU44cldFd1hwZ3ZnSXpkSDhEX1pCUEM3N3BnS2FqVGlZVExUU2hOVlFDZWxBeGNUNU9BWWNVOGVJbWdkWDhCUzU4WUhDdDFBdkloUlFTWXo2dnBsbzdrQ2paZUZtWmtFSENhR2lwSjQ3aDZzZmZLRTk1Y3loc0JMV1g3SjFBR2ZGZW5tNk9hYnlTbVU5a1FZSTVoZG8?oc=5",
+          "published": "Wed, 02 Dec 2026 07:17:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNT2lBN2YtX3RHcWRQWlloY1VrY0UwNzJfYU44cldFd1hwZ3ZnSXpkSDhEX1pCUEM3N3BnS2FqVGlZVExUU2hOVlFDZWxBeGNUNU9BWWNVOGVJbWdkWDhCUzU4WUhDdDFBdkloUlFTWXo2dnBsbzdrQ2paZUZtWmtFSENhR2lwSjQ3aDZzZmZLRTk1Y3loc0JMV1g3SjFBR2ZGZW5tNk9hYnlTbVU5a1FZSTVoZG8?oc=5\" target=\"_blank\">Stock Bulls Look Wary of Betting 2026 Gains on Year-End Rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+          "title_cn": "股市多头对年底反弹押注 2026 年收益持谨慎态度"
+        },
+        {
           "title": "Massive LA Storm Charged by El Niño Threatens Deadly Floods - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDFyY3lWcUpZUTFNYW1mXzl6bTMwX293bFdLX2hLSWlQQWpkVmRKdEhqX0xKVDgxWDN5LWlGeURONlJ3WllBNnBxbXlBOEpNMmJmeEhNa29uSUItbVhrTEtrWTBjaDNtYlB2ZzdZWUJsR3pZX3Q5QW9YSmk4cG9VOVZES0Fqa1RyZ0Y3NV9VVXE5VmJpeGZqZ0oweXVRNVZaVnU1NlhucWRVaVY1QTJQbzJkc2VMZw?oc=5",
           "published": "Wed, 02 Dec 2026 07:14:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDFyY3lWcUpZUTFNYW1mXzl6bTMwX293bFdLX2hLSWlQQWpkVmRKdEhqX0xKVDgxWDN5LWlGeURONlJ3WllBNnBxbXlBOEpNMmJmeEhNa29uSUItbVhrTEtrWTBjaDNtYlB2ZzdZWUJsR3pZX3Q5QW9YSmk4cG9VOVZES0Fqa1RyZ0Y3NV9VVXE5VmJpeGZqZ0oweXVRNVZaVnU1NlhucWRVaVY1QTJQbzJkc2VMZw?oc=5\" target=\"_blank\">Massive LA Storm Charged by El Niño Threatens Deadly Floods</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
           "title_cn": "厄尔尼诺现象引发的大规模洛杉矶风暴威胁致命的洪水"
+        },
+        {
+          "title": "Hedge Funds Emerge as ‘Shadow Dealers’ in Government Bond Market - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTNaVGV3TGRUZDR4elZGcndFc0ZKZ3d6a0ZWTTljdG1uRGdxcktsT3YwVTUyZ0NZQTIzSzJLbkxnLTBNVlQxX1JnNWQ2UVByUDFCWWN5eXRJTDkwRTRPelRqYThtdE5uRWQ0NlNqbXJsbWFEcFZVTTVodjdreVRqWnRacXBqVXNVRTNhZ1E4ZWM0eDJuSjFzZEFXTUhWM3Q5V0pWUEJTS2JOclJZOHU5TkVmWQ?oc=5",
+          "published": "Wed, 02 Dec 2026 06:30:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTNaVGV3TGRUZDR4elZGcndFc0ZKZ3d6a0ZWTTljdG1uRGdxcktsT3YwVTUyZ0NZQTIzSzJLbkxnLTBNVlQxX1JnNWQ2UVByUDFCWWN5eXRJTDkwRTRPelRqYThtdE5uRWQ0NlNqbXJsbWFEcFZVTTVodjdreVRqWnRacXBqVXNVRTNhZ1E4ZWM0eDJuSjFzZEFXTUhWM3Q5V0pWUEJTS2JOclJZOHU5TkVmWQ?oc=5\" target=\"_blank\">Hedge Funds Emerge as ‘Shadow Dealers’ in Government Bond Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+          "title_cn": "对冲基金成为政府债券市场的“影子交易商”"
         },
         {
           "title": "Japanese Investors Mourn Buffett, See Stock Bets Enduring - Bloomberg.com",
@@ -240,15 +261,22 @@
       "name_cn": "华尔街日报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
-      "count": 21,
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
+      "count": 23,
       "articles": [
         {
-          "title": "Japanese Yen’s Slide Raises Intervention Risk - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5",
-          "published": "Wed, 02 Dec 2026 08:48:45 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5\" target=\"_blank\">Japanese Yen’s Slide Raises Intervention Risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-          "title_cn": "日元下跌增加干预风险"
+          "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5",
+          "published": "Wed, 02 Dec 2026 09:03:46 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNT2QwZ1FEYWhpWEk5VmNPSGpxRTl5NWFmLTZhT2lVd3ptZ1BKZms3YTJBeUVqLWJNeXZfVktHOERZMkltaE9jTEpFbWhxZ2VaYVVFSmlFdTR1MTBCWjFjRmpzTWhKR2gtLXlZbkFheDNSNWVwU1o0TXE2OU1RVjFUenVEZFJWTFZzSGxOZk1YdUlFTjdpUV8zOHNpcUR1MWVUdzdMOXhiRmFSNWxaRFZEbnFkUGpGZm5Xd1JfLUYzeVd4QzJP?oc=5\" target=\"_blank\">Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "人为研究表明，防量子加密标准的稳健性不如预期"
+        },
+        {
+          "title": "The Future of Work Is Flat, According to ServiceNow’s CEO - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcG9oWTBjVlNhNDJybTl2aDBuNTBELS1vTXNpc1dLN25XdGtGdTdGQUJpRTdXYUwtY1FabTYyWnJ3enQ4ejhKZ0kweXd2dkF0MXhOLXhUZjlscXVnLWZ4UUZyXy1LOUF6aU01M3RrLTlUZ002RVZjdGx1R3lnOU00VS1EVGFydmxqV3Bpd1VpWmk4MW5MV1E5LQ?oc=5",
+          "published": "Wed, 02 Dec 2026 08:57:48 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNcG9oWTBjVlNhNDJybTl2aDBuNTBELS1vTXNpc1dLN25XdGtGdTdGQUJpRTdXYUwtY1FabTYyWnJ3enQ4ejhKZ0kweXd2dkF0MXhOLXhUZjlscXVnLWZ4UUZyXy1LOUF6aU01M3RrLTlUZ002RVZjdGx1R3lnOU00VS1EVGFydmxqV3Bpd1VpWmk4MW5MV1E5LQ?oc=5\" target=\"_blank\">The Future of Work Is Flat, According to ServiceNow’s CEO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "ServiceNow 首席执行官表示，工作的未来是平坦的"
         },
         {
           "title": "Inside the Luxury Senior Community Where Everyone Lives Like Royals - WSJ",
@@ -256,6 +284,13 @@
           "published": "Wed, 02 Dec 2026 08:33:57 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE91TmtrUXNVYTQ0X1BpSy1tVThNam9RbkxlNThiY2M5UVY5QWZ5VmszSUdaUE1MQ0xENjVMLUx2ZGxsc0ZXVWpEb2t5R2pkWlZLTFRxN1NtUDUwTUJ1SVlyYWtHZ05IQks4cmJpUVhB?oc=5\" target=\"_blank\">Inside the Luxury Senior Community Where Everyone Lives Like Royals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
           "title_cn": "在豪华高级社区内，每个人都像皇室成员一样生活"
+        },
+        {
+          "title": "Japanese Yen’s Slide Raises Intervention Risk - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5",
+          "published": "Wed, 02 Dec 2026 08:25:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNNmVGaERwN3c4QlNRMTJlcGh2Wkt4dTFHZVRSaGpxZTJrOXhOck9aOFAwWGlaWWF5dVNYS09DT0Z2Y0ItWjZIMno0RGFuMjN1TVBNU1ViWXBmUHl3M25TSGFEY2w2TnJBaVptSm1wekQwc3A5OVlqSHMyaTMzeGFKWVFjeGFJbEJabzRFM3V1S2t5bnY5Qi1mRjZMWDBTUQ?oc=5\" target=\"_blank\">Japanese Yen’s Slide Raises Intervention Risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "日元下跌增加干预风险"
         },
         {
           "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal - WSJ",
@@ -335,18 +370,18 @@
           "title_cn": "日元跌破 160，市场面临干预观察"
         },
         {
-          "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnFNM2w3Y3laMXBSWFNsSlg3bTY2YWhjMUZNQ2pCeW0tOTlxN19sTkVxZl93UmlUXzFyWDNuLVN4VjVERmV6ajM5YTJNOV8tamg5NGN0WDd4S0VxSjlPbENvWm9pRHd2SEF1bl92RXpIRmdjWEpyWFZsTzVQUUhmUFZlekhQa1pIM1dOQU5KSWl3MGhvTGh2NjhtVVBodklnNWFzaDBLRGNBdWloVDJ0U21n?oc=5",
-          "published": "Wed, 02 Dec 2026 04:27:39 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnFNM2w3Y3laMXBSWFNsSlg3bTY2YWhjMUZNQ2pCeW0tOTlxN19sTkVxZl93UmlUXzFyWDNuLVN4VjVERmV6ajM5YTJNOV8tamg5NGN0WDd4S0VxSjlPbENvWm9pRHd2SEF1bl92RXpIRmdjWEpyWFZsTzVQUUhmUFZlekhQa1pIM1dOQU5KSWl3MGhvTGh2NjhtVVBodklnNWFzaDBLRGNBdWloVDJ0U21n?oc=5\" target=\"_blank\">Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-          "title_cn": "新加坡航空、塔塔航空将向陷入困境的印度航空投资超过 30 亿美元"
-        },
-        {
           "title": "Gold Expected to Average $4,600 in 2027, UBS Says - WSJ",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2pLSGVldVZ1RFZ1aTB0TndMWVJKSkdGbnNycS12aWg2WE9qOUo3bWx0NUVxcVQ5SXdfQTQ3SEoxcjZGcTdjNXF6Rm5XSE1rd1oyVkZZd3RpZHUzdkNOV2ItWkxsY2NSZHRhOFZ1bUYtZS04RkJJbjh6UGllbXd6WG1GanFrNUMxSFRWQnlKVzdnRmhzSXVwTnVNUnZoUFpIRzRoMzF5WDNtd3cxUTRTSg?oc=5",
-          "published": "Wed, 02 Dec 2026 04:24:37 GMT",
+          "published": "Wed, 02 Dec 2026 04:23:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2pLSGVldVZ1RFZ1aTB0TndMWVJKSkdGbnNycS12aWg2WE9qOUo3bWx0NUVxcVQ5SXdfQTQ3SEoxcjZGcTdjNXF6Rm5XSE1rd1oyVkZZd3RpZHUzdkNOV2ItWkxsY2NSZHRhOFZ1bUYtZS04RkJJbjh6UGllbXd6WG1GanFrNUMxSFRWQnlKVzdnRmhzSXVwTnVNUnZoUFpIRzRoMzF5WDNtd3cxUTRTSg?oc=5\" target=\"_blank\">Gold Expected to Average $4,600 in 2027, UBS Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
           "title_cn": "瑞银表示，2027 年金价预计将达到 4,600 美元"
+        },
+        {
+          "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnFNM2w3Y3laMXBSWFNsSlg3bTY2YWhjMUZNQ2pCeW0tOTlxN19sTkVxZl93UmlUXzFyWDNuLVN4VjVERmV6ajM5YTJNOV8tamg5NGN0WDd4S0VxSjlPbENvWm9pRHd2SEF1bl92RXpIRmdjWEpyWFZsTzVQUUhmUFZlekhQa1pIM1dOQU5KSWl3MGhvTGh2NjhtVVBodklnNWFzaDBLRGNBdWloVDJ0U21n?oc=5",
+          "published": "Wed, 02 Dec 2026 04:21:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNVnFNM2w3Y3laMXBSWFNsSlg3bTY2YWhjMUZNQ2pCeW0tOTlxN19sTkVxZl93UmlUXzFyWDNuLVN4VjVERmV6ajM5YTJNOV8tamg5NGN0WDd4S0VxSjlPbENvWm9pRHd2SEF1bl92RXpIRmdjWEpyWFZsTzVQUUhmUFZlekhQa1pIM1dOQU5KSWl3MGhvTGh2NjhtVVBodklnNWFzaDBLRGNBdWloVDJ0U21n?oc=5\" target=\"_blank\">Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "新加坡航空、塔塔航空将向陷入困境的印度航空投资超过 30 亿美元"
         },
         {
           "title": "The Political Odd Couple Poised to Govern Spain - WSJ",
@@ -397,8 +432,8 @@
       "name_cn": "金融时报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
-      "count": 17,
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
+      "count": 19,
       "articles": [
         {
           "title": "The six deals that shaped Warren Buffett’s career - Financial Times",
@@ -457,6 +492,20 @@
           "title_cn": "黄仁勋承认 Nvidia 芯片被走私到中国"
         },
         {
+          "title": "Nato looks to bolster its deterrence as Russia escalates attacks on Europe - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm5XTnJOeWFMYzgtR2R1OXJneEdEaHNicG1nLUppdzg5aUFZR2t5TmFydHZNS3lkQjhpdHJQVEV3SGNYd1puUXo2a0lsZVJKdUFXQ0lYZjB1TUJPbmhCZlA1WUNMTmtFOTZuRVhBbVYyWlF0anljOTVJekpSWUg0VzBtUk0?oc=5",
+          "published": "Wed, 02 Dec 2026 06:00:01 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm5XTnJOeWFMYzgtR2R1OXJneEdEaHNicG1nLUppdzg5aUFZR2t5TmFydHZNS3lkQjhpdHJQVEV3SGNYd1puUXo2a0lsZVJKdUFXQ0lYZjB1TUJPbmhCZlA1WUNMTmtFOTZuRVhBbVYyWlF0anljOTVJekpSWUg0VzBtUk0?oc=5\" target=\"_blank\">Nato looks to bolster its deterrence as Russia escalates attacks on Europe</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "随着俄罗斯升级对欧洲的攻击，北约寻求加强威慑"
+        },
+        {
+          "title": "China hits back at US ‘risk’ warning as trade truce deadline looms - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDMzNXlvdGczX3ZkZ0NmNTBzSWtQdXM0ekNLX0dXUDFNRkRZRElHbjVQQm1udU8yTVNVNDdzNEtFbTJDS3ZvUmRlTE9oWXZocmlSS3VNYTVHVUoyeGk1eUJycVQzWkhjakQ0NjM0RGUzdVZmQ1J1eGFIOHJucnplMUxOeHk?oc=5",
+          "published": "Wed, 02 Dec 2026 05:57:52 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQbDMzNXlvdGczX3ZkZ0NmNTBzSWtQdXM0ekNLX0dXUDFNRkRZRElHbjVQQm1udU8yTVNVNDdzNEtFbTJDS3ZvUmRlTE9oWXZocmlSS3VNYTVHVUoyeGk1eUJycVQzWkhjakQ0NjM0RGUzdVZmQ1J1eGFIOHJucnplMUxOeHk?oc=5\" target=\"_blank\">China hits back at US ‘risk’ warning as trade truce deadline looms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "贸易休战最后期限临近，中国回击美国“风险”警告"
+        },
+        {
           "title": "Kering Jewelry Day: Accelerating the jewelry journey – Company Announcement - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOEJoVXJBbGJPeEVrVzRHMVVab01BOVdmUEZBNHVBejhQcWlEWldoN3F6SDl5a2FOWGJDN2ZEYXREU0JxQjNkc0cwRmZablp5XzhBckRONTJqajRVQ0lxblBkWWFteWtZWnZuSzBOSGtjV19iUzZqcjJvd05WYzI5bzhEVzJDakxmbEpNbkpVRUxkS2tLa2oyUFJZQQ?oc=5",
           "published": "Wed, 02 Dec 2026 05:30:00 GMT",
@@ -473,7 +522,7 @@
         {
           "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course - Financial Times",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOC1qUlgxNVpfVGtRVzZ3SFJjUzJ3RWhSa2d2b0w3UUpjdlh5a3dzRjgxUzExdzhtTU9DLUhlQXk5cDhJUlVnc1hjVV9jRTc1cDN6aEN5cDBTNHZ5UzRyOFUtRDNjeXM5LVJXUUdxc05PdGxsM19iZFNnOXZiNkd2eXZPWWg?oc=5",
-          "published": "Wed, 02 Dec 2026 05:01:01 GMT",
+          "published": "Wed, 02 Dec 2026 05:02:05 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNOC1qUlgxNVpfVGtRVzZ3SFJjUzJ3RWhSa2d2b0w3UUpjdlh5a3dzRjgxUzExdzhtTU9DLUhlQXk5cDhJUlVnc1hjVV9jRTc1cDN6aEN5cDBTNHZ5UzRyOFUtRDNjeXM5LVJXUUdxc05PdGxsM19iZFNnOXZiNkd2eXZPWWg?oc=5\" target=\"_blank\">Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
           "title_cn": "最后一艘油轮改变航向后，特朗普与普京的柴油协议“泡汤”"
         },
@@ -526,8 +575,8 @@
       "name_cn": "CNBC",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
-      "count": 16,
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
+      "count": 17,
       "articles": [
         {
           "title": "Warren Buffett's big Japan bet: The legacy of a winning investment strategy - CNBC",
@@ -556,6 +605,13 @@
           "published": "Wed, 02 Dec 2026 05:33:43 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9FcW0yQzFaNEgycTQ4R2Z6RU9oWWw0UWZFLWJGOTVfSjkwQmNsZzRiNW9JdWlGMVZsV3FmSWdFazBTNlZ2Ri02cEJhbktvN2I2WDd4MmticUI1QjdxeFBUb3RQcWhIQ1REcW43ZlVPb055LVNI0gF6QVVfeXFMTUkxdmdZMm5tbVZMUHl0eU5QQjZuenIyODlfWTVUVWZqR1p0aVNYek1GSXhnem9KaS1udE50NWVYUU9PQm9fcHBTV1RNNHFUSTRiWS0yUDNyLWQ4X2pHdHVoQVhtTGRKNUFmZ3hvRzhZYmtBdW0wSU9TeWc?oc=5\" target=\"_blank\">MLB begins player lockout after failing to reach new labor deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
           "title_cn": "未能达成新劳资协议后，美国职棒大联盟开始球员停摆"
+        },
+        {
+          "title": "Gold drops as dollar firms; U.S. jobs data in focus - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRDJVWkp1YWRfdk1FSVh0TFJRRzM3ZE1KblRsY0xiQk9LbUVCdEpHUTI2dnZfV3VOdjU5S3JlY2hqUENCWW9PVGdNUnlzT0ZRTC12azNSQnFKcnlqdlBtSDFmMUpNUXhLWU5rVnNZajJuWXdYMDNnS0wtZzPSAYIBQVVfeXFMT0ZmanJnNlczZnZOcWpGVmJiTWN1b0hrb0gyenNZRGo0Y1dpS0I0dVIyYlFKbjdMSmdaNlMtd2NJLXRLRTRHYXhFNkdJb1JkUVFqRS1IVWpMMHQ4cFE0V0ltSDJVVHR3NjZ6cE10ak15MmMwall0UFgyMlBTdXBObEpJdw?oc=5",
+          "published": "Wed, 02 Dec 2026 04:39:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRDJVWkp1YWRfdk1FSVh0TFJRRzM3ZE1KblRsY0xiQk9LbUVCdEpHUTI2dnZfV3VOdjU5S3JlY2hqUENCWW9PVGdNUnlzT0ZRTC12azNSQnFKcnlqdlBtSDFmMUpNUXhLWU5rVnNZajJuWXdYMDNnS0wtZzPSAYIBQVVfeXFMT0ZmanJnNlczZnZOcWpGVmJiTWN1b0hrb0gyenNZRGo0Y1dpS0I0dVIyYlFKbjdMSmdaNlMtd2NJLXRLRTRHYXhFNkdJb1JkUVFqRS1IVWpMMHQ4cFE0V0ltSDJVVHR3NjZ6cE10ak15MmMwall0UFgyMlBTdXBObEpJdw?oc=5\" target=\"_blank\">Gold drops as dollar firms; U.S. jobs data in focus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "美元坚挺，金价下跌；美国就业数据成为焦点"
         },
         {
           "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph - CNBC",
@@ -648,14 +704,49 @@
       "name_cn": "南华早报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
-      "count": 16,
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
+      "count": 22,
       "articles": [
+        {
+          "title": "Hong Kong minister rejects blanket smartphone ban, urges teaching responsible use - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOFhVc2VYY2NCZ0t3WUhHeXFQZy10aHVzTEtlSFVmMW9CdWFEYmNJcEkzTTE5Z1pUb3Q0bWFlM2U1UTVzbUlEOXEyc01LRXdWTlVLN1AzTWx4ZnlnNmxaU3lIYVg0UFVtUnJ5UFZ1WTJMOHFabmR5cEI4cU1tdGVJMFk0Z1ZtV3J0VEhncFFqWk1qUUxzWjNCMS1FTnBudXpaMTdWRWFqdEFiWlJQX2dXa0V6OEx2R2Q5ckYxc3RVa2hOc0xpR0o4OS1DdllQQ2Z3VmMtcjF1VHI0QdIB2gFBVV95cUxPM25xZjQ4NnZuVmNQMmVraGF4YWUxUmJNekM5ZTBZRzJmY0dOaXludkRhX0w2YUxzaEpVWWlUck5GUVFhejNlMklvZUFSekNIVE1Pc0t0aE5qVnl0U3Q0OWdxRGUtZGhoaV9ILS1JY2lMUTA1U0NCaW8tQ3VkcUJlaHN2ZDlZRkRvVEp4RVZZT1g3ekZSYjZ3WHZ3ZkppSGV4T0RQUVpNUmNUbzR2bVZkMUwwV2UtYnlEMVhsQ2ZCY1IzQ094NGl4bUduaTk2WFNVSFlqZFVIV1E0dw?oc=5",
+          "published": "Wed, 02 Dec 2026 09:00:18 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOFhVc2VYY2NCZ0t3WUhHeXFQZy10aHVzTEtlSFVmMW9CdWFEYmNJcEkzTTE5Z1pUb3Q0bWFlM2U1UTVzbUlEOXEyc01LRXdWTlVLN1AzTWx4ZnlnNmxaU3lIYVg0UFVtUnJ5UFZ1WTJMOHFabmR5cEI4cU1tdGVJMFk0Z1ZtV3J0VEhncFFqWk1qUUxzWjNCMS1FTnBudXpaMTdWRWFqdEFiWlJQX2dXa0V6OEx2R2Q5ckYxc3RVa2hOc0xpR0o4OS1DdllQQ2Z3VmMtcjF1VHI0QdIB2gFBVV95cUxPM25xZjQ4NnZuVmNQMmVraGF4YWUxUmJNekM5ZTBZRzJmY0dOaXludkRhX0w2YUxzaEpVWWlUck5GUVFhejNlMklvZUFSekNIVE1Pc0t0aE5qVnl0U3Q0OWdxRGUtZGhoaV9ILS1JY2lMUTA1U0NCaW8tQ3VkcUJlaHN2ZDlZRkRvVEp4RVZZT1g3ekZSYjZ3WHZ3ZkppSGV4T0RQUVpNUmNUbzR2bVZkMUwwV2UtYnlEMVhsQ2ZCY1IzQ094NGl4bUduaTk2WFNVSFlqZFVIV1E0dw?oc=5\" target=\"_blank\">Hong Kong minister rejects blanket smartphone ban, urges teaching responsible use</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "香港部长拒绝全面禁止智能手机，敦促负责任地使用智能手机"
+        },
+        {
+          "title": "Two-horse race? US and China lead global drug development while Europe lags - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3o0T1B2bERmNVBjNl9GUGhWc29EeEhTNlNVOGZ6M0dSd29RTmhrZFhKbkNkbGhuVmhpOGtVUWJBQTcyZ2lzM3pza0VQUXl3bVd1d0tKMTFkVXljeWdtc1JENUhCNzdOdHk4S05RcDZ4REtkeGlUVW1LV3d4NG5sUFA3LWc4TmsxODNZdS1VNWxWRThLSUdSMUhYeEVqa1JEU3R6RTVWenIwaHRlU3lnU1p0a0tWX3VIWksyTi10NXc1VkIyb0ZGWHhJZ2tPUzY3?oc=5",
+          "published": "Wed, 02 Dec 2026 09:00:13 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3o0T1B2bERmNVBjNl9GUGhWc29EeEhTNlNVOGZ6M0dSd29RTmhrZFhKbkNkbGhuVmhpOGtVUWJBQTcyZ2lzM3pza0VQUXl3bVd1d0tKMTFkVXljeWdtc1JENUhCNzdOdHk4S05RcDZ4REtkeGlUVW1LV3d4NG5sUFA3LWc4TmsxODNZdS1VNWxWRThLSUdSMUhYeEVqa1JEU3R6RTVWenIwaHRlU3lnU1p0a0tWX3VIWksyTi10NXc1VkIyb0ZGWHhJZ2tPUzY3?oc=5\" target=\"_blank\">Two-horse race? US and China lead global drug development while Europe lags</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "两匹马赛跑？美国和中国引领全球药物开发，欧洲落后"
+        },
+        {
+          "title": "6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2l4dlB5WmwwSmJhV2FESVJ4UXZQLUJ1NUdESVVpVXNvZVFwVkJrcEkzRjhWWHJ0Nm9BYjBURDZ1WlhBSmZ5SEZDSHBEOTFrLUFoR1pGMklPM1d4QW1PbTNBOFBqTmJZekhhM1M1TzFrY3h3cHpvSC1CbjRqMUktWlpaNF9NUzRVRW1JTjJ5Z000NGJWenJDNXEwTGdTMGNCVURWUFVKOW5yOC1iaXVsc2haMldQbG95aE5NSnAtclNJaU5r0gHEAUFVX3lxTFA2OF9PSFFSQmNLZ0wzeU1pTVZLVGk5azh1MTdDYjF1TlU4cFEtOVo5R1JBdjNjdnkxdWJvZldodGd5NXFaRHdzc3dWQ0gwdnQ5emFIUDVHd3laWU5GQlpNQjNZdnVDRmNyZWVQLVNRcWk0VENucmtHUDlXTE1hMXR6QkZYTjR4WUprV2hjQjByTDRfUDREd1FfRTE5ajd1VzNPbTlGQzU4cjJyaW92RnNnVzBkQmpLV1pkLVBEcVdLN2lscms?oc=5",
+          "published": "Wed, 02 Dec 2026 08:53:12 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2l4dlB5WmwwSmJhV2FESVJ4UXZQLUJ1NUdESVVpVXNvZVFwVkJrcEkzRjhWWHJ0Nm9BYjBURDZ1WlhBSmZ5SEZDSHBEOTFrLUFoR1pGMklPM1d4QW1PbTNBOFBqTmJZekhhM1M1TzFrY3h3cHpvSC1CbjRqMUktWlpaNF9NUzRVRW1JTjJ5Z000NGJWenJDNXEwTGdTMGNCVURWUFVKOW5yOC1iaXVsc2haMldQbG95aE5NSnAtclNJaU5r0gHEAUFVX3lxTFA2OF9PSFFSQmNLZ0wzeU1pTVZLVGk5azh1MTdDYjF1TlU4cFEtOVo5R1JBdjNjdnkxdWJvZldodGd5NXFaRHdzc3dWQ0gwdnQ5emFIUDVHd3laWU5GQlpNQjNZdnVDRmNyZWVQLVNRcWk0VENucmtHUDlXTE1hMXR6QkZYTjR4WUprV2hjQjByTDRfUDREd1FfRTE5ajd1VzNPbTlGQzU4cjJyaW92RnNnVzBkQmpLV1pkLVBEcVdLN2lscms?oc=5\" target=\"_blank\">6 killed in Indonesia’s Papua after arson attacks, clashes in Jayapura</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "印度尼西亚巴布亚查亚普拉发生纵火袭击和冲突，造成 6 人死亡"
+        },
+        {
+          "title": "Breaking China, Asia, HK News, Opinions and Insights | South China Morning Post - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE1Hekl2UV9sUlAxUW83c0RuTnFtR1dMRXZkM3pTZUNyWXphOWN4X0F1X2o2Wk5QdzFO?oc=5",
+          "published": "Wed, 02 Dec 2026 08:30:24 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiOEFVX3lxTE1Hekl2UV9sUlAxUW83c0RuTnFtR1dMRXZkM3pTZUNyWXphOWN4X0F1X2o2Wk5QdzFO?oc=5\" target=\"_blank\">Breaking China, Asia, HK News, Opinions and Insights | South China Morning Post</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "突发中国、亚洲、香港新闻、观点和见解 |南华早报"
+        },
         {
           "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5",
           "published": "Wed, 02 Dec 2026 08:30:12 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBY9IBywFBVV95cUxNSlc2ZXhEUU1WOEpvZ0lzTkE1YzlJbjFzU2tRT1JKQ1ZXY3pBaGRibktBOU12S2VMRWVvdzFqMlFuN2pwdXR0V0libF92Y0JrallMWWtCT05CLThfMGowbVR1Yldoc3Jsb2FCQjkxQWpWVC1taW54NzAzRHRtSEpMa2lDUzlGbmVDOFd3NXhNMGRvXzczWmFMcmQxZUNmVFZFQkVoOHFvZkx4djFiOE9OaF81OWNXb204RnVVNkJrLS1acGpPSmcwcy1Xdw?oc=5\" target=\"_blank\">As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "随着美国限制措施的加强，DeepSeek 开源代码以在华为芯片上运行人工智能"
+        },
+        {
+          "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBYw?oc=5",
+          "published": "Wed, 02 Dec 2026 08:30:12 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBYw?oc=5\" target=\"_blank\">As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
           "title_cn": "随着美国限制措施的加强，DeepSeek 开源代码以在华为芯片上运行人工智能"
         },
         {
@@ -677,6 +768,13 @@
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQXpBODJhZzVIcWtFLV9SbEZnbDV1VVh5aUZqTnNEVTB1OUVSeHVsQ2lBbVozeW9qOUdIaXpyYk5nYXZudnNSVV9Na2VZSkgzbVJwSHRubXV6V2V1NmVKZURPdnhmUV8wS0pGN2laX1NtVWVpT3BSQ19oWkFJTjU5WVpWVzVoMXZYMlBhdHlfVG5vbnpsUWd0SkdlaWFvQmliTF9DMEFSZ1VFRjZ6bEhYVGI5cldBSTJUdjd1cThhYzFsS3hkVEJRWGt0R0xhbFdaTHUweEZPbmXSAdgBQVVfeXFMTVVJSldZSThEWFZ2SHNEMkVFalR1S21pUHo5NkFaQmdsTkZUSjFveFBHZjh6bzhGT0ptVmtfTUNSMjlJZUhENVFkcElyeFB5Yl9LWmdORm9xNkxBNjhMdjRmYU5pbkJjSlR3azY3YlpMSkF5bE1SUmJUSWRHZ1paTW1wOEtyMTFxajdCN2c5RkZhREllVC0zNmpmR3pSN3QtMHR5SzAtSDYwMUhmOGc0dVhpOHVEcUFSMkpfTDBWS1RLTkJ3eWtoRlpXTmwzbHdvQWhvaVBQem03?oc=5",
           "published": "Wed, 02 Dec 2026 07:30:09 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQXpBODJhZzVIcWtFLV9SbEZnbDV1VVh5aUZqTnNEVTB1OUVSeHVsQ2lBbVozeW9qOUdIaXpyYk5nYXZudnNSVV9Na2VZSkgzbVJwSHRubXV6V2V1NmVKZURPdnhmUV8wS0pGN2laX1NtVWVpT3BSQ19oWkFJTjU5WVpWVzVoMXZYMlBhdHlfVG5vbnpsUWd0SkdlaWFvQmliTF9DMEFSZ1VFRjZ6bEhYVGI5cldBSTJUdjd1cThhYzFsS3hkVEJRWGt0R0xhbFdaTHUweEZPbmXSAdgBQVVfeXFMTVVJSldZSThEWFZ2SHNEMkVFalR1S21pUHo5NkFaQmdsTkZUSjFveFBHZjh6bzhGT0ptVmtfTUNSMjlJZUhENVFkcElyeFB5Yl9LWmdORm9xNkxBNjhMdjRmYU5pbkJjSlR3azY3YlpMSkF5bE1SUmJUSWRHZ1paTW1wOEtyMTFxajdCN2c5RkZhREllVC0zNmpmR3pSN3QtMHR5SzAtSDYwMUhmOGc0dVhpOHVEcUFSMkpfTDBWS1RLTkJ3eWtoRlpXTmwzbHdvQWhvaVBQem03?oc=5\" target=\"_blank\">Chinese scientists’ hair-growth comb; rice-armed drones: 7 science highlights</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "中国科学家的生发梳；水稻无人机：7大科学亮点"
+        },
+        {
+          "title": "Chinese scientists’ hair-growth comb; rice-armed drones: 7 science highlights - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNWnByNE1hVEJNRGFmVHJITW5FOWR4TEducE1yUU81SEFxQzlLMW9QVlJCY2JvRWN1SGFGVmZRekYxSGg5NWp2b1MteVlvVlZBZEo0NkxTeDdkX1hzZjZ6ZENpTU9YcG5obzB5ZFNvVEY2d1F6WDR1cDRNTXZMWVE3REI3N09zcEtVSTJTRTRtRC1RcmVWcU5NejE4eXg0NVNSdTNKU1cxS2hISlhGQWxDTGl3bHJYOW1QVEl3MWRfRkw5Rm5HZ0pzcHpYdENVRU42eFlZY0p6VEU3cWVWVFoxSzlyZnlkaUFBeG43elROcWNlZVlYTzR5d29QLWNhd25yd0VUbzE2T3lMUGVZVFZoYm5n?oc=5",
+          "published": "Wed, 02 Dec 2026 07:30:09 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgJBVV95cUxNWnByNE1hVEJNRGFmVHJITW5FOWR4TEducE1yUU81SEFxQzlLMW9QVlJCY2JvRWN1SGFGVmZRekYxSGg5NWp2b1MteVlvVlZBZEo0NkxTeDdkX1hzZjZ6ZENpTU9YcG5obzB5ZFNvVEY2d1F6WDR1cDRNTXZMWVE3REI3N09zcEtVSTJTRTRtRC1RcmVWcU5NejE4eXg0NVNSdTNKU1cxS2hISlhGQWxDTGl3bHJYOW1QVEl3MWRfRkw5Rm5HZ0pzcHpYdENVRU42eFlZY0p6VEU3cWVWVFoxSzlyZnlkaUFBeG43elROcWNlZVlYTzR5d29QLWNhd25yd0VUbzE2T3lMUGVZVFZoYm5n?oc=5\" target=\"_blank\">Chinese scientists’ hair-growth comb; rice-armed drones: 7 science highlights</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
           "title_cn": "中国科学家的生发梳；水稻无人机：7大科学亮点"
         },
         {
@@ -770,7 +868,7 @@
       "name_cn": "MarketWatch",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
       "count": 19,
       "articles": [
         {
@@ -913,9 +1011,16 @@
       "name_cn": "雅虎财经",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-02T08:56:54.269651+00:00",
-      "count": 21,
+      "last_successful": "2026-12-02T09:07:24.930568+00:00",
+      "count": 22,
       "articles": [
+        {
+          "title": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWZiYWdwemdrSmlBQzZ5SzBfdVRac3phbDFJOXNlWXhSZ1FCVWJuc2dGOXZUa2hubE52cHA3YWItMWVKR3BNeEpaVGFzQzdGSUxMTjZyS0dtS3ZhZy1pbVlHWGRscGlKQS1BN0xMUkpBTFozMk5iX19aZnJHRE0zdlVrRlBtdm9fUlhnRFpfdldQbWhiOUZ0bHZhVVdNTWRGTkVSOQ?oc=5",
+          "published": "Wed, 02 Dec 2026 06:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWZiYWdwemdrSmlBQzZ5SzBfdVRac3phbDFJOXNlWXhSZ1FCVWJuc2dGOXZUa2hubE52cHA3YWItMWVKR3BNeEpaVGFzQzdGSUxMTjZyS0dtS3ZhZy1pbVlHWGRscGlKQS1BN0xMUkpBTFozMk5iX19aZnJHRE0zdlVrRlBtdm9fUlhnRFpfdldQbWhiOUZ0bHZhVVdNTWRGTkVSOQ?oc=5\" target=\"_blank\">argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of Empasiprubart in Multifocal Motor Neuropathy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "argenx 宣布 Empasiprubart 治疗多灶性运动神经病 3 期 EMPASSION 研究的积极结果"
+        },
         {
           "title": "Asian stocks lose momentum as Nvidia scrutiny revives AI trade jitters - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONUJDbHF6SDZNNmlTVEsyWmdVMEVxQ2NXMC1zenhNZjVqeXhpMGp4YTR0TjZmdmwxeG0zcTl4bFhqUXgwN2FfU1NGcFpMelczZFhNaTRuVndhdDhGY3hZcFZ4eEhxemlZSTU1aWVsT19NdWtPQ09XUXM5bmhhamVBZ3lJcVpoSS0wZDJpY0RaVXBCM0RScEZXR0NUM04yZw?oc=5",
@@ -1070,8 +1175,8 @@
   "translation": {
     "provider": "Google Translate",
     "language": "zh-CN",
-    "translated": 140,
-    "total": 140,
+    "translated": 155,
+    "total": 155,
     "failed": 0
   }
 }
