@@ -4,7 +4,7 @@
 
 ## 日常阅读
 
-- [最新新闻](news.md)：默认只收录发布于最近 24 小时的新闻，各媒体按发布时间倒序排列，最多 15 条。
+- [最新新闻](news.md)：中文标题为主，附英文原题和原文链接；默认只收录发布于最近 24 小时的新闻，各媒体按发布时间倒序排列，最多 15 条。
 - [按日期查看归档](archive/README.md)：按北京时间日期保存，同一天的早晚抓取累计合并，按文章链接去重；归档每家可超过 15 条。
 - [结构化数据](news.json)：适合后续接入个人阅读工具。
 
@@ -29,6 +29,14 @@
 
 标题和 RSS 的 `summary` 字段不代表已读取新闻正文；阅读文章时仍需打开原链接。
 
+## 中文标题
+
+每次运行自动将新增标题翻译为简体中文，最新新闻和当天归档同步显示中文，并在下方保留英文原题。中文标题是机器翻译，专有名词和财经术语请结合原题核对。
+
+默认使用 Google Translate 的公开网页接口，无需配置 API Key；这不是有稳定性承诺的官方 Cloud Translation API。按行批量请求，响应行数不符时拒绝分配译文，避免标题错配。翻译不可用或超过两分钟预算时继续输出英文，新闻抓取和归档正常完成，下次运行再试。
+
+成功译文按原题内容保存在 `translations/zh-CN.json`，相同标题跨媒体、跨日期复用；失败结果不缓存。`news.json` 的 `title` 继续保存 RSS 原题，新增 `title_cn` 字段保存中文译题，顶层 `translation` 记录翻译覆盖数量。
+
 ## 本地运行
 
 需要 Python 3.11 或更高版本，以及能访问 Google News 的网络。
@@ -37,6 +45,7 @@
 python -m pip install -r requirements.txt
 python fetch_news.py
 python fetch_news.py --hours 48 --output-dir ./preview
+python fetch_news.py --no-translate
 python -m unittest discover -s tests -v
 ```
 

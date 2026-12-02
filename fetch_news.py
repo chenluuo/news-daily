@@ -9,12 +9,15 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html import escape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 import feedparser
+
+from translate_titles import TitleTranslator, clean_title
 
 # ========== 新闻源配置 ==========
 SOURCES = {
@@ -175,6 +178,12 @@ def generate_markdown(data, archive=False):
         navigation,
         "",
     ]
+    if data.get("translation"):
+        translated = data["translation"]
+        lines.extend([
+            f"> 中文标题为机器翻译，附英文原题。本页已翻译 {translated['translated']}/{translated['total']} 条；未译条目保留英文。",
+            "",
+        ])
     for source in data["sources"].values():
         lines.extend([f"## {source['name_cn']} ({source['name']})", ""])
         if source["status"] == "error":
@@ -182,16 +191,14 @@ def generate_markdown(data, archive=False):
         if not source["articles"]:
             lines.extend(["> 本次没有符合时间条件的新闻。", ""])
         for index, article in enumerate(source["articles"], 1):
-            title = " ".join(article["title"].split())
-            # 只删除媒体后缀，保留标题中间的连字符。
-            title, separator, suffix = title.rpartition(" - ")
-            if not separator or suffix not in {
-                source["name"], source["name_cn"], "Bloomberg.com", "WSJ"
-            }:
-                title = " ".join(article["title"].split())
+            original = clean_title(article["title"], source)
+            title = escape(article.get("title_cn") or original, quote=False)
             title = title.replace("[", r"\[").replace("]", r"\]")
             published = publication_time(article["published"]).astimezone(BEIJING)
             lines.append(f"{index}. [{title}]({article['url']}) — {published:%m-%d %H:%M}")
+            if article.get("title_cn"):
+                original = escape(original, quote=False).replace("[", r"\[").replace("]", r"\]")
+                lines.append(f"   <br>英文原题：{original}")
         lines.append("")
     return "\n".join(lines).rstrip() + "\n"
 
@@ -226,11 +233,21 @@ def atomic_write(path, content):
     temporary.replace(path)
 
 
-def write_outputs(data, output_dir):
+def write_outputs(data, output_dir, translate=False):
     day = data["archive_date"]
     archive_dir = output_dir / "archive"
     daily_path = archive_dir / day[:4] / day[5:7] / f"{day}.json"
     archive = merge_archive(read_json(daily_path), data)
+    translator = None
+    cache_path = output_dir / "translations" / "zh-CN.json"
+    if translate:
+        try:
+            cache = read_json(cache_path)
+        except (OSError, ValueError):
+            print("  翻译缓存无法读取，本次重新生成", file=sys.stderr)
+            cache = {}
+        translator = TitleTranslator(cache)
+        translator.enrich(archive, data)
     # 先完成所有读取、合并和渲染，避免解析失败后改写最新文件。
     latest_md = generate_markdown(data)
     daily_md = generate_markdown(archive, archive=True)
@@ -244,11 +261,13 @@ def write_outputs(data, output_dir):
         relative = path.relative_to(archive_dir).as_posix()
         index.append(f"- [{path.stem}]({relative[:-5]}.md) · [JSON]({relative})")
     atomic_write(archive_dir / "README.md", "\n".join(index) + "\n")
+    if translator:
+        atomic_write(cache_path, json_text(translator.cache_data()))
     atomic_write(output_dir / "news.json", json_text(data))
     atomic_write(output_dir / "news.md", latest_md)
 
 
-def run(now, hours=24, output_dir=OUTPUT_DIR):
+def run(now, hours=24, output_dir=OUTPUT_DIR, translate=True):
     previous = read_json(output_dir / "news.json")
     data = {
         "updated": now.isoformat(),
@@ -281,7 +300,7 @@ def run(now, hours=24, output_dir=OUTPUT_DIR):
         }
     if fresh_count == 0:
         raise RuntimeError("本次未抓取到任何符合时间条件的新闻，保留原有文件和归档")
-    write_outputs(data, output_dir)
+    write_outputs(data, output_dir, translate=translate)
     print(f"完成：新抓取 {fresh_count} 条，归档日期 {data['archive_date']}")
     return data
 
@@ -290,11 +309,12 @@ def main():
     parser = argparse.ArgumentParser(description="抓取最近一段时间的财经新闻并按北京日期归档")
     parser.add_argument("--hours", type=int, default=24, help="发布时间范围，默认 24 小时")
     parser.add_argument("--output-dir", type=Path, default=OUTPUT_DIR, help="输出目录")
+    parser.add_argument("--no-translate", action="store_true", help="跳过中文标题翻译")
     args = parser.parse_args()
     if not 1 <= args.hours <= 168:
         parser.error("--hours 必须在 1 到 168 之间")
     try:
-        run(datetime.now(timezone.utc), args.hours, args.output_dir)
+        run(datetime.now(timezone.utc), args.hours, args.output_dir, translate=not args.no_translate)
     except (OSError, ValueError, RuntimeError) as exc:
         print(f"失败：{exc}", file=sys.stderr)
         return 1

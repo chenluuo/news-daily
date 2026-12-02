@@ -125,7 +125,7 @@ class OutputTests(unittest.TestCase):
 
     def run_with(self, records, now=NOW):
         with patch.object(news, "fetch_source", return_value=records):
-            return news.run(now, output_dir=self.root)
+            return news.run(now, output_dir=self.root, translate=False)
 
     def test_same_day_accumulates_and_deduplicates(self):
         first = article("morning")
@@ -159,7 +159,7 @@ class OutputTests(unittest.TestCase):
             options = {"side_effect": response} if isinstance(response, Exception) else {"return_value": response}
             with patch.object(news, "fetch_source", **options):
                 with self.assertRaises(RuntimeError):
-                    news.run(NOW + timedelta(hours=1), output_dir=self.root)
+                    news.run(NOW + timedelta(hours=1), output_dir=self.root, translate=False)
             after = {p.relative_to(self.root): p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
             self.assertEqual(after, before)
 
@@ -169,7 +169,7 @@ class OutputTests(unittest.TestCase):
         with patch.object(news, "SOURCES", sources), patch.object(news, "fetch_source", side_effect=[
             TimeoutError("offline"), [article("other", now=NOW + timedelta(hours=2))]
         ]):
-            result = news.run(NOW + timedelta(hours=2), output_dir=self.root)
+            result = news.run(NOW + timedelta(hours=2), output_dir=self.root, translate=False)
         source = result["sources"]["example"]
         self.assertEqual(source["status"], "error")
         self.assertEqual(source["last_successful"], NOW.isoformat())
