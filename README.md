@@ -23,7 +23,7 @@
 - 在全部 RSS 条目中过滤后再排序、截取，排除过期、未来、缺少发布时间或时区的条目。
 - Markdown 显示北京时间；JSON 的抓取时间和筛选边界使用带时区的 ISO 时间。
 - 单个媒体失败时，保留其仍在时间范围内的旧条目，并在 Markdown 和 JSON 中标注失败；该媒体上次成功时间记录在 `last_successful`。
-- 对 429、503 等临时错误最多尝试 3 次，并遵守服务端的短期 `Retry-After` 等待；等待超过 30 秒时留待下一次运行，避免持续请求。
+- 抓取 RSS 时，对 429、503 等临时错误最多尝试 3 次，并遵守服务端的短期 `Retry-After` 等待；等待超过 30 秒时留待下一次运行，避免持续请求。
 - 如果所有媒体都未获得符合时间条件的新闻，运行失败并保留全部旧文件；请根据失败日志检查网络和 RSS。
 - `news.json` 保留原有 `updated`、`sources`、`articles` 字段，并增加时间范围、源状态等信息。
 
@@ -33,13 +33,19 @@
 
 每次运行自动将新增标题翻译为简体中文，最新新闻和当天归档同步显示中文，并在下方保留英文原题。中文标题是机器翻译，专有名词和财经术语请结合原题核对。
 
-默认使用 Google Translate 的公开网页接口，无需配置 API Key；这不是有稳定性承诺的官方 Cloud Translation API。按行批量请求，响应行数不符时拒绝分配译文，避免标题错配。翻译不可用或超过两分钟预算时继续输出英文，新闻抓取和归档正常完成，下次运行再试。
+优先使用 Google Translate 的公开网页接口，无需配置 API Key。遇到限流、响应行数不匹配或在线翻译超过两分钟时，GitHub Actions 会改用离线模型处理剩余标题。纯英文返回值不计入成功翻译。
 
-成功译文按原题内容保存在 `translations/zh-CN.json`，相同标题跨媒体、跨日期复用；失败结果不缓存。`news.json` 的 `title` 继续保存 RSS 原题，新增 `title_cn` 字段保存中文译题，顶层 `translation` 记录翻译覆盖数量。
+备用模型使用 Argos 打包的 [OPUS-MT 英中模型](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh)（Jörg Tiedemann 与 Santhosh Thottingal，2020，CC BY 4.0）。首次需要时下载约 71 MB 的模型包，校验 SHA-256 后在 CPU 上翻译。模型包由 Actions 缓存，不提交到仓库。离线翻译对人名、缩写和财经术语可能不够准确。
+
+若两种方式都无法补齐，先保存新闻和已有译文，再将工作流标为失败，日志列出最新新闻和当日归档的缺译数量。之后运行会重试仍在最新新闻或当天归档中的缺译标题。
+
+成功译文按原题内容保存在 `translations/zh-CN.json`，相同标题跨媒体、跨日期复用；失败结果不缓存。`news.json` 的 `title` 继续保存 RSS 原题，`title_cn` 保存中文译题，顶层 `translation` 记录翻译来源和覆盖数量。
 
 ## 本地运行
 
 需要 Python 3.11 或更高版本，以及能访问 Google News 的网络。
+
+本地如需启用备用翻译，额外执行 `python -m pip install -r requirements-offline.txt`，并将环境变量 `NEWS_TRANSLATION_MODEL` 设置为仓库外可写的模型文件路径，例如 `/tmp/en_zh.argosmodel`。未设置时仅使用在线翻译和缓存。
 
 ```bash
 python -m pip install -r requirements.txt

@@ -5,6 +5,7 @@
 import argparse
 import copy
 import json
+import os
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -246,7 +247,7 @@ def write_outputs(data, output_dir, translate=False):
         except (OSError, ValueError):
             print("  翻译缓存无法读取，本次重新生成", file=sys.stderr)
             cache = {}
-        translator = TitleTranslator(cache)
+        translator = TitleTranslator(cache, model_path=os.environ.get("NEWS_TRANSLATION_MODEL"))
         translator.enrich(archive, data)
     # 先完成所有读取、合并和渲染，避免解析失败后改写最新文件。
     latest_md = generate_markdown(data)

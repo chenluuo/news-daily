@@ -35,12 +35,24 @@ jobs:
       - name: 安装依赖
         run: python -m pip install -r requirements.txt
 
+      - name: 安装离线翻译依赖
+        continue-on-error: true
+        run: 'python -m pip install -r requirements-offline.txt --only-binary=:all:'
+
+      - name: 缓存英中翻译模型
+        uses: actions/cache@v5
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/en_zh.argosmodel
+          key: argos-en-zh-1-9-433e7c4f
+
       - name: 检查时间过滤、日期归档和标题翻译
         run: python -m unittest discover -s tests -v
 
       - name: 抓取新闻
         env:
           NEWS_HOURS: ${{ inputs.hours || '24' }}
+          NEWS_TRANSLATION_MODEL: ${{ runner.temp }}/en_zh.argosmodel
         run: python fetch_news.py --hours "$NEWS_HOURS"
 
       - name: 提交更新
@@ -55,3 +67,23 @@ jobs:
             git push
             echo "✅ 已推送更新"
           fi
+
+      - name: 核对最新新闻和当日归档的中文标题
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from fetch_news import read_json
+          from translate_titles import is_chinese
+
+          day = read_json(Path("news.json"))["archive_date"]
+          failed = False
+          for path in (Path("news.json"), Path("archive") / day[:4] / day[5:7] / f"{day}.json"):
+              data = read_json(path)
+              articles = [a for s in data["sources"].values() for a in s["articles"]]
+              count = sum(is_chinese(a.get("title_cn")) for a in articles)
+              print(f"{path} 已翻译 {count}/{len(articles)} 条")
+              if count < len(articles):
+                  print(f"::error file={path}::有 {len(articles)-count} 条标题缺少中文，已保留英文原题")
+                  failed = True
+          raise SystemExit(int(failed))
+          PY

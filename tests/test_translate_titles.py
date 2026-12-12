@@ -4,8 +4,10 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 import fetch_news as news
+import offline_translate
 import translate_titles as translation
 
 
@@ -24,6 +26,54 @@ def document(titles):
 
 
 class TranslationTests(unittest.TestCase):
+    def test_rate_limit_after_first_batch_falls_back_for_all_remaining_titles(self):
+        titles = [f"Market {i}" for i in range(20)]
+        latest = document(titles)
+        archive = document(titles + [titles[0]])
+        translator = translation.TitleTranslator(model_path="model")
+        limited = HTTPError("https://example.com", 429, "Too Many Requests", None, None)
+        with patch.object(translation.time, "sleep"), patch.object(
+            translation, "translate_batch", side_effect=[[f"市场{i}" for i in range(8)], limited]
+        ) as online, patch.object(
+            translation, "translate_offline", return_value=[f"市场{i}" for i in range(8, 20)]
+        ) as offline:
+            translator.enrich(latest, archive)
+        self.assertEqual(online.call_count, 2)
+        offline.assert_called_once_with(titles[8:], "model")
+        for data in (latest, archive):
+            self.assertEqual(data["translation"]["failed"], 0)
+            self.assertIn(translation.OFFLINE, data["translation"]["provider"])
+            for record in data["sources"]["example"]["articles"]:
+                self.assertEqual(record["title_cn"], record["title"].replace("Market ", "市场"))
+        cached = translation.TitleTranslator(translator.cache_data())
+        self.assertEqual(cached.cached(titles[-1]), "市场19")
+
+    def test_english_echo_is_not_cached_and_offline_failure_is_nonfatal(self):
+        data = document(["Stocks rise", "Gold falls"])
+        translator = translation.TitleTranslator(model_path="model")
+        with patch.object(translation, "translate_batch", return_value=["股市上涨", "Gold falls"]), \
+                patch.object(translation, "translate_offline", side_effect=OSError("unavailable")) as offline:
+            translator.enrich(data)
+        offline.assert_called_once_with(["Gold falls"], "model")
+        self.assertIsNone(translator.cached("Gold falls"))
+        self.assertEqual(data["translation"]["failed"], 1)
+        self.assertEqual(translator.cached("Stocks rise"), "股市上涨")
+
+    def test_timeout_budget_still_allows_offline_translation(self):
+        data = document(["Stocks rise"])
+        with patch.object(translation.time, "monotonic", side_effect=[0, 121]), \
+                patch.object(translation, "translate_offline", return_value=["股市上涨"]):
+            translation.TitleTranslator(model_path="model").enrich(data)
+        self.assertEqual(data["translation"]["translated"], 1)
+
+    def test_bad_model_is_never_loaded_or_saved(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(offline_translate, "urlopen") as opener:
+            path = Path(directory) / "model"
+            opener.return_value.__enter__.return_value = io.BytesIO(b"invalid")
+            with self.assertRaises(ValueError):
+                offline_translate.model_bytes(path)
+            self.assertFalse(path.exists())
+
     def test_real_response_segments_keep_title_order(self):
         payload = [[["全球股市上涨\n", "Stocks rise\n"], ["黄金下跌", "Gold falls"]]]
         with patch.object(translation, "urlopen") as opener:
