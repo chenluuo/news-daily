@@ -3245,6 +3245,2821 @@
     "9d269741c701a373329295ac1ffbd17b253959d7282536917e3717b3f59b7e56": {
       "original": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
       "translated": "投资者在美联储利率决定之前感到焦虑。这些图表说明了原因。"
+    },
+    "9818c4c7f2c40c4e4207509a1f16908809423572e75d59fe8e61d70758935129": {
+      "original": "Thai PM wins no-confidence vote in parliament",
+      "translated": "泰国总理赢得议会不信任投票",
+      "provider": "Google Translate"
+    },
+    "51fe41aeb6fdb33c79aa06decbb6ab6fa4d82fba41e5f054e938da4a37e18ea5": {
+      "original": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "translated": "Anthropic 提出灾难性人工智能风险评估，首席执行官批评技术领导者",
+      "provider": "Google Translate"
+    },
+    "1a5587d3f908052af812b8ab7b4e207ea89af2c008a1b2351709657644135ead": {
+      "original": "Texas power demand could triple over next 8 years on data center boom, grid operator says",
+      "translated": "电网运营商表示，由于数据中心的繁荣，德克萨斯州的电力需求在未来 8 年内可能会增加两倍",
+      "provider": "Google Translate"
+    },
+    "bdb3b36747d96a2793a92ff1f86beb49a5437108aa905a29799481ec5ce6f027": {
+      "original": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
+      "translated": "网络攻击激增威胁经济，澳大利亚总理将与人工智能首席执行官会面",
+      "provider": "Google Translate"
+    },
+    "3af07fccd8e9eeca9f19fc6354715334c7affb3971f2e734fb5883970a37bab2": {
+      "original": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+      "translated": "以色列艾森科特推翻内塔尼亚胡，通过脆弱的新政府掌权",
+      "provider": "Google Translate"
+    },
+    "321bc14d4fb2e6061b607a3d71e4d8757352df28693b85b2dd09ff4979788afc": {
+      "original": "Chess-Uzbekistan's Sindarov beats Gukesh to win world title",
+      "translated": "乌兹别克斯坦国际象棋选手辛达洛夫击败古克什夺得世界冠军",
+      "provider": "Google Translate"
+    },
+    "2ad7fc46692804cf65b28247830a4b3af50a556720b6ee2b0b4a52063ec285ef": {
+      "original": "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+      "translated": "独家：消息人士称，发现中国代码后，美国空军限制软件交付平台",
+      "provider": "Google Translate"
+    },
+    "3668bfc49b37215738f783eb5c5014d414421df17ed2372ff72b51261c16d0e7": {
+      "original": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+      "translated": "独家：Megaspeed 否认被起诉的中国高管，但记录显示商业交易",
+      "provider": "Google Translate"
+    },
+    "e32d96261e5d1a5c128311bd9a0435f41f6c96dc4151d1a14e081ab4d12a8225": {
+      "original": "Stocks dive on AI financing worries, lifting bonds and dollar",
+      "translated": "人工智能融资忧虑导致股市跳水，提振债券和美元",
+      "provider": "Google Translate"
+    },
+    "bd364c9da6151972735686e848ab2702c19ff857bb837eafb60ebcbcc170515c": {
+      "original": "Japan wins new foreign bond buyers, but loses some shelter from global shocks",
+      "translated": "日本赢得了新的外国债券买家，但失去了一些抵御全球冲击的庇护所",
+      "provider": "Google Translate"
+    },
+    "fbe134db259ed51ea78b3413bb2c01e45ce60806ed893806613c546e9e018050": {
+      "original": "US Senate approves landmark aviation safety legislation",
+      "translated": "美国参议院批准具有里程碑意义的航空安全立法",
+      "provider": "Google Translate"
+    },
+    "5b3b142aff2abb8e66eb5ff5e05e04595f469b01f1851d685e88c56af6fbf64b": {
+      "original": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+      "translated": "尽管采取新举措打击芯片走私，美国立法者仍抨击英伟达",
+      "provider": "Google Translate"
+    },
+    "4f0685272ca1b725ce0064ce759ed1a3882e07a57680d21edb6eec04c487695d": {
+      "original": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+      "translated": "美国众议院投票遏制伊朗战争、内塔尼亚胡下台后油价下跌",
+      "provider": "Google Translate"
+    },
+    "f80b6fc43998be85574e36c5cd70a75b632910f1627c6c9fda82165b905ee154": {
+      "original": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+      "translated": "随着关门时间的临近，参议院议员将注意力转向缩小支出法案",
+      "provider": "Google Translate"
+    },
+    "2ae68a0fc8dc3b5c9c7552664e13e31f01d5bb2ee8b84ef7c8db2c46784e4171": {
+      "original": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
+      "translated": "独家报道：消息人士称，DeepSeek 正在考虑 2500 亿美元的 IPO 估值，并于 2 月初提交文件",
+      "provider": "Google Translate"
+    },
+    "3742a55707529c0618eb43b2824d33942fd3efaee6d4d5e607e0020733cccb25": {
+      "original": "Asian Stocks Slide as AI Jitters Sink Tech Firms: Markets Wrap",
+      "translated": "亚洲股市下滑，人工智能恐慌席卷科技公司：市场总结",
+      "provider": "Google Translate"
+    },
+    "1e5fc0a28980a0032c2dc445cd65896fdc558d0802df2d8fc854ce24ef4068c1": {
+      "original": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+      "translated": "由于美国顽固的通货膨胀加剧了加息押注，金价保持下跌",
+      "provider": "Google Translate"
+    },
+    "27f40a3519c98b476c167e4298314bb86b024f14cfcee2da29bed2d60ec30652": {
+      "original": "Nvidia Chip Prices Jump 30% in China Black Market After US Curbs",
+      "translated": "美国限制措施后，中国黑市 Nvidia 芯片价格暴涨 30%",
+      "provider": "Google Translate"
+    },
+    "ff6a577ecd2817efc4e69a9f16771933341d62234d4616edd55449c888e1d5c0": {
+      "original": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+      "translated": "随着人工智能紧张情绪加深，台湾和韩国股市引领亚洲科技股暴跌",
+      "provider": "Google Translate"
+    },
+    "eeb663c41ef324ff4a67c4b04620320f8bcdf6f85066b75f48b12c7dbeb2a190": {
+      "original": "Woolworths Hack Erases $2.3 Billion in Value as Crisis Drags On",
+      "translated": "随着危机的持续，Woolworths 遭黑客攻击导致 23 亿美元价值蒸发",
+      "provider": "Google Translate"
+    },
+    "d5b6b540b6908b34d6d226f7f78de004d36a45fba435b39a069682caf535ce4c": {
+      "original": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+      "translated": "分析师称，重要会议后中国债券涨势将延续",
+      "provider": "Google Translate"
+    },
+    "3e53ab94ce00b5eabbb615487ce866547c6fd9e29698645dfc5a9c7c0073c8ed": {
+      "original": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit",
+      "translated": "德克萨斯电网推迟雅培授权审计中的 18 个人工智能项目",
+      "provider": "Google Translate"
+    },
+    "ac39bdf15f2a35e162e89f28d9e33062ce4e8fd616069715f5ce6cbe879fe7df": {
+      "original": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
+      "translated": "德克萨斯州利用雨天基金购买 5 亿美元金条",
+      "provider": "Google Translate"
+    },
+    "0636b26157f9a379be91c2e4cbeb8f393596f83a5f44710966382c20e50fb0ed": {
+      "original": "How Eisenkot Beat the Odds to End Netanyahu’s Grip on Israel",
+      "translated": "艾森科特如何克服困难结束内塔尼亚胡对以色列的控制",
+      "provider": "Google Translate"
+    },
+    "ce95bb95c4463aee55ece0dd538f74dedec1fb77e9e6a8745e82ddabc9baae2c": {
+      "original": "Effort to Speed Chinese Car Ban Bill Hits Roadblock in US Senate",
+      "translated": "加速中国汽车禁令法案的努力在美国参议院遇到障碍",
+      "provider": "Google Translate"
+    },
+    "c94b3f6761b9f451641e6d0b0a243fb56567892bcab3ce1315681d608a0fa0bc": {
+      "original": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
+      "translated": "由于利率上升前景打击人工智能股票，日本股市下跌",
+      "provider": "Google Translate"
+    },
+    "294fbf9ae8d2618fe345b079d87320554e695ec74aa9a6a8dd48c3f3cee16dad": {
+      "original": "Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks",
+      "translated": "由于供应前景超过船舶袭击事件，石油将出现每周损失",
+      "provider": "Google Translate"
+    },
+    "a4780dea35279a727d9aeb520de7d00e46df7f55319f56939c236c6e4bdc844a": {
+      "original": "Israel’s Eisenkot Unseats Netanyahu After Hard-Fought Vote",
+      "translated": "以色列艾森科特经过激烈投票推翻内塔尼亚胡",
+      "provider": "Google Translate"
+    },
+    "b859c6578e0202b7ec2bcfe00610c2677ee17b6ade25301641cd95c614fda94b": {
+      "original": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
+      "translated": "高盛表示，尽管油轮遭到袭击，海湾石油出口仍将增加",
+      "provider": "Google Translate"
+    },
+    "15e12d633528ee7ec945d2da21a4bff78d5dcc98f1fc57abed4818ee6d4c503c": {
+      "original": "Saudi Crown Prince Cancels G20 Plans Amid Strife With Houthis",
+      "translated": "沙特王储因与胡塞武装冲突取消 G20 计划",
+      "provider": "Google Translate"
+    },
+    "12598616a10e5c3dfb2950cc14ab9923b74adf54330a0f2e50ebc006fdd89ce6": {
+      "original": "AI Selloff Creates Opportunity in Uranium Stocks",
+      "translated": "人工智能抛售为铀股创造机会",
+      "provider": "Google Translate"
+    },
+    "d9f8f316787ea4258c52a84002e21e0346be38a3dd533923109d9088b055c520": {
+      "original": "Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets",
+      "translated": "美国消费者物价指数 (CPI) 数据坚定加息押注，亚洲货币走弱",
+      "provider": "Google Translate"
+    },
+    "33d3c42f9076472e7d6acf9b8a00ba8789834a07e44c7a215c3d5660c941d3f6": {
+      "original": "See the Overhaul Coming to Your Kid’s Lunch Tray Under Trump’s New Plan",
+      "translated": "看看特朗普的新计划对你孩子的午餐托盘进行彻底改革",
+      "provider": "Google Translate"
+    },
+    "3a2fce1b7356f4bb1524555e7a061c79393f19f65a1af3707b03e1a60b2c7a10": {
+      "original": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+      "translated": "英伟达首席执行官在参议院作证后，美国股市涨跌互现",
+      "provider": "Google Translate"
+    },
+    "85d49652f6d7b20c1a83b4b039decca6cceab8dadb369d5470e2f20c461ea9fb": {
+      "original": "China’s War on Fake Goods Takes a Twist: Now It Hunts Those Exposing Them",
+      "translated": "中国的假货战争出现曲折：现在它追捕那些揭露假货的人",
+      "provider": "Google Translate"
+    },
+    "8dfeec2650e3bff47e904a9089afdc4d344531c00a6b64260e9701692594096a": {
+      "original": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
+      "translated": "亚洲市场因科技股抛售和美联储担忧而下滑",
+      "provider": "Google Translate"
+    },
+    "f614c881814ea80508de6def7789acc25f8c9ad0e6a5551532c769fa08ba9196": {
+      "original": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "translated": "Nvidia 的审计师普华永道 (PwC) 现在拥有黄仁勋 (Jensen Huang) 的实际权力",
+      "provider": "Google Translate"
+    },
+    "8605eca0c5ffe7a75c78128e14eb67e3f949ca969597efade8c56a3effccfe8f": {
+      "original": "Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict",
+      "translated": "石油价格下跌；强劲的供应预期可能会抵消中东冲突",
+      "provider": "Google Translate"
+    },
+    "efa3c0c6f3bc2e8ff9cf058a7b7fd622154807aee0d2252fdea60e1bcd0b30bc": {
+      "original": "Senate Democratic Leader Chuck Schumer Won’t Run in 2028",
+      "translated": "参议院民主党领袖查克·舒默不会参加 2028 年竞选",
+      "provider": "Google Translate"
+    },
+    "7d0586a1ea4ebc80ecf30b6a227174e35d4b56910c6a82e6d120991d1712b04b": {
+      "original": "Gold Falls on Further Rate Hike Expectations",
+      "translated": "黄金因进一步加息预期而下跌",
+      "provider": "Google Translate"
+    },
+    "782a2534e33e2f6ab5f76a52601b3ccef0e3f6a59a1aa2274edd890550829a60": {
+      "original": "German Industrial Production Slumps Ahead of ECB Rate Call",
+      "translated": "德国工业生产在欧洲央行利率决议前大幅下滑",
+      "provider": "Google Translate"
+    },
+    "b69a784c3ada96611312d7a6116cd9eabf2762ccebe275fc37225751df14df2d": {
+      "original": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz’s U.N. Outpost",
+      "translated": "独家|特朗普任命的高级官员之间的激烈争斗困扰着迈克·沃尔兹的联合国前哨基地",
+      "provider": "Google Translate"
+    },
+    "473a916d1635d4d6346efcac3a653ecff8d34ed7927840994521ecfb73594792": {
+      "original": "Lessons From My Years of Conversation With Warren Buffett",
+      "translated": "我与沃伦·巴菲特多年对话的经验教训",
+      "provider": "Google Translate"
+    },
+    "5a59ef2e40c5f89adb8c0c6ad0a8019b0e252fff530cf2ee822880eac13599c3": {
+      "original": "New York City",
+      "translated": "纽约市",
+      "provider": "Google Translate"
+    },
+    "293c722af1aa742e9296014fc8adcbac12bb5a64f96a85b78ca56654469bc962": {
+      "original": "Asian markets tumble on fears of further US rate rises",
+      "translated": "由于担心美国进一步加息，亚洲市场暴跌",
+      "provider": "Google Translate"
+    },
+    "a05a40b103daf56b72b8b7a754539dcadadc8a4a3dbddfd70767d7173d431b9f": {
+      "original": "Stocks slide and dollar surges after Fed signals further rate rises",
+      "translated": "美联储暗示进一步加息后股市下滑，美元飙升",
+      "provider": "Google Translate"
+    },
+    "aebe9e0fe26edfe1e658c5ad12aedb745bc3afc8a12591a0e2860d35668f13b4": {
+      "original": "Tata Power warns Chinese controls could disrupt India’s solar ambitions",
+      "translated": "塔塔电力警告中国的控制可能会破坏印度的太阳能雄心",
+      "provider": "Google Translate"
+    },
+    "56e8ec4bfe4667e661c8b0f03ed7626686dcda520d57f659874c1742b1670295": {
+      "original": "India’s whisky war with the UK",
+      "translated": "印度与英国的威士忌战争",
+      "provider": "Google Translate"
+    },
+    "e25962a64bd016dbaccc5816e639cefffc0e8cfb38d89a1d703a998510cc504f": {
+      "original": "Europe seeks to halt global US controls on AI hardware",
+      "translated": "欧洲寻求停止美国对人工智能硬件的全球控制",
+      "provider": "Google Translate"
+    },
+    "9981f252612754b8dc1ca5d63717280446b42a8959db062d530eb3d7dada6fca": {
+      "original": "Cost of Palantir’s NHS contract set to be more than three times original estimate",
+      "translated": "Palantir 的 NHS 合同成本将是最初估计的三倍以上",
+      "provider": "Google Translate"
+    },
+    "4e29f2c3aa424972d94710531da8b23a2850ff69a0f575c37517cad438926fa5": {
+      "original": "US regulators to scale back systemic risk designations for non-banks",
+      "translated": "美国监管机构将缩减对非银行机构的系统性风险认定",
+      "provider": "Google Translate"
+    },
+    "b3d84ab87ff854e33786f99f060a48037208b23b4d9466828e0a6eae20f53223": {
+      "original": "Gadi Eisenkot’s next test: ‘repair’ Israel",
+      "translated": "加迪·艾森科特的下一个考验：“修复”以色列",
+      "provider": "Google Translate"
+    },
+    "2d63eb27ec9ee09f6094a4405e22de141dbccf25481d53e46c96a0802c1e3246": {
+      "original": "TriNet Announces Quarterly Dividend",
+      "translated": "TriNet 宣布季度股息",
+      "provider": "Google Translate"
+    },
+    "2d4ef707de428216c7d094530c0137580b14f90fc5e87622ae3bd0cdcb41447f": {
+      "original": "Granite Declares Quarterly Dividend – Company Announcement",
+      "translated": "Granite 宣布季度股息 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "8b11f9e0246623e82735e88b708f3dfd8df46a58f62845f141b5b9293df3199e": {
+      "original": "TE Connectivity declares quarterly dividend – Company Announcement",
+      "translated": "TE Connectivity 宣布季度股息 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "f4441caa0a793951b4c83ce93360eed556132e725fdedaa18b1b1109e70cd1f7": {
+      "original": "Law firms Hogan Lovells Cadwalader and Cahill set to merge as hiring wars roil legal industry",
+      "translated": "由于招聘大战扰乱法律行业，霍金路伟凯威莱德 (Hogan Lovells Cadwalader) 和卡希尔 (Cahill) 律师事务所将合并",
+      "provider": "Google Translate"
+    },
+    "61648f2536b89ef4b78f8d4d03e09bbad23e96e7796654a5801f77646a6934ef": {
+      "original": "Who’s who in Eisenkot’s cabinet",
+      "translated": "艾森科特内阁中有哪些人",
+      "provider": "Google Translate"
+    },
+    "19be369c39ed6040c60e75f72e71178f3d722aaacd20de7f0461c5c77049dd81": {
+      "original": "Unhedged Live: Lessons from 2026",
+      "translated": "Unhedged Live：2026 年的经验教训",
+      "provider": "Google Translate"
+    },
+    "1d9807cacc551b3ae75755421f2843be859c175bfd75ac2dada3ea5be7f8a3a1": {
+      "original": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+      "translated": "加迪·艾森科特赢得信任投票，组建以色列新政府",
+      "provider": "Google Translate"
+    },
+    "0f9812f09153e5415724d47d35cb227e96411cf27fd19a7656380427d7400228": {
+      "original": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "translated": "政府关门迫在眉睫 美国众议院提出停止伊朗战争的决议",
+      "provider": "Google Translate"
+    },
+    "8a9d832cce3c79156988ddb4e17b08be3cd1dedf3a9009c6514070f738a29613": {
+      "original": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "translated": "由于美国和以色列的政治转变增加了伊朗战争缓和的希望，油价下跌",
+      "provider": "Google Translate"
+    },
+    "d7e3a13bc8eb3d80909030115bec068b5cd97321141e3bf5975c1ac50b213f9c": {
+      "original": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+      "translated": "Megaspeed否认被起诉的中国高管，但记录显示有商业往来",
+      "provider": "Google Translate"
+    },
+    "d8ee3a2db01bdffe03fb401afc49077e3b1252d48ecbfc82a99c34f1a3403d0f": {
+      "original": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+      "translated": "Costco 继续复苏，在经历了一个稳定的季度后，我们提高了价格目标",
+      "provider": "Google Translate"
+    },
+    "49ef4b8fc1cbf539e7a8020f1a0672c41fd7263cc20907013ec7a203089319ff": {
+      "original": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "translated": "Costco首席执行官表示，技术中断期间的恐慌性抢购提振了销量，其中包括价值1,300美元的按摩椅",
+      "provider": "Google Translate"
+    },
+    "53682bb018d67556fe27a5cabe41504b38ecf4bf736b122db8360061046ed438": {
+      "original": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "translated": "周五的重大股票故事：下一个交易日可能会影响市场的因素",
+      "provider": "Google Translate"
+    },
+    "70af68ad327882e5f235f7f6d83dfaa68aaaf0d7b54feedbbf05ffae6ae13140": {
+      "original": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+      "translated": "吉姆·克莱默 (Jim Cramer) 解释了周四抛售的原因以及他为何看到买入机会",
+      "provider": "Google Translate"
+    },
+    "8e001f885761f770352efa720f23cb57907675053cff5653ca0bc42d7f8199e5": {
+      "original": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "translated": "听证会前，白宫与丽莎·库克律师就证据共享问题发生冲突",
+      "provider": "Google Translate"
+    },
+    "af3257a89493424411501ada01f63014e3af746be965b2a3e6e0cac62dcf7add": {
+      "original": "No growth scare despite AI-driven selloff, says SMBC's Joe Lavorgna",
+      "translated": "SMBC 的 Joe Lavorgna 表示，尽管人工智能驱动抛售，但增长并不令人担忧",
+      "provider": "Google Translate"
+    },
+    "289620772bef6bf932b5d5a4b517acc41553de62e303191205ffb3ca6268eca4": {
+      "original": "'Fast Money' traders talk AI buildout fears hitting the markets",
+      "translated": "“快钱”交易员谈论人工智能扩张对市场的担忧",
+      "provider": "Google Translate"
+    },
+    "b69e463067909bee23062853024e98f9cacee682cc0a42b60130dfde28784352": {
+      "original": "Chart Master: S&P 500 and Nvidia charts point to more downside ahead",
+      "translated": "Chart Master：标普 500 指数和 Nvidia 图表表明未来还有更多下行空间",
+      "provider": "Google Translate"
+    },
+    "54ce189174e59409a677f2ed4a94231ae5b47d632fda9972ee3da8060f315a22": {
+      "original": "Final Trade: SPX, UNH, RSP, DG",
+      "translated": "最终交易：SPX、UNH、RSP、DG",
+      "provider": "Google Translate"
+    },
+    "e7e35a95c8d37ed8ec113bacbaf35af5a63c891170501ef5f77d3588f0ffc102": {
+      "original": "Fintech stocks slide as prospects of more Fed rate hikes and crypto losses weigh on the sector",
+      "translated": "由于美联储加息和加密货币损失的前景对该行业构成压力，金融科技股下滑",
+      "provider": "Google Translate"
+    },
+    "8ff407bb8463bd5d6915c2dd5701ed970f0e81621b908424aeb0c485554b9722": {
+      "original": "Data center financing risks are spreading beyond policy, says Janus Henderson's Seth Meyer",
+      "translated": "Janus Henderson 的 Seth Meyer 表示，数据中心融资风险正在蔓延到政策之外",
+      "provider": "Google Translate"
+    },
+    "22964858ac05ae4aad6fac743cf69a8301ea25daf2830c3cdf5b405535163c7e": {
+      "original": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "translated": "特朗普网络总监提名人克尔斯滕·戴维斯表示，威胁级别为“历史上最高”",
+      "provider": "Google Translate"
+    },
+    "9c565a32adf16ba50c852ffb3e2cf4558538cb7b5d5b377daaf3cd4f0f5257e8": {
+      "original": "People in New York hold vigil for slain Chinese chef Jacky Liang",
+      "translated": "纽约民众悼念被杀的中国厨师梁杰基",
+      "provider": "Google Translate"
+    },
+    "f8f107a72b6f9bcb3bf57ee0b5ac1087aa950c871cac253eea4d10bb6c2312cc": {
+      "original": "Connections confident Benvenuto Cellini is primed for Vase as O’Brien eyes record",
+      "translated": "Connections 相信本韦努托·切利尼 (Benvenuto Cellini) 已为 Vase 做好准备，奥布莱恩 (O’Brien) 的眼睛记录了这一点",
+      "provider": "Google Translate"
+    },
+    "c0ef1b298e2803cc937bccd71c360135eb1345cdc4b09aac379bcef5ac756a4f": {
+      "original": "Tiny blood spot snared Abby Choi killers, Comac wins large orders: 7 highlights",
+      "translated": "微小血点诱捕蔡艾比杀手，中国商飞拿下大单：7大亮点",
+      "provider": "Google Translate"
+    },
+    "43046eb1970da05877b67f29de52649f13b0eb142009eef0a509a2ef24b8056a": {
+      "original": "Thai PM Anutin wins no-confidence vote in parliament over corruption",
+      "translated": "泰国总理阿努丁因腐败问题在议会赢得不信任投票",
+      "provider": "Google Translate"
+    },
+    "68b444ab538359327ffe1fc6585a457b2ab5bd72620e22d89f051ab4beed5ecd": {
+      "original": "Malaysia’s nuclear dilemma: will anyone buy shrimp caught near a reactor?",
+      "translated": "马来西亚的核困境：有人会购买反应堆附近捕获的虾吗？",
+      "provider": "Google Translate"
+    },
+    "43151f31db45f4f14ed263a2d10a0293675a750f81d3accbb306b3a284095282": {
+      "original": "Over 100,000 in northern China left in the cold by hasty energy switch",
+      "translated": "仓促的能源转换导致中国北方10万多人陷入寒冷",
+      "provider": "Google Translate"
+    },
+    "1e4050728caa445c3c028f2feea0ad667be46e5a728422d7d49b549e84d4b166": {
+      "original": "Singapore’s Changi Airport investigates cyberattack involving personal data of 1.7 million passengers",
+      "translated": "新加坡樟宜机场调查涉及 170 万名乘客个人数据的网络攻击",
+      "provider": "Google Translate"
+    },
+    "6351d3b13ac87cabc0aa0cb35b31f6272b68bb2018e7e3bf0842255feb2d03de": {
+      "original": "Tinkering at edges of Hong Kong’s budget is not good enough",
+      "translated": "对香港预算的边缘进行修补还不够好",
+      "provider": "Google Translate"
+    },
+    "e24d80f0f001d89901be27fc5b3f3399c20492408dc7323b0100186b0c2f15ac": {
+      "original": "On This Day | Tung Chee-hwa elected first Hong Kong chief executive in 1996 – SCMP archive",
+      "translated": "在这一天| 1996年董建华当选香港首任特首 – 南华早报档案",
+      "provider": "Google Translate"
+    },
+    "4baf5fac49e8e6a93fd961cfaf73a512e30639946fb9280e1ed744cae68832f7": {
+      "original": "Exclusive | China, US unlikely to reach Miami consensus on military communication: sources",
+      "translated": "独家|消息人士称中美不太可能就军事沟通达成迈阿密共识",
+      "provider": "Google Translate"
+    },
+    "79072d60b3836eecfe53a563128121ffbf4a47fe4f67f6448513807a6229c607": {
+      "original": "China’s appetite for gold vital to buck headwinds, support 2027 prices: report",
+      "translated": "中国对黄金的需求对于克服逆风、支撑2027年金价至关重要：报告",
+      "provider": "Google Translate"
+    },
+    "96cdac50803c0f461687ba1504a91c35d700c499c2829644ecb4197eff59ca85": {
+      "original": "China’s high-speed rail gets even faster with more non-stop intercity services",
+      "translated": "中国高铁提速，城际直达服务增多",
+      "provider": "Google Translate"
+    },
+    "8d44ac6b5e48a6b2bdd28397003f3ac6da63e46bab3c07561220c59e67ecec54": {
+      "original": "How China’s far-side moon dust shows lunar water may ‘not just be ice’",
+      "translated": "中国月球背面的尘埃如何表明月球水可能“不仅仅是冰”",
+      "provider": "Google Translate"
+    },
+    "b1fcfdeb3d1ef67b4cc511748f0e6959e827d29ea4b8339c30aa5079bf8cf39f": {
+      "original": "Trump calls Xi, fast-tracks visas for family of slain Chinese chef Jacky Liang",
+      "translated": "特朗普致电习近平，为被害中国厨师梁杰的家人提供快速签证",
+      "provider": "Google Translate"
+    },
+    "34d50f0dbbc592751b15bc4c157fd4e2ba0b67de984addcc6efc17e1a1f3ce03": {
+      "original": "Hong Kong braces for heavy rain and thunderstorms as monsoon brings chill",
+      "translated": "季风带来寒冷，香港迎来大雨和雷暴",
+      "provider": "Google Translate"
+    },
+    "011f71fba9ec9132a6b881e8d19cea865960bdbbd8ccb070ab566be685add2fd": {
+      "original": "Australia Could Let Businesses Collaborate Against Cyberattacks",
+      "translated": "澳大利亚可以让企业合作应对网络攻击",
+      "provider": "Google Translate"
+    },
+    "1db2816f8a15d7a5649ee970b6bb6a0119bb546966b8000fca19a5c6d4c2d444": {
+      "original": "Perseus Proteomics 1H Parent Loss Y399.00M Vs Loss Y379.00M",
+      "translated": "Perseus 蛋白质组学 1H 亲本损失 Y399.00M 与损失 Y379.00M",
+      "provider": "Google Translate"
+    },
+    "677536ed4886dd99ea66ec9d92a33fbf5c93d47896b767fa4f36987eb9c75d1b": {
+      "original": "Rise Inc 1H Parent Loss Y32.00M",
+      "translated": "Rise Inc 1H 母公司亏损 Y32.00M",
+      "provider": "Google Translate"
+    },
+    "6a7c828397e9ec4f50e61fda113dc2fcd3ef95b93271f17729883bbfeca1cdab": {
+      "original": "Kyoto Hotel 1H Parent Net Y216.00M Vs Net Y217.00M",
+      "translated": "京都酒店 1H 家长净值 Y216.00M VS 净值 Y217.00M",
+      "provider": "Google Translate"
+    },
+    "4e5ec1b8b424f1720c3cc5081a332847bce07fdc6ed9ce37bec9b52140ce4714": {
+      "original": "KNC Laboratories 1H Parent Net Y197.00M Vs Net Y1.00M",
+      "translated": "KNC 实验室 1H 母网 Y197.00M 与净 Y1.00M",
+      "provider": "Google Translate"
+    },
+    "a6a5bcad6060925218498b541440c927094ee6601569d30e246195edf0df034c": {
+      "original": "Flight Holdings 1H Parent Net Y78.00M Vs Loss Y206.00M",
+      "translated": "飞航控股 1H 母公司净值 Y78.00M VS 亏损 Y206.00M",
+      "provider": "Google Translate"
+    },
+    "3f1ed57de65eb8c6301560b3d1e046d2a69ce69fa5b25c5049d11b071dfea0f5": {
+      "original": "eGuarantee Inc 1H Net Y1.85B Vs Net Y1.74B",
+      "translated": "eGuarantee Inc 1H 净额 Y1.85B 与净额 Y1.74B",
+      "provider": "Google Translate"
+    },
+    "6d2aa9b24e8baed7d116578b928a6d93541bfce7113b866de06026c245d6b130": {
+      "original": "GLOME Holdings 1H Net Y84.00M Vs Loss Y449.00M",
+      "translated": "GLOME Holdings 1H 净额 Y84.00M 对比亏损 Y449.00M",
+      "provider": "Google Translate"
+    },
+    "12472798e69b77114925e56bc2b2022b33be57fd049553b426a9e1374aabeb40": {
+      "original": "Cluster Technology 1H Parent Net Y33.00M Vs Net Y104.00M",
+      "translated": "集群技术 1H 父网 Y33.00M 与 Net Y104.00M",
+      "provider": "Google Translate"
+    },
+    "cb21741825bbf0bc41db11947c4074008ed8e91331b96274177234ef4b825888": {
+      "original": "KU Holdings Co 1H Net Y2.81B Vs Net Y2.78B",
+      "translated": "KU Holdings Co 1H 净值 Y2.81B 对比 净值 Y2.78B",
+      "provider": "Google Translate"
+    },
+    "4d4dd23ba890059991f9837cf181909b61d489311dea7fba5b78381a418ccd49": {
+      "original": "MRK Holdings 1H Net Y389.00M Vs Net Y217.00M",
+      "translated": "MRK Holdings 1H 净值 Y389.00M 对比净值 Y217.00M",
+      "provider": "Google Translate"
+    },
+    "e199d370a2a4b973bd8f4c335f429c5d30fcea59e33520a75889883497660ec3": {
+      "original": "Daiichi Commodities 1H Loss Y284.00M Vs Loss Y1.16B",
+      "translated": "第一大宗商品 1H 损失 Y284.00M 与损失 Y1.16B",
+      "provider": "Google Translate"
+    },
+    "6b34cc118bdeaaec1a6a29f4c8263dc97a71177133d678e521dda74bd50a3e47": {
+      "original": "YS Food 1H Net Y35.00M Vs Net Y14.00M",
+      "translated": "YS Food 1H 净值 Y35.00M 对比 净值 Y14.00M",
+      "provider": "Google Translate"
+    },
+    "2ac3da8ab1eeb97b4d5876d086fc112f0af4da318663a42d8472cff31903f33a": {
+      "original": "DASH Stock Price | DoorDash Inc. Cl A Stock Quote (U.S.: Nasdaq)",
+      "translated": "达世币 (DASH) 股票价格 | DoorDash Inc. Cl A 股票行情（美国：纳斯达克）",
+      "provider": "Google Translate"
+    },
+    "222b737343c935db760d87ef2ae93b1db761265d5057933339a1b5ddb9357ee4": {
+      "original": "PL Stock Price | Planet Labs PBC Stock Quote (U.S.: NYSE)",
+      "translated": "PL 股票价格 | Planet Labs PBC 股票报价（美国：纽约证券交易所）",
+      "provider": "Google Translate"
+    },
+    "b0ef69c8ed1d436f95037b5f28f8540d81729a6f117abd7ed621577315d0ceed": {
+      "original": "Kroger penalized by U.S. after layoffs to move jobs overseas",
+      "translated": "克罗格因裁员将工作转移到海外而受到美国处罚",
+      "provider": "Google Translate"
+    },
+    "a579c12d246635e59f3656a38c5655a4863f4fb39fc3ac5a9f47fcb05b2e4559": {
+      "original": "U.S. stock futures dip as AI, rate jitters persist",
+      "translated": "随着人工智能的出现，美国股指期货下跌，利率紧张情绪持续存在",
+      "provider": "Google Translate"
+    },
+    "2dca63fdfbe2da5cc5940dde277fb067e494e29d76c115e8e4434a8ccadda355": {
+      "original": "Nvidia’s stock gives back its Huang bump entirely",
+      "translated": "英伟达的股价完全回吐了黄涨的涨幅",
+      "provider": "Google Translate"
+    },
+    "e1617d112ce885dc9e0e5084ccc9ba68aa3d41a6ef2dbbf514a9c756834faef1": {
+      "original": "Dow Jones Suffers Worst Day in 5 Weeks as AI Funding Fears Meet Sticky Inflation",
+      "translated": "道琼斯指数遭遇 5 周以来最糟糕的一天，人工智能融资担忧遭遇粘性通胀",
+      "provider": "Google Translate"
+    },
+    "ddfa0ae9ef3b095bdf865a1787f1882d5ef3a0eb3a0c9bcf1dc2d7c423fd789e": {
+      "original": "Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions",
+      "translated": "受益于天然气销售和客户储备紧急物资，好市多 (Costco) 盈利超出预期",
+      "provider": "Google Translate"
+    },
+    "a4fe954dd275d1e1bf65ee5d1715b12baea554716b49f962715babae77f56575": {
+      "original": "Bitcoin BTC (BTC-USD) Live Price, News, Chart and Price History - Yahoo Finance New Zealand",
+      "translated": "比特币 BTC (BTC-USD) 实时价格、新闻、图表和价格历史 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "f705b97cddbeae3a0482ef20aaeb0741fd9084ce7ec0781a3363e44deb21a2d7": {
+      "original": "C.H. Robinson Worldwide, Inc. (CHRW) Stock Price, News, Quote & History",
+      "translated": "C.H. Robinson Worldwide, Inc. (CHRW) 股票价格、新闻、报价和历史",
+      "provider": "Google Translate"
+    },
+    "2e22c5d84a48093c3e9729ac42633361e2861807d5c027e83fb960d39bff10a3": {
+      "original": "Palantir CEO Alex Karp warns one AI model to rule them all would be 'disastrous' for the US",
+      "translated": "Palantir 首席执行官亚历克斯·卡普 (Alex Karp) 警告说，一种人工智能模型统治所有这些对美国来说将是“灾难性的”",
+      "provider": "Google Translate"
+    },
+    "d6d7b70ee9cda37d0c02aadb6793f02877c86ff65e7da72d54c8ee083b5f4d8d": {
+      "original": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
+      "translated": "随着 2027 年供过于求的预测不断增加，五只值得关注的石油股",
+      "provider": "Google Translate"
+    },
+    "4c3707e5a42984716bd8e166fbe95b646455bd8ac770c4a004f9b1e54e238d34": {
+      "original": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+      "translated": "NVIDIA Corporation (NVDA) 股票价格、新闻、报价和历史 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "fa417515fef6e9a014939087a434fcce3fcc3ed4759e9cb71e0ca253d8f29a86": {
+      "original": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane'",
+      "translated": "特朗普指责美联储造成股市大幅抛售，称美联储利率政策“疯狂”",
+      "provider": "Google Translate"
+    },
+    "8e9d4585314f5d58abe193ba80ab0e87209d9ae95889f3d537e098e4cf6442d6": {
+      "original": "Palantir CEO Alex Karp on AI's future",
+      "translated": "Palantir 首席执行官 Alex Karp 谈人工智能的未来",
+      "provider": "Google Translate"
+    },
+    "9564bf387e50c3abad1794382d87c5ee82fe8b9622f701182f6579ac93fe4377": {
+      "original": "Nvidia's 'fourfold' developments are driving the tech sell-off: Strategist",
+      "translated": "英伟达的“四重”发展正在推动科技股抛售：策略师",
+      "provider": "Google Translate"
+    },
+    "7cc92d1cf40de1206d1fa8367661c921b2fefd0782d27615adea87c3f45a0362": {
+      "original": "Final episode of The Business airs as ABC show axed after 20 years: 'End of an era' - Yahoo Finance Australia",
+      "translated": "ABC 节目《The Business》最后一集在 20 年后被砍：“一个时代的终结” - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "87b943bc21757f3edd41fe163b68282c096fb6e7f851bb374c63e852a91699d1": {
+      "original": "US Congress backs more money for military, drops plan for closer Israel ties",
+      "translated": "美国国会支持为军事提供更多资金，放弃与以色列建立更密切关系的计划",
+      "provider": "Google Translate"
+    },
+    "489ee0577cbe738eada760663ca85ec22dc9ff631e37c54b958eed2cdf51fee4": {
+      "original": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
+      "translated": "美联储加息后标普 500 指数收盘接近持平，预示还会加息",
+      "provider": "Google Translate"
+    },
+    "ff40c0d63f336025e4b84f03f02ca8075561283d31beb090260c497d3a9375bd": {
+      "original": "Mbappe double helps Real Madrid beat Arsenal and seal last-16 place",
+      "translated": "姆巴佩梅开二度帮助皇马击败阿森纳锁定16强",
+      "provider": "Google Translate"
+    },
+    "7b775952301d57250c421f3cebaf40b4088403bb1fc82464ad090c6b1ac06adc": {
+      "original": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
+      "translated": "由于芯片制造商详细说明了日益严重的法律困境，英伟达将黄的工资削减至 1 美元",
+      "provider": "Google Translate"
+    },
+    "d08eed1a59ded43868a32078621470966ff6d2b9725dafc93917eb2a2efa98fd": {
+      "original": "Trump administration revokes US bar association's role accrediting law schools in escalating feud",
+      "translated": "特朗普政府撤销美国律师协会在不断升级的争执中对法学院的认可作用",
+      "provider": "Google Translate"
+    },
+    "f408cd560cb78d3c22328fb9ad13dc48c976e2ec47dc4ce5bcdbde9e9cd377e8": {
+      "original": "US House passes ban on government officials buying stocks",
+      "translated": "美国众议院通过禁止政府官员购买股票的禁令",
+      "provider": "Google Translate"
+    },
+    "3b1255dc090994a9b4ee1bc87a76c57bffb04382f035a847744ab87d0e10598a": {
+      "original": "Storm kills at least 12 in Paraguay, knocks out power across country",
+      "translated": "巴拉圭风暴造成至少12人死亡，全国停电",
+      "provider": "Google Translate"
+    },
+    "37571b9e2679b6d38b4dee62652f5a02da757284cf94c6b66297285414791198": {
+      "original": "US Senate fails to advance its own government funding bill to avert a shutdown",
+      "translated": "美国参议院未能推进政府拨款法案以避免政府关门",
+      "provider": "Google Translate"
+    },
+    "a9e525cc6d567d3ad4f89d6ec038d806f24d9680557c297035e07f1f133da251": {
+      "original": "Global EV sales hit 2026 high in November as Europe offsets China weakness",
+      "translated": "欧洲抵消中国疲软，11 月全球电动汽车销量创 2026 年新高",
+      "provider": "Google Translate"
+    },
+    "876e8631e67e442e3262324c9335780dd6666980449e97ae776c111d59a97426": {
+      "original": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "translated": "芯片需求强劲，博通上调 2027 财年人工智能营收预测",
+      "provider": "Google Translate"
+    },
+    "200f20e3e0db5dc8b0999c13e41f8a820669a3d4e9debab7d83064a30b908ae1": {
+      "original": "US FBI Director Patel traveled to Russia and met Russian officials, Blanche confirms",
+      "translated": "布兰奇证实，美国联邦调查局局长帕特尔前往俄罗斯并会见了俄罗斯官员",
+      "provider": "Google Translate"
+    },
+    "bed4b065c42adef9c567ed7786a08bb604c7440bf3d60eac4a97871d5731995d": {
+      "original": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+      "translated": "美联储加息，预计还会有更多加息；沃什称通胀过高",
+      "provider": "Google Translate"
+    },
+    "f7718167489bff0af2fbe6516a181d98a9f8eeefbf17478df1138312796f96f3": {
+      "original": "Nvidia CEO Huang's salary cut to $1 a year",
+      "translated": "Nvidia CEO黄仁勋降薪至每年1美元",
+      "provider": "Google Translate"
+    },
+    "d83c5957b5df54dcdac1b3f3273ae7c53e2051f173af6e134deb9db1d5a38df8": {
+      "original": "Fed's Warsh signals dot plot's days are numbered",
+      "translated": "美联储沃什表示点阵图的日子已经屈指可数了",
+      "provider": "Google Translate"
+    },
+    "8edea33126a5987866a215af3ddf2e13d4ba86b6862b362912263f466074566d": {
+      "original": "Trump's 'de facto' US Attorney in Rhode Island serving unlawfully, judge rules",
+      "translated": "法官裁定，特朗普在罗德岛州的“事实上的”美国检察官非法任职",
+      "provider": "Google Translate"
+    },
+    "91760a4f213f2e9957a7b98086099fcbeb920acb81af11f79c3912037ed172eb": {
+      "original": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More",
+      "translated": "随着美联储加息，短期国债下跌，释放更多信号",
+      "provider": "Google Translate"
+    },
+    "c66205f2673e99b6940301ab564b5f094ab03f6fdcf74fd6fa7b793d7f5c9d1c": {
+      "original": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
+      "translated": "现金紧缩后，Nscale 暂停了 Anthropic 数据中心的工作",
+      "provider": "Google Translate"
+    },
+    "ca0e94c98e9d6feb032a46704fd2fb26061460a983400a2021b11ce258e72045": {
+      "original": "House Passes Shutdown Stopgap While Iran War Fight Stalls Senate",
+      "translated": "众议院通过停工权宜之计，而伊朗战争使参议院陷入僵局",
+      "provider": "Google Translate"
+    },
+    "9fd8044e6f8adf77cdbb86f642918b0ddeb05284262cf92f916d6822f81ba82e": {
+      "original": "China Executive Charged by US Sold Underwear Before Nvidia Chips",
+      "translated": "中国高管被美国指控在英伟达芯片之前出售内衣",
+      "provider": "Google Translate"
+    },
+    "5434f460e25b54160fb84b6f72d1b8587ef601ce79a2dad97eadaac65a71850f": {
+      "original": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
+      "translated": "美联储加息后美国股指期货上涨，英伟达上涨：市场结束",
+      "provider": "Google Translate"
+    },
+    "1da00b9feb89eebc994345863b34f7924293b443abd9d7890b8e1cf813e7b8ab": {
+      "original": "Trump Strips Harvard, Yale Law Accreditor of Federal Recognition",
+      "translated": "特朗普剥夺哈佛、耶鲁大学法律认证机构的联邦认可",
+      "provider": "Google Translate"
+    },
+    "72ffe794aed8db3f93b429c30126c696b54e26ad48be2ce61a597a16fdfc5803": {
+      "original": "Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say",
+      "translated": "分析师表示，美联储加息后亚洲股市情绪乐观",
+      "provider": "Google Translate"
+    },
+    "09bf415d0fe3702b51e823f1675dbacbca56a24f12da845baa81ace518966430": {
+      "original": "Oil Steadies as Robust Supply Outlook Outweighs Tanker Attacks",
+      "translated": "强劲的供应前景盖过了油轮袭击事件，油价稳定",
+      "provider": "Google Translate"
+    },
+    "83920d4c8bce18991b3b6a7f81c01facf01530e72e22d488135e4fe79c2b7355": {
+      "original": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+      "translated": "随着交易员评估美联储加息信号，黄金保持上涨",
+      "provider": "Google Translate"
+    },
+    "41391ce5c51db7bee762effc81a6bf54b632557c8009593d4975b5d33b2249cd": {
+      "original": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "translated": "香港跟随美联储加息",
+      "provider": "Google Translate"
+    },
+    "af0945c506caa8e174eda30654c247c1840de7a689eb85b1f75034fb66bca2cb": {
+      "original": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
+      "translated": "Nscale 因现金紧缩加剧而终止了 16.5 亿美元的 Anyscale 交易",
+      "provider": "Google Translate"
+    },
+    "d6f577b964cc9ca58c45b0d178d365409d078c4f2fafe5e29a87b03740451c61": {
+      "original": "JBS, National Beef Targeted by USDA in New Meatpacker Probe",
+      "translated": "美国农业部针对 JBS 和 National Beef 进行新的 Meatpacker 调查",
+      "provider": "Google Translate"
+    },
+    "83034e13daf0b1c8c5dd9e9a44622a46880d58275ec0c34f696932d6f04c2b59": {
+      "original": "Nvidia Warns of ‘Material’ Fines Tied to One Customer and Taiwan",
+      "translated": "英伟达警告称，一名客户和台湾将面临“重大”罚款",
+      "provider": "Google Translate"
+    },
+    "6785a0b2b4c5ad71809ca452dc66205e780fe7a7d4f496f683c0f0967ea006ea": {
+      "original": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+      "translated": "中国多年来最大规模的信贷抛售引发了蔓延的担忧",
+      "provider": "Google Translate"
+    },
+    "970f59ba8e7426c2b6ac2613b21aba3a45a62cadf701ccc7d10d8962745a7a94": {
+      "original": "Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads",
+      "translated": "博通的预测超出预期，表明人工智能进一步发展",
+      "provider": "Google Translate"
+    },
+    "2cef9e819dc977d6d8ad8d7360fd985d3a0d6cdf4951f6f0620afa9d627a8ea6": {
+      "original": "How Nvidia CEO Jensen Huang and His Top Lawyer Differed in Their Testimony",
+      "translated": "英伟达首席执行官黄仁勋和他的顶级律师的证词有何不同",
+      "provider": "Google Translate"
+    },
+    "da0e9f9a06c07879d7cb9db1a2906b8bb7bec8495d826c98304f5628a3e50ad7": {
+      "original": "Weighing U.S. Jobs Data and the Labor Supply",
+      "translated": "权衡美国就业数据和劳动力供应",
+      "provider": "Google Translate"
+    },
+    "433b35be8f9dd342f4199fc05095a90849be19aef132b52e000e6368d084a6ea": {
+      "original": "Alleged Spy for China Is Arrested in Australia",
+      "translated": "涉嫌为中国从事间谍活动的人在澳大利亚被捕",
+      "provider": "Google Translate"
+    },
+    "97baa41c85885c5c1c9d6a1106575210e724651d42c8c5f3933a0d0f295cfeed": {
+      "original": "Opinion | Better Antibiotics Would Mean Big Profit for Big Pharma",
+      "translated": "意见 |更好的抗生素将为大型制药公司带来巨额利润",
+      "provider": "Google Translate"
+    },
+    "166255e083c85b806db37bfa0fec6b53c15bc8682d7b59ebef83a0f16e53c104": {
+      "original": "Ford’s Quality Problems Spur High Stakes Overhaul",
+      "translated": "福特的质量问题引发了高风险的检修",
+      "provider": "Google Translate"
+    },
+    "82e2b2545c85ce1d61f999acd634076d741ef632c3852faa0e45870ea2097974": {
+      "original": "China Vows to Maintain Policy Support in 2027",
+      "translated": "中国承诺2027年维持政策支持",
+      "provider": "Google Translate"
+    },
+    "3874e74b4ed3ba8011474253650f36287a9aca4f5e3b211b702f687de4cda007": {
+      "original": "American Bar Association Stripped of Ability to Accredit Law Schools",
+      "translated": "美国律师协会被剥夺认证法学院的能力",
+      "provider": "Google Translate"
+    },
+    "375b055bcc096a82f9c2a14e21f9eb16ee583d7bf3749aaafe32f92cfc38bc3e": {
+      "original": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons",
+      "translated": "乌克兰武装军队的激进想法：让士兵购买自己的武器",
+      "provider": "Google Translate"
+    },
+    "49d05f9a5a5dc794996572c973e05fa41a52859fcfbde459d57baed92790f426": {
+      "original": "House Votes to Prevent Shutdown as Senate Stalls Out on Megabill",
+      "translated": "由于参议院在巨额法案上停滞不前，众议院投票阻止政府关门",
+      "provider": "Google Translate"
+    },
+    "a4344b57190ed14d7e88b4831e2fc2306205d77713b67af61fd1af16abcf5364": {
+      "original": "Opinion | Free Ex Q&A: Cayetana Álvarez de Toledo",
+      "translated": "意见 |免费前问答：Cayetana Álvarez de Toledo",
+      "provider": "Google Translate"
+    },
+    "3566f190b7fefb9942a352d24c59faf00aca93346341d243a5e3b8ad2bab8d59": {
+      "original": "Exclusive | A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
+      "translated": "独家|波浪动力数据中心很快将在太平洋上漂浮",
+      "provider": "Google Translate"
+    },
+    "936a40a3956214cb0ca4771e217147cc3fa5e7b3deb50012eb36fc983bfeefce": {
+      "original": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says",
+      "translated": "新预测显示，2026 年人工智能将帮助推动广告增长超预期 11%",
+      "provider": "Google Translate"
+    },
+    "381f4d782ac41807dc90688a196caf7e485606caaa16827d07bd2168c627819b": {
+      "original": "Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas",
+      "translated": "破纪录的厄尔尼诺现象在美洲引发洪水、干旱和野火",
+      "provider": "Google Translate"
+    },
+    "625947a3c443e2ae1cc352581f074352e220bde7a4628ef2631d3bd1db319fa6": {
+      "original": "The Gas Station Trap Near the Airport Is Drawing Crackdowns",
+      "translated": "机场附近加油站陷阱正招致打击",
+      "provider": "Google Translate"
+    },
+    "d2885c75141b698b3a828e23c2b366df198dbde96f677d4b25f16f247101be45": {
+      "original": "Fall in UK house prices is most widespread since 2023",
+      "translated": "英国房价下跌幅度为2023年以来最广泛",
+      "provider": "Google Translate"
+    },
+    "eec9c80a2f74cf1489ced0b298754a4051bd917c72245a82f4269b9f88c80dd7": {
+      "original": "PKF accounting firms in US and UK in advanced talks to merge",
+      "translated": "美国和英国的 PKF 会计师事务所正在进行合并谈判",
+      "provider": "Google Translate"
+    },
+    "c087b0d2f73a6b5647f769abd7edfe022ce177f9c0d4b36fdfa80ce426ba05fe": {
+      "original": "Nevada Organic Phosphate Announces BTV Engagement and VRIC Attendance",
+      "translated": "内华达有机磷酸盐宣布 BTV 参与和 VRIC 出席",
+      "provider": "Google Translate"
+    },
+    "209642f2a2336a9d3ef4c0cc145648e7ad8a6e09d0849ca2302f398631f5cddd": {
+      "original": "Marco Rubio calls Volodymyr Zelenskyy ‘ungrateful’ as he downplays peace deal",
+      "translated": "马可·卢比奥称弗拉基米尔·泽伦斯基“忘恩负义”，因为他淡化了和平协议",
+      "provider": "Google Translate"
+    },
+    "51528bdd3ee745f9a796f27a2a289a93faeac698ee53455cc6571b8182c59f79": {
+      "original": "PNC Bank, N.A., Changes Prime Rate – Company Announcement",
+      "translated": "PNC Bank, N.A. 更改优惠利率 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "6403736d60065b8d4d4151dcf47675a7cc5567011852d2f249f2960307b90f93": {
+      "original": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
+      "translated": "伯克希尔支持的三井物产为食品和能源短缺的新时代做好准备",
+      "provider": "Google Translate"
+    },
+    "ab2189820cadfbfe6a6072bc7cba7f2d28cc196d517b0805d6eb28523d317c0c": {
+      "original": "BMO Increases US$ Prime Lending Rate to 7.25 Percent – Company Announcement",
+      "translated": "BMO 将美元优惠贷款利率提高至 7.25% – 公司公告",
+      "provider": "Google Translate"
+    },
+    "2c15c7b7412cf5caa3d30c28d3295707860ddcbb0982d4788751847e475b71ed": {
+      "original": "Federal Reserve defies Trump with interest rate rise and ‘hawkish’ projections",
+      "translated": "美联储通过加息和“鹰派”预测挑战特朗普",
+      "provider": "Google Translate"
+    },
+    "d00ef1246d0d9a709fc8e9fc581afe2ac993635893ba2cfecf3a0397b5e4c743": {
+      "original": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "translated": "英伟达称其因延迟提交财务文件而因 Megaspeed 问题而被传唤",
+      "provider": "Google Translate"
+    },
+    "ba2d9170e89b21e7aaafff202b179d033188d74876c229884a49306ac20531a3": {
+      "original": "Royal Caribbean Group Declares Dividend – Company Announcement",
+      "translated": "皇家加勒比集团宣布派息 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "c6c3993faa21acfa21e3cd4874bc846d806d929a9dce111dccb2d5bfb520a0f7": {
+      "original": "Johnson Controls Announces $9 Billion Share Repurchase Program",
+      "translated": "江森自控宣布 90 亿美元股票回购计划",
+      "provider": "Google Translate"
+    },
+    "cfb6d91177eca4f72d264e470057c744b4a17a8b36cef9ce0b69427352e49967": {
+      "original": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+      "translated": "美国恳求船东冒更大风险通过霍尔木兹海峡运输石油",
+      "provider": "Google Translate"
+    },
+    "a72c50ad82143bcfc39eb384930f6428aae8ee17b27faa0a03c62a2710da76af": {
+      "original": "CIBC raises prime lending rate – Company Announcement",
+      "translated": "CIBC 提高最优惠贷款利率 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "625132690e4fca63859dc5ac2b4897593e13001612348ea1ea84b144d6f43cf8": {
+      "original": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+      "translated": "最高法院质疑特朗普24小时驱逐至第三国的做法",
+      "provider": "Google Translate"
+    },
+    "1adc1b783fae8c59920e0660a2f1028f88a3c6df65edcee38c873a1e32510e35": {
+      "original": "An alarming watershed in Germany",
+      "translated": "德国的一个令人震惊的分水岭",
+      "provider": "Google Translate"
+    },
+    "6a7a4618d2bfe89a33d95b2671c71450097cc2ca0e3ff698a9dd2ccb1ae646fe": {
+      "original": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "translated": "印度内部通讯：莫迪正在将特朗普的贸易战转变为印度的贸易协议",
+      "provider": "Google Translate"
+    },
+    "48283c51e17bff4cd54f01637e03c18c8bb4497ab950e06db1a3c7c191f1fa3a": {
+      "original": "Cramer's lightning round: 'Lam Research is a fabulous company'",
+      "translated": "克莱默的闪电融资：“泛林研究是一家出色的公司”",
+      "provider": "Google Translate"
+    },
+    "d7939eeefc7206729f8c353f668f1b9fd8a4cd590e646b11dffb82b335ae4929": {
+      "original": "IBM to show off its quantum progress as cyberattacks rekindle interest in Big Blue",
+      "translated": "随着网络攻击重新点燃人们对蓝色巨人的兴趣，IBM 将展示其量子进展",
+      "provider": "Google Translate"
+    },
+    "31a806d57ea4a8e3efb4f3dda0a454443d1ad505f7f9c2532a194011daf3b0b1": {
+      "original": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+      "translated": "吉姆·克莱默表示，美联储加息的短期痛苦是值得的。原因如下",
+      "provider": "Google Translate"
+    },
+    "d970ca0f6db89365bfaa8a79c650c021f3c96a623106c7b4b8eb647cd65fc413": {
+      "original": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "translated": "彼得森：凯文·沃什并没有拯救华尔街，也没有给特朗普带来任何好处",
+      "provider": "Google Translate"
+    },
+    "47cbcbc83f3be62c1e38a72cab10d760fdbc0a5c2aebc5bdeca87fec01e3b028": {
+      "original": "Nvidia 10Q: Not restating Q3 earnings",
+      "translated": "Nvidia 10Q：未重述第三季度收益",
+      "provider": "Google Translate"
+    },
+    "130589da802e777d6cdbd5d93bf2c195adaea5afa450eb9335720d72baa06479": {
+      "original": "Broadcom undervalued despite AI spending fears, says StoneX's Cody Acree",
+      "translated": "StoneX 的 Cody Acree 表示，尽管人工智能支出令人担忧，博通仍被低估",
+      "provider": "Google Translate"
+    },
+    "980f996246322f6b9699a8fcf16a55b72f89c896597a7d7df8aae2e7b0e1d528": {
+      "original": "Principal outage: What to know as some customers can't access funds",
+      "translated": "本金中断：由于某些客户无法获得资金而需要了解什么",
+      "provider": "Google Translate"
+    },
+    "c1fffb5238f69c212289af5942711a44d3777acb09766977acbc3c47533e15c7": {
+      "original": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "translated": "众议院推进法案限制国会股票交易，立法日所剩无几",
+      "provider": "Google Translate"
+    },
+    "698dc346b2f5c6c55d58299e0a508595c713a8f273db12c0b95c3d317a99d81b": {
+      "original": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "translated": "Nvidia 在延迟的 10 季度报告中表示，美国证券交易委员会、司法部和商务部正在调查与 Megaspeed 和其他公司相关的事宜",
+      "provider": "Google Translate"
+    },
+    "9a887b2e1568e4ea675ab1f603d094555c5999d68c57c3f6ca3d6a728ac583c8": {
+      "original": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "translated": "以下是美联储利率决定和沃什新闻发布会的五个关键要点",
+      "provider": "Google Translate"
+    },
+    "57b4a0bea6c8124af462767f73b927fffdbbedc0d51708f1ff7f0a93e52f96fd": {
+      "original": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "translated": "备受关注的CPI通胀报告将于周四发布。这是值得期待的",
+      "provider": "Google Translate"
+    },
+    "b45d11244fdce12dc74205ccff0b0518390dd373d9ee8590d3dfaf581972f53b": {
+      "original": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "translated": "众议院通过法案至少到2042年禁止中国汽车在美国行驶",
+      "provider": "Google Translate"
+    },
+    "c1dc07f12d0763155b1f6a231d8dce1a98cd132c07ccb9dc4b485c2075795569": {
+      "original": "Pres. Trump reacts to Federal Reserve rate hike",
+      "translated": "新闻。特朗普对美联储加息的反应",
+      "provider": "Google Translate"
+    },
+    "6c31e450379016e507227fd12594f29d9c9e3b45d4b3da8ebc5ba827aab34a15": {
+      "original": "Options Action: Gold options bugs buy the dip",
+      "translated": "期权行动：黄金期权漏洞逢低买入",
+      "provider": "Google Translate"
+    },
+    "19b13a3dbe0741d229f1ef34643ab940166144a6368374e0acdc700a805e57c0": {
+      "original": "Opinion | Hong Kong government whistle-blowers shouldn’t need to turn to TV",
+      "translated": "意见 |香港政府举报人不应求助于电视",
+      "provider": "Google Translate"
+    },
+    "7ec96127173b023e2bcff072497e2268f29d71d47aeef950b30edcc43443e8ed": {
+      "original": "NWD sells luxury flat for record HK$90m as it rushes to reduce debt load",
+      "translated": "新世界发展急于减轻债务负担，以创纪录的9,000万港元出售豪华公寓",
+      "provider": "Google Translate"
+    },
+    "7f7ea33161139b0ed9b9b01cde23b08b0b65631d22cf1e1ebd75b56ae8c44359": {
+      "original": "US House passes Chinese car ban after lengthy negotiations",
+      "translated": "美国众议院经过漫长谈判通过中国汽车禁令",
+      "provider": "Google Translate"
+    },
+    "1b7fbcd99485e64c4cbe4b320b32225c59238d78a45027597c4d2f5ba84d31be": {
+      "original": "Fencing coach fires Olympic warning at Hong Kong’s Cheung Ka-long, Ryan Choi",
+      "translated": "击剑教练向香港选手张家朗、蔡瑞恩发出奥运警告",
+      "provider": "Google Translate"
+    },
+    "da8be5cc953a5064b1a3cd81b2d8a2f377befd4cb197c40283fbd980a3e6e195": {
+      "original": "Chinese chef Jacky Liang’s family struggling to accept his death, cousin says",
+      "translated": "堂弟称，中国厨师梁杰基的家人很难接受他的去世",
+      "provider": "Google Translate"
+    },
+    "8802ee0f31e1eeb2f447738b340eb811f8c96f7ef4c7422ebcc98c52e756ee99": {
+      "original": "Hong Kong follows US Federal Reserve with second base rate increase this year",
+      "translated": "香港跟随美联储今年第二次上调基准利率",
+      "provider": "Google Translate"
+    },
+    "3db1f470dd2f135c7faeffe28300e66f020fceb695ee60f2c5446245dcd364ba": {
+      "original": "Editorial | Death of Chinese chef Jacky Liang in New York must catalyse change",
+      "translated": "社论 |纽约中国厨师梁杰基的去世必须促进变革",
+      "provider": "Google Translate"
+    },
+    "b627e457791a412cdf0f106329bde62daf8ec08396e2424ce8540d6244d8ea66": {
+      "original": "For him: 6 Christmas gifts of designer accessories",
+      "translated": "送给他：6 件设计师配饰圣诞礼物",
+      "provider": "Google Translate"
+    },
+    "8dec78e2ab01ec22d395d6491426081fc816621c66b4a16c551c331359419e77": {
+      "original": "China unveils 0.1nm X-ray for advanced chip production, reverse engineering",
+      "translated": "中国推出用于先进芯片生产和逆向工程的0.1nm X射线",
+      "provider": "Google Translate"
+    },
+    "fc1d5f3e51d1cb97a3e7bfeb3e51e9236ce692070f95479dde20521fd3e04eab": {
+      "original": "Dune: Part Three – Denis Villeneuve’s striking yet downbeat finale",
+      "translated": "沙丘：第三部分——丹尼斯·维伦纽瓦引人注目但悲观的结局",
+      "provider": "Google Translate"
+    },
+    "fb59197e9f4b723875d89d6a99f8bf0bc341b31ee8ae1f0bf1fd190ffd8639b1": {
+      "original": "FBI Director Kash Patel made unannounced visit to Russia, insiders say",
+      "translated": "知情人士称，联邦调查局局长卡什·帕特尔对俄罗斯进行了暗访",
+      "provider": "Google Translate"
+    },
+    "73ad6a5b513a0e157f929d7fa1a61b1701c955ed48ba6f94b45c718e62b1c327": {
+      "original": "Boosting Hong Kong-Malaysia Ties: Latest News and Updates",
+      "translated": "促进香港与马来西亚的关系：最新消息和更新",
+      "provider": "Google Translate"
+    },
+    "9429f7924c8b2072cdf0233fbedf9a612c10f4d6368be14347582ca21114f54c": {
+      "original": "HKUST(GZ) builds on legacy as an innovation-led university: Latest News and Updates",
+      "translated": "科大（广州）秉承创新主导型大学的传统：最新消息和更新",
+      "provider": "Google Translate"
+    },
+    "f2d18bb65b70e5fd466729900a5361c942f4fbf5adbb520f1fa0851c22621809": {
+      "original": "US House votes to avert shutdown, as Senate struggles to align on a strategy",
+      "translated": "美国众议院投票避免关闭，参议院难以就战略达成一致",
+      "provider": "Google Translate"
+    },
+    "09def62a7f5635be39dded4475e64fa0dcc47ca96354f821f15be268465bfd39": {
+      "original": "Jacky Liang’s death revives Stop Asian Hate pain: has anything changed?",
+      "translated": "梁学友之死重燃“停止亚洲仇恨”的痛苦：有什么改变吗？",
+      "provider": "Google Translate"
+    },
+    "59942e57ef5ddd7c156531a9470f9ed6a658afe9de08c7d40d6439517b484093": {
+      "original": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "translated": "我今年 55 岁，继承了 850,000 美元的 IRA，并以 5.5% 的利率欠下 300,000 美元的房屋贷款。我应该还清抵押贷款吗？",
+      "provider": "Google Translate"
+    },
+    "9ef9ef4f81901e1f90549659c5f054301759aa30a0ea391dd73e7d1724cbe2ee": {
+      "original": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "translated": "英伟达最终提交 10 季度财报，对股票波动和投资者诉讼发出警告",
+      "provider": "Google Translate"
+    },
+    "d01c505b865bdeeb411840c5ab4710a134039085c795e81a6e880b1e8a082ad0": {
+      "original": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "translated": "芯片制造商博通预计收入将翻倍，股价上涨",
+      "provider": "Google Translate"
+    },
+    "40c94487c9b4dd39ad04a6de5130b8a0c145b10be699e23a89308526c8e46a2b": {
+      "original": "Momentive Technologies Files Confidentially for IPO",
+      "translated": "Momentive Technologies 秘密提交 IPO 文件",
+      "provider": "Google Translate"
+    },
+    "81d72a6e5bf72c0b5d33446339c9b8b1009f1e75f1f66c8950869378847be0a7": {
+      "original": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "translated": "黄仁勋 (Jensen Huang) 的 Nvidia 薪酬现在仅为 1 美元，而他的高管同事如果留下来将获得巨额奖金",
+      "provider": "Google Translate"
+    },
+    "b62b523692e4fac5e3f0418bbad0d1771d9a6ee8ce298b006a4f9b44ca732b1d": {
+      "original": "Microsoft’s stock just had its worst day since June. Here’s why.",
+      "translated": "微软的股价刚刚经历了自六月份以来最糟糕的一天。原因如下。",
+      "provider": "Google Translate"
+    },
+    "2b54a531a8d74f257dc9a7d070befed63bae79f072848b60d3ba06834e0d1e4e": {
+      "original": "Zoom Communications Inc. stock falls Wednesday, underperforms market",
+      "translated": "Zoom Communications Inc. 股价周三下跌，表现逊于大盘",
+      "provider": "Google Translate"
+    },
+    "cff7a24bc0fc143bb90880bfcbd432bb9111d291374a58b2c079fc26861f2ce8": {
+      "original": "Brilliant Earth Group Board Approves $20M Share-Repurchase Plan",
+      "translated": "Brilliant Earth Group 董事会批准 2000 万美元的股票回购计划",
+      "provider": "Google Translate"
+    },
+    "9561d6a52deb64213330c7cad4a8d4dd83dcbe206eef68ea828e6331722c3b6d": {
+      "original": "Molina Healthcare Inc. stock outperforms competitors on strong trading day",
+      "translated": "Molina Healthcare Inc. 股票在强劲交易日表现优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "94d8b9f5af07518eba81061e544bb54930b6143af0e80ba8f60aee6db5ac181f": {
+      "original": "Universal Health Realty Raises Quarterly Dividend to 75.5c/Shr",
+      "translated": "Universal Health Realty 将季度股息提高至 75.5c/Shr",
+      "provider": "Google Translate"
+    },
+    "a8c45d88f12860cc80b754c5582da1130e898aa1cf85512d3a6c8e80f7e722d8": {
+      "original": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+      "translated": "美联储刚刚在四个月内第二次加息。为什么可能需要再加息 3 次才能抑制通胀。",
+      "provider": "Google Translate"
+    },
+    "11230abcba6e486a7bb7c3852be6480c3e3e0bdaaf0fabbf9a833d87477abeb5": {
+      "original": "Inovio Pharmaceuticals Inc. stock underperforms Wednesday when compared to competitors",
+      "translated": "与竞争对手相比，Inovio Pharmaceuticals Inc. 股票周三表现不佳",
+      "provider": "Google Translate"
+    },
+    "28e6dc44d2a22d27e2fa7af7ef4c98bc9b121c9d6863dec16427eccca1c8d59f": {
+      "original": "EPAM Systems Inc. stock underperforms Wednesday when compared to competitors",
+      "translated": "与竞争对手相比，EPAM Systems Inc. 股票周三表现不佳",
+      "provider": "Google Translate"
+    },
+    "6a5921f10bbf1fdb03f6ac59c45c49a26c238647e6f621f636c0e37c56cfe608": {
+      "original": "Financials Down on Volatile Session - Financials Roundup",
+      "translated": "金融股因交易时段波动而下跌 - 金融股综述",
+      "provider": "Google Translate"
+    },
+    "988bf70110fb4bccae5f0c007219d39434634fdfc4a37ab3bd4df86009525849": {
+      "original": "MGM Resorts International stock underperforms Wednesday when compared to competitors",
+      "translated": "与竞争对手相比，米高梅国际酒店集团股票周三表现不佳",
+      "provider": "Google Translate"
+    },
+    "500bb4124bb68e747c48ef5f088100fb5b10db396d2f85ad3e4188ca3d604625": {
+      "original": "Upcoming and recent IPOs – IPOs calendar - Yahoo Finance UK",
+      "translated": "即将进行和最近的 IPO – IPO 日历 - 雅虎财经英国",
+      "provider": "Google Translate"
+    },
+    "38741cca751915113c7b21edd4cdd28f53d51d035a8416f92bfda17727c3cad2": {
+      "original": "Copart, Inc. (CPRT) Seasonal returns chart - Yahoo Finance Australia",
+      "translated": "Copart, Inc. (CPRT) 季节性回报图表 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "aa26d2650875276c89649220ee73978304af348e8b91d350859a426fc4efe06f": {
+      "original": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+      "translated": "Nvidia 老板黄仁勋同意 1 美元薪水，放弃 1.89 亿美元股票",
+      "provider": "Google Translate"
+    },
+    "72740244043863c0dd3e6f362a1a3fa5250a20f8236bbb54cdfd7b9d7255c34f": {
+      "original": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+      "translated": "微软表示，随着公司拥抱人工智能，副驾驶的大规模部署增加了八倍",
+      "provider": "Google Translate"
+    },
+    "59f3e237c5c98f57a33491fb3cac9c75e162a5f1eb7c563f9573f38d8c2216fa": {
+      "original": "WisdomTree Structured Gold Fund (DRTG) Stock Price, News, Quote & History",
+      "translated": "WisdomTree Structured Gold Fund (DRTG) 股票价格、新闻、报价和历史",
+      "provider": "Google Translate"
+    },
+    "365f3b80269e49b43c35ed5bfdce169a52a7f36a9da4521ff4ce633dfcc1566e": {
+      "original": "Economic Events Calendar for:",
+      "translated": "经济活动日历：",
+      "provider": "Google Translate"
+    },
+    "293d4e982a37235c698cd89c5ee2d089c5d470d0311899710dd504708fdbb82e": {
+      "original": "House passes bill to limit Washington officials' stock trading. Time is running out for the Senate to act.",
+      "translated": "众议院通过限制华盛顿官员股票交易的法案。参议院采取行动的时间已经不多了。",
+      "provider": "Google Translate"
+    },
+    "de0904c68b044891f44dc5a11396e12533087a4118ab0d327d6dfc49b471d1f8": {
+      "original": "PDS Biotechnology Corporation (PDSB) Seasonal returns chart - Yahoo Finance Australia",
+      "translated": "PDS Biotechnology Corporation (PDSB) 季节性回报图表 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "8b66d56da9520d179a66ff5e1f6f530075e3da822b8a66af54fe67e7814f3100": {
+      "original": "Talamore Mining Corp. (TALMF) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "塔拉莫尔矿业公司 (TALMF) 互动股票图表 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "424ad08d068835496ef9ba5e164ce3968e193f507c451a67e7d100989633f66c": {
+      "original": "Power Metallic Mines Inc. (PNPN.V) Seasonal returns chart - Yahoo Finance Australia",
+      "translated": "Power Metallic Mines Inc. (PNPN.V) 季节性回报图表 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "0797e31846ad16205d2f833234975c898ecf15dadb548394ae03a2e5ec8a77ca": {
+      "original": "Talamore Mining Corp. (TALMF) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "塔拉莫尔矿业公司 (TALMF) 期权链 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "6b5bf7b12cff60329fd1916ac5501d04ddbeeccb3026fbd65775a0659cbfcff4": {
+      "original": "Powell Industries Inc (PW2.HA) Stock Price, News, Quote & History",
+      "translated": "鲍威尔工业公司 (PW2.HA) 股票价格、新闻、报价和历史",
+      "provider": "Google Translate"
+    },
+    "54edf9d201ad3faec6dce519a10f7ecca01ee28ffcd8df944464b53325e1aee0": {
+      "original": "KDDI Corp (DIP.HM) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "KDDI Corp (DIP.HM) 期权链 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "2ef91655b7c7bc9ce9db40fba8ccb40981a8f45d64997f6c452775254046f805": {
+      "original": "KDDI Corp (DIP.HM) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "KDDI Corp (DIP.HM) 分析师评级、估计和预测 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "333ea3ec7dbe11a84f45b07e4ec5c2cc3ca92cdaa7d0419de399e3c2ba86fc07": {
+      "original": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+      "translated": "胡塞武装最近袭击利雅得地标建筑，沙特王国塔受损，13人受伤",
+      "provider": "Google Translate"
+    },
+    "b7e70bd24c3162b22f93c129222ab84c77e6ac96150aaf3ea3a35ada441f3b8c": {
+      "original": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
+      "translated": "独家报道：美国五位领导人以 SpaceX 波动为由，希望推迟 Anthropic 进入指数",
+      "provider": "Google Translate"
+    },
+    "4e77a74ab261711e2c5508dca4baecfb9bc51ce565b0b5b79caf9b229b2f518b": {
+      "original": "Australia latest victim in global surge of AI-fuelled hacks",
+      "translated": "澳大利亚成为全球人工智能黑客攻击浪潮的最新受害者",
+      "provider": "Google Translate"
+    },
+    "28ee9e7f9fe6d5be3f10b3a465efc585c2961d68c2bf7feb2348dffe60c5031a": {
+      "original": "Afghanistan, Pakistan say they launched strikes on each other after Barrick mine attack",
+      "translated": "阿富汗和巴基斯坦称巴里克地雷袭击事件后相互发动袭击",
+      "provider": "Google Translate"
+    },
+    "05bf21f2da44606394dd491e5dad2f383cd51dadec0b523e2208c06d69ce6c80": {
+      "original": "India regulator may dilute proposed insurance distribution reforms, industry sources say",
+      "translated": "行业消息人士称，印度监管机构可能会淡化拟议的保险分销改革",
+      "provider": "Google Translate"
+    },
+    "8393d943c48a0607727da4ecb4207c17fe1113803dceb0836bd805d058ebd9e5": {
+      "original": "US House set to consider defense bill with new China chip restrictions",
+      "translated": "美国众议院将考虑对中国芯片实施新限制的国防法案",
+      "provider": "Google Translate"
+    },
+    "22f95dbba128ef6dcb4d2b4f6b899ebd79886d69d8e8b91486146368506f793b": {
+      "original": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
+      "translated": "三星以创纪录的 145 亿美元收购 Modexus，这是其在数据中心冷却领域的最新赌注",
+      "provider": "Google Translate"
+    },
+    "60ab541072b095587401278b9968fa8495d4d90894de21c29693e4c9f80c6eef": {
+      "original": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
+      "translated": "独家：伊拉克领导人扎伊迪同意让伊朗支持的民兵暂时稳坐",
+      "provider": "Google Translate"
+    },
+    "aa92f471a9c81ebc24b6eed66835ba42f92682f2249a3ac739c6a92af0ddf7c8": {
+      "original": "China displays swarm and strike drones at air show as rivals assess capabilities",
+      "translated": "中国在航展上展示集群和攻击无人机，竞争对手评估能力",
+      "provider": "Google Translate"
+    },
+    "f1d6976cf3fe21fbcb21128464334371802b9fb6ea14566370dfa2fc1549d6bb": {
+      "original": "Spotify cuts 5% of its jobs",
+      "translated": "Spotify 裁员 5%",
+      "provider": "Google Translate"
+    },
+    "5c3a81e09d7d8f646ccbe175d4ac873e533fac8c4390d71382e4259144d447be": {
+      "original": "Oil prices little changed amid US crude stocks rise, shipping risks",
+      "translated": "美国原油库存增加、航运风险增加，油价变化不大",
+      "provider": "Google Translate"
+    },
+    "b73433929f8e9a35a212552db8117e39c97ee0066e1e89682d545d5c6e30d3e8": {
+      "original": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+      "translated": "由于英伟达和美联储的不安情绪影响，亚洲股市因科技股下跌而下跌",
+      "provider": "Google Translate"
+    },
+    "1a36d4e8ca6ef2fb8c58cc217118f2f27324d732db6a2116b75f45f213c94a16": {
+      "original": "Without Ocasio-Cortez, US progressives scramble to find a 2028 presidential candidate",
+      "translated": "没有奥卡西奥-科尔特斯，美国进步人士将竞相寻找 2028 年总统候选人",
+      "provider": "Google Translate"
+    },
+    "7ad6753d441e3100afd93370cc734441636b3cb57f5d967388bb8cbeba81230a": {
+      "original": "Gold subdued with Fed rate decision on tap",
+      "translated": "美联储利率决定即将到来，金价下跌",
+      "provider": "Google Translate"
+    },
+    "6fd8d5665e5d6c4d2007859b80ef7af55a44865e4ebb2e0c8ba8fcf89a3c84f7": {
+      "original": "Nigeria's Dangote group plans $68 billion expansion across Africa",
+      "translated": "尼日利亚丹格特集团计划投资 680 亿美元在非洲扩张",
+      "provider": "Google Translate"
+    },
+    "72bbdd9be624d3f010bf42c4aa332e3da4a292254fe19cb61708e476092649e1": {
+      "original": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+      "translated": "亚洲股市面临人工智能波动和美联储利率测试：市场总结",
+      "provider": "Google Translate"
+    },
+    "f76384beba8a4c2d1475db11ff269fe433484f054f3ad7811d2b1850c040abb0": {
+      "original": "Cracks Emerge in Memory Supercycle After Threats to AI Demand",
+      "translated": "人工智能需求受到威胁后，内存超级周期出现裂痕",
+      "provider": "Google Translate"
+    },
+    "5ca1d820fb058c7eb54389adbae006590b99cf5736565986db06d0d5396f468a": {
+      "original": "Singapore Exchange Aims to Start Prediction Market in Asia First",
+      "translated": "新加坡交易所计划首先在亚洲启动预测市场",
+      "provider": "Google Translate"
+    },
+    "3b3957ad327cfb601a81a9b5cd3f9b0d78f7e04424e9422b339b2ffeee88ab16": {
+      "original": "Cboe Teams Up With Ondo Finance to Explore Tokenization Push",
+      "translated": "Cboe 与 Ondo Finance 合作探索代币化推动",
+      "provider": "Google Translate"
+    },
+    "4a512611cdc1961b93c966a0820fde7de57a870668cc4f7452b25381cd8b89b8": {
+      "original": "China ‘Gravely Concerned’ by Report That CIA Helps US AI Firms",
+      "translated": "中国对中央情报局帮助美国人工智能公司的报道“严重关切”",
+      "provider": "Google Translate"
+    },
+    "4cfd950717b67a39007d55892084c12d1f77f2bd9d3154d65fbbb4cba9c98854": {
+      "original": "Houthis Injure 13 in Strike on Saudi Prince Alwaleed’s Tower",
+      "translated": "胡塞武装袭击沙特王子阿尔瓦利德大厦 造成 13 人受伤",
+      "provider": "Google Translate"
+    },
+    "41bbb3d6fd44985417e56d597f3d469d5eb536a6d0cf72aef0df4b7312c5faaa": {
+      "original": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
+      "translated": "美联储鹰派情绪已达到顶峰，且已被消化：盘点",
+      "provider": "Google Translate"
+    },
+    "9f29b2b71ffbd24c11d8c7d2130fd9e8e8ce88d4c45412593e5fd0dcf578888c": {
+      "original": "Malaysia Said to Grant US Request on AI Project to Counter China",
+      "translated": "据称马来西亚同意美国关于人工智能项目对抗中国的请求",
+      "provider": "Google Translate"
+    },
+    "cba97c305f90ec323bcf14ec6995a218e0dbd07156764f71fd8cc1eebd9e863b": {
+      "original": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "translated": "美联储利率决定前黄金交易窄幅波动",
+      "provider": "Google Translate"
+    },
+    "029d24de4849213e486c49fe136aa8017b41c3e4a041d05d366532e3f0a13f3c": {
+      "original": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
+      "translated": "越南称美国贸易协议在特朗普大厦揭幕几天后完成",
+      "provider": "Google Translate"
+    },
+    "e8d1f120313030ee5cd7935840117b681127a5871d7ba3c3cc88ea727f8f72a2": {
+      "original": "Air France-KLM, Ryanair Show Split in European Airline Stocks",
+      "translated": "法航-荷航集团和瑞安航空显示欧洲航空公司股票分拆",
+      "provider": "Google Translate"
+    },
+    "33bf41e66212e9117b12c091640b3b67464e6f318c0590d22a111a2680fbd4c3": {
+      "original": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+      "translated": "由于盈利不确定性，花旗将韩国 Kospi 目标下调 25%",
+      "provider": "Google Translate"
+    },
+    "e9c6bc9e9cd96c0c5af199c44ac528cbddf1656799bf121989011f2f0efa697e": {
+      "original": "Oil Steadies But Middle East Tanker Attacks Keep Market on Edge",
+      "translated": "油价稳定，但中东油轮袭击令市场紧张",
+      "provider": "Google Translate"
+    },
+    "75657660334ad845977045aae096a3387a2176eb0bc0ef9af3280f1c950ddac8": {
+      "original": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
+      "translated": "策略师称澳元兑新西兰元已因利率分歧见顶",
+      "provider": "Google Translate"
+    },
+    "cf2bf4e37412e7d7e3ca0a7ee7a9e24af818ad3072aa0cb66035da411ad32717": {
+      "original": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks",
+      "translated": "随着交易员关注人工智能贸易风险，美国国债大幅上涨",
+      "provider": "Google Translate"
+    },
+    "9ba807fb3e91b7cefda360badec772217a421cd05bf91ac6c23ef86e846df19e": {
+      "original": "California Lawmakers Seek to Embed Safety Auditors in AI Companies",
+      "translated": "加州立法者寻求在人工智能公司中嵌入安全审计员",
+      "provider": "Google Translate"
+    },
+    "daf9a78fb037be572a62c0d3405fb93a8340c61db044f8e3fc200256327fe6f7": {
+      "original": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
+      "translated": "Capital Power 同意 Apollo、CPP Investments 以 98 亿美元收购",
+      "provider": "Google Translate"
+    },
+    "396fdf570ade1774acde5d4c63b9142a8930910c290c67f88b1012cc8fff364f": {
+      "original": "China’s Export Machine Roared On in November",
+      "translated": "11月中国出口机器呼啸而过",
+      "provider": "Google Translate"
+    },
+    "e76039cab8e6916fe3c0e6b3269dd9cd5c808a569e10130e80157a3cbff6aba4": {
+      "original": "China’s Politburo Sticks to Policy Playbook While Quietly Sharpening Focus on Tech",
+      "translated": "中国政治局坚持政策剧本，同时悄悄加强对科技的关注",
+      "provider": "Google Translate"
+    },
+    "96ad35e0a2418420138f6ee68f3d95e84b2cba5c8a00c70c7d219148eadaf671": {
+      "original": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
+      "translated": "在太空竞赛中远远落后的欧洲刚刚提高了火箭产量",
+      "provider": "Google Translate"
+    },
+    "ecc8bd1c4c89b6b61f44abd5ea8dbd18736522ff73992b7e33eecea1909b15a0": {
+      "original": "Fed’s Signals About Future Policy Are Key For Dollar",
+      "translated": "美联储关于未来政策的信号对美元至关重要",
+      "provider": "Google Translate"
+    },
+    "cfcd8716d2b9eff3d22c7b9092a133d43081df7f100346fe07480632a62cb8c4": {
+      "original": "Energy & Utilities Roundup: Market Talk",
+      "translated": "能源与公用事业综述：市场讨论",
+      "provider": "Google Translate"
+    },
+    "85b8617185706fdf617f00d4095ccf27f9df326552c113281991006b2c66b48a": {
+      "original": "Samsung to Buy Modexus Solutions",
+      "translated": "三星将收购 Modexus 解决方案",
+      "provider": "Google Translate"
+    },
+    "04417574654231924d0918a5d238e98abd4db0a60eb4e84027fe304b23bd4aba": {
+      "original": "Exclusive | Cyber Startup Method Raises $140 Million to Secure Critical Services",
+      "translated": "独家| Cyber Startup Method 融资 1.4 亿美元以保护关键服务",
+      "provider": "Google Translate"
+    },
+    "92034ef25a5de02bdfe050bbb76e16a57810cb342bb2a7c4d7c7ae426b521be3": {
+      "original": "Buffett’s Investments Traced the Rise and Fall of American Brands",
+      "translated": "巴菲特的投资追踪了美国品牌的兴衰",
+      "provider": "Google Translate"
+    },
+    "f7a152e2d371b522567aa07e90c7630ec15b50dbc324a71f37d35fc2fcf13a03": {
+      "original": "BlackRock American Income Trust Plc - Total Voting Rights – Company Announcement",
+      "translated": "BlackRock American Income Trust Plc - 总投票权 - 公司公告",
+      "provider": "Google Translate"
+    },
+    "0225e74b27f29ff6a3d2f59da52d26938daf9006fcadbda94afe16882d167fbf": {
+      "original": "Nordea ICAV ETF - Net Asset Value(s) – Company Announcement",
+      "translated": "Nordea ICAV ETF - 资产净值 - 公司公告",
+      "provider": "Google Translate"
+    },
+    "27ba10e153072f25d48fbb9de8c41d6218d15ab93200c6abab418d338ba53490": {
+      "original": "Summary of Inwido's Capital Markets Day 2026 – Company Announcement",
+      "translated": "Inwido 2026 年资本市场日摘要 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "8bcbb337122f23d0a7aaf0162d52c27cb9f0efdafec8923f42829fc6a45b1a2e": {
+      "original": "INDEXO Grupas finanšu kalendārs 2027. gadam – Company Announcement",
+      "translated": "INDEXO Grupas finanšu kalendārs 2027. gadam – 公司公告",
+      "provider": "Google Translate"
+    },
+    "4cf126a2ee47fbf9d05086a939571f986ada9029b99c3e035f29db9b997086e8": {
+      "original": "Devyser announces new financial targets",
+      "translated": "Devyser 宣布新的财务目标",
+      "provider": "Google Translate"
+    },
+    "e62d15d389beb82c9058b7a23cdbb6abea0d52baa805b4dc31a4222cfad3030b": {
+      "original": "Submit your questions: What happens if AI cracks encryption?",
+      "translated": "提交你的问题：如果人工智能破解加密会发生什么？",
+      "provider": "Google Translate"
+    },
+    "6b780477554838516d22c842c407c8e41abe46ce914f4ccfedd4594e2627d3b1": {
+      "original": "Buffett and the lost age of corporate transparency",
+      "translated": "巴菲特和企业透明度的逝去时代",
+      "provider": "Google Translate"
+    },
+    "a7a09cd0f784a2e68005ad7d25ee45435a82636c848c8c6e2f1724c9c8a546be": {
+      "original": "Death to sneakers",
+      "translated": "运动鞋之死",
+      "provider": "Google Translate"
+    },
+    "de90828297564afcc4e93458d19800dbde2862292decd5c466ecdeeda8ca666c": {
+      "original": "Singapore overtakes Ireland for US corporate tax savings",
+      "translated": "新加坡在美国公司税节省方面超过爱尔兰",
+      "provider": "Google Translate"
+    },
+    "991dbb5a1af5ecc84820cda0630e9655f2b7dd0de6ca893b203f1d1f3625174b": {
+      "original": "The tax scheme that funded a coal baron’s private jets",
+      "translated": "资助煤炭大亨私人飞机的税收计划",
+      "provider": "Google Translate"
+    },
+    "0b832f895399bde4ef8f1bb326491e0c6ff1ab4f19a60aee83511dd9f47ab235": {
+      "original": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+      "translated": "随着加密货币价格暴跌，特朗普媒体集团 25 亿美元的比特币押注落空",
+      "provider": "Google Translate"
+    },
+    "a6268193f2f37bc1a90c49006da69b582f8a5c0f61ab2f49d8563e20646b2cf7": {
+      "original": "Scotland’s oil and gas specialists turn to defence as North Sea dries up",
+      "translated": "随着北海干涸，苏格兰石油和天然气专家转向防御",
+      "provider": "Google Translate"
+    },
+    "45922771d5e479ba7304c7256ddead03d668bf38c9465e479f985f92da526195": {
+      "original": "Flutter fights $1.2bn in tax demands as disputes pile up",
+      "translated": "随着争议不断堆积，Flutter 对抗 12 亿美元的税收要求",
+      "provider": "Google Translate"
+    },
+    "eba45b2cb54ae4b9dcf0f078d7b23b2d235ced2fb04275534f3c643a06ea15bf": {
+      "original": "China shock 2.0 is shaking global trade",
+      "translated": "中国冲击2.0正在撼动全球贸易",
+      "provider": "Google Translate"
+    },
+    "ce3e4f1b8f822a5e0b4fe05ee6c8b826f04082558feb66932cb18c0fc9b00cd1": {
+      "original": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "translated": "美国加大对伊朗石油制裁力度，胡塞武装袭击利雅得塔造成13人受伤",
+      "provider": "Google Translate"
+    },
+    "bfd84ce9cae5cbc8624a41082639778d1653fc0fd688882bd30ac3e8963798d4": {
+      "original": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "translated": "杰米·戴蒙 (Jamie Dimon) 和大卫·所罗门 (David Solomon) 将出席白宫人工智能安全会议",
+      "provider": "Google Translate"
+    },
+    "baf474c0b83e2012f828ceb1456b1ff2f1bc1edf904cdc42dafb33ea41f71258": {
+      "original": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+      "translated": "以色列距离后内塔尼亚胡时代仅差一票。这是可能改变的",
+      "provider": "Google Translate"
+    },
+    "8ffd143a1f28688260df3f7ed311b6b93ba7935912a12e3d3d502bf01da1f964": {
+      "original": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
+      "translated": "花旗大幅降低了这一关键的人工智能贸易驱动指数的目标，但仍提供超过 40% 的上涨空间",
+      "provider": "Google Translate"
+    },
+    "1edc1345d213706ec3ccb83b16270e1a7ed577496b5ab65835e06921bd9d12f4": {
+      "original": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "translated": "据报道，随着美国提出芯片转移指控，Megaspeed 高管与中国间谍机构有联系",
+      "provider": "Google Translate"
+    },
+    "41ae90def5246ef649368ab515b9c20fca1fe8f31f93ca21f5bfd3d892597ec5": {
+      "original": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "translated": "特朗普助手娜塔莉·哈普（Natalie Harp）向美联储董事会成员发送电子邮件要求降息",
+      "provider": "Google Translate"
+    },
+    "281bfad85eb3002e1c99766184ee9dd2d1b8e2a8d2f881cc4e12a2db51dd38a8": {
+      "original": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+      "translated": "中国在特朗普和习近平会晤之前秘密试用地震学家：路透社",
+      "provider": "Google Translate"
+    },
+    "974a13493895d3218588c98d494edfac8fe50ab2773e96ce5fe94db202bcba8b": {
+      "original": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "translated": "由于经济学家警告明年生产者通货紧缩，中国的通胀提振正在失去动力",
+      "provider": "Google Translate"
+    },
+    "0f3e4c9a1bef6280bde51de0589f82d0e36f4a915e39a239e75cba57abd89767": {
+      "original": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "translated": "在美联储政策裁决之前，特朗普要求“所有国家”的最低利率",
+      "provider": "Google Translate"
+    },
+    "e00477f4cab8e10d5f2bf019563d13ca5bead5d13d35c62e67676548055b323e": {
+      "original": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "translated": "ChatGPT 为 Tumbler Ridge 大规模枪击事件生成了生动的暴力场景：法庭文件",
+      "provider": "Google Translate"
+    },
+    "3ce6fb462009c6e34b3a2fea71c7b0ad1c400250f9afedc84439e6e02614ad7b": {
+      "original": "Rates are going higher tomorrow, says Jim Cramer",
+      "translated": "吉姆·克莱默 (Jim Cramer) 表示，明天利率将会上涨",
+      "provider": "Google Translate"
+    },
+    "44e8fa88be3f75567b135e88d64000812185f8e84dd6d84673ec90474c89ac55": {
+      "original": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+      "translated": "Marvell 首席执行官为 Lumentum 交易辩护，尽管股票遭到抛售，但仍宣扬盈利潜力",
+      "provider": "Google Translate"
+    },
+    "b0d6959e1f2ddc945a5ddc37d108dd74ca0d3d98da84e2f2f7793696496e05ad": {
+      "original": "Cramer's lightning round: Copart 'is a winner'",
+      "translated": "克莱默的闪电回合：Copart“是赢家”",
+      "provider": "Google Translate"
+    },
+    "fc1bd2d8192d31ff6c6de9ef741f6f43b1ab8f6cd034caa0a3976b3e453c76b3": {
+      "original": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why",
+      "translated": "吉姆·克莱默表示，提高利率并不能解决美国的通胀问题。原因如下",
+      "provider": "Google Translate"
+    },
+    "c3f31f5f7773bccbc8bae637a69866c21651497f41403c9bafd7e7d724d0cf13": {
+      "original": "Hong Kong tycoon Dickson Poon faces HK$1.5m fine, 3-year ban for insider trading",
+      "translated": "香港大亨潘迪生因内幕交易面临150万港元罚款及三年禁令",
+      "provider": "Google Translate"
+    },
+    "7aa001a83f63fadabeeb67ca4a122fca844087810f570076d70f2052c9a354c0": {
+      "original": "From AI to the World Cup: what were Hong Kong’s top Google searches of 2026?",
+      "translated": "从人工智能到世界杯：2026 年香港最热门的 Google 搜索是什么？",
+      "provider": "Google Translate"
+    },
+    "fa2d352b68ebb3865cd8546a163f2b6ceee5fdc2e7083eb153bbe650bf39281e": {
+      "original": "Chinese EVs lose global market share despite export surge as domestic sales fall",
+      "translated": "尽管出口激增，但国内销量下降，中国电动汽车失去了全球市场份额",
+      "provider": "Google Translate"
+    },
+    "65cb0244b43dbfc4ccb232e9f2c317a156275cd61f7a4d5fab6573de93339822": {
+      "original": "Japan resists unreasonable US demands to fund small nuclear reactors",
+      "translated": "日本抵制美国资助小型核反应堆的无理要求",
+      "provider": "Google Translate"
+    },
+    "2be9091573007dafa8400ecba07894083b070c20473ef4a210305965f58e3705": {
+      "original": "Cathay Pacific self check-in system back online after glitches",
+      "translated": "国泰航空自助值机系统出现故障后恢复上线",
+      "provider": "Google Translate"
+    },
+    "b452bf346685350a8dd46ab21b13f75245b23daed632846695ecd1e619dc00f3": {
+      "original": "Chinese carmakers’ Canada bid; machinery giants eye full automation: 7 EV reads",
+      "translated": "中国汽车制造商竞标加拿大；机械巨头着眼于全面自动化：7 EV 读数",
+      "provider": "Google Translate"
+    },
+    "1d54e07f00e9f822723fb990cdd51a6ca58c925e6cd3121d60d26ddd5c5d8400": {
+      "original": "Booking exemptions planned for more non-peak days under northbound travel scheme",
+      "translated": "北行旅游计划计划在更多非高峰日提供预订豁免",
+      "provider": "Google Translate"
+    },
+    "669d265bf4dccc4b96f3b1212065de60ba88966f11d71531f86b7814b8e62c42": {
+      "original": "Michelle Yeoh hailed as ‘pride of Malaysia’ over US$25,000 Jacky Liang donation",
+      "translated": "梁学友捐款25,000美元，杨紫琼被誉为“马来西亚的骄傲”",
+      "provider": "Google Translate"
+    },
+    "c502577b3a9974c830d5229937fa3d5d465497cde33538e20860f13080d418ed": {
+      "original": "Vietnamese woman gets 12 years’ jail for Malaysian teen’s death in drunken crash",
+      "translated": "越南女子因醉酒撞死马来西亚青少年而被判入狱12年",
+      "provider": "Google Translate"
+    },
+    "ca18f0a7bc88b8be03b9398ddbcd1bd71c6598d467432aa93ccff857a4f51f7e": {
+      "original": "Elderly driver arrested after knocking down pedestrian, causing serious injury",
+      "translated": "老司机撞倒行人造成重伤被捕",
+      "provider": "Google Translate"
+    },
+    "ffa0d1aa2218db271484579e605921fb861b76f5f3b868a84aec4e1bb6835974": {
+      "original": "Review | Ah Girl: razor-sharp Singapore drama views a divorce through children’s eyes",
+      "translated": "评论 | 《啊女孩》：尖锐的新加坡戏剧通过孩子的视角看待离婚",
+      "provider": "Google Translate"
+    },
+    "470200fd054d81d109f12b6411d7a7c02b27d6de7d7b19f2be8a4d5d605e67cc": {
+      "original": "Project FireSafe: Latest News and Updates",
+      "translated": "FireSafe 项目：最新新闻和更新",
+      "provider": "Google Translate"
+    },
+    "550f8d2eaa9fa20daa4088fb62dece05b0ec58cdc744f5b731191febc06e6a3a": {
+      "original": "New scheme Project FireSafe addresses gaps in fire preparedness",
+      "translated": "新计划 FireSafe 解决了火灾准备方面的差距",
+      "provider": "Google Translate"
+    },
+    "66d734c33de3c46e45d430b51a4e35fc5149c0a2f4795ea906f3b82603f0f95b": {
+      "original": "Howtelevision 9-Mos Net Y62.00M Vs Net Y128.00M",
+      "translated": "Howtelevision 9-Mos 净值 Y62.00M 与净值 Y128.00M",
+      "provider": "Google Translate"
+    },
+    "42085d94375cb0f39c3026c88c75f5690af7cd67618fe6de82882fc0ff97a048": {
+      "original": "MarketWatch: Stock Market News - Financial News",
+      "translated": "MarketWatch：股市新闻 - 财经新闻",
+      "provider": "Google Translate"
+    },
+    "64a5efa8c3053545ce1eafe4cd0fdffefa055b00ed4d01d4f5df1a85370c2dee": {
+      "original": "688631 | Nanjing LES Information Technology Co. Ltd. A Profile",
+      "translated": "688631 |南京莱斯信息技术有限公司A简介",
+      "provider": "Google Translate"
+    },
+    "36cafc6c5674d02a6ec374c6f5ae4b3f57a7933eb77b030fb48e4fc796e728a6": {
+      "original": "301082 | Jiusheng Electric Co. Ltd. A Profile",
+      "translated": "301082 |九盛电气有限公司简介",
+      "provider": "Google Translate"
+    },
+    "499b5ee036b27c22c7e838eef4e4171f8ec165e214b51ef8b0eea20c24698351": {
+      "original": "SPX | S&P 500 Index Overview",
+      "translated": "SPX |标准普尔 500 指数概览",
+      "provider": "Google Translate"
+    },
+    "dc78b7e315f025e2d71c30fc3aac70b9c7c77102f4f1b9c62c612721e4eff738": {
+      "original": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "translated": "分析师称，由于 SpaceX 合并已不再可行，特斯拉股价可能再下跌 26%",
+      "provider": "Google Translate"
+    },
+    "e039f22c23dc1d80b57f87e5cbf60434bd6a1949058580a252d5d35dd27bd597": {
+      "original": "Workhorse Group Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，Workhorse Group Inc. 股价周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "84000fba3f4f72a8fb38e5f61c3fdeee1d7c9740550c5eca6f6427d5d6625fdc": {
+      "original": "TherapeuticsMD Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，TherapeuticsMD Inc. 股票周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "65d7477f48c45da49d9550c1e4229834a31f2b77bd1736857a956781e016b52e": {
+      "original": "Virgin Galactic Holdings Inc. stock outperforms competitors on strong trading day",
+      "translated": "维珍银河控股公司股票在强劲的交易日表现优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "29078ed60b2ef60eb3e9bc771d469fa74eec438a4e0e6729c97c86ebad2988cb": {
+      "original": "PENN Entertainment Inc. stock outperforms competitors on strong trading day",
+      "translated": "PENN Entertainment Inc. 股票在强劲交易日表现优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "6475a6b6fefc1ef37443c7fb217b9960fc78aea598af9580e07cc48bcb5d3c4d": {
+      "original": "Lamb Weston Holdings Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，兰姆韦斯顿控股公司 (Lamb Weston Holdings Inc.) 股价周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "e7e7e87301fc34ed128d7690fec6c18c3d642f39e80d31635ccb1e20babc371d": {
+      "original": "CarMax Inc. stock underperforms Tuesday when compared to competitors despite daily gains",
+      "translated": "尽管每日上涨，但与竞争对手相比，CarMax Inc. 股价周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "2ccd2b93ec00c292c93e90bc10dce748c39757a923a051cb2e33a438ea086dc5": {
+      "original": "Steel Dynamics Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，Steel Dynamics Inc. 股票周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "64eaa5a0bcc472425ce7e897a89c8e9195c91b2103aef213860c1b7fa917a880": {
+      "original": "Ford Motor Co. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，福特汽车公司股价周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "5e862f6ac3ae87ded27731e8eb9162acfcd4dfd20e86af81fa4b2b2553b9b816": {
+      "original": "Constellation Energy Corp. stock falls Tuesday, underperforms market",
+      "translated": "星座能源公司 (Constellation Energy Corp.) 股价周二下跌，表现逊于大市",
+      "provider": "Google Translate"
+    },
+    "aeb60e37876cfd5fcfd9985c4bdf41028fc34e767b50961db70ea8830e7e458d": {
+      "original": "Stryker Corp. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，史赛克公司股票周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "5a5b11fed81ad12441ded85cdb327a0b8f5bef312fdf4b8c5e2c6cc2da880f36": {
+      "original": "Vertex Pharmaceuticals Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比，福泰制药公司 (Vertex Pharmaceuticals Inc.) 股价周二表现不佳",
+      "provider": "Google Translate"
+    },
+    "19876b17100236d30eff8a9d380dff6d20d1bfafd1ab8784538d27dae0042607": {
+      "original": "Arista Networks Inc. stock outperforms competitors on strong trading day",
+      "translated": "Arista Networks Inc. 股票在强劲的交易日表现优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "d02a6916dde2404e05e2b66584b1f01010635f6cd8ecc33c2ef8f4fd4a53f734": {
+      "original": "Synopsys Inc. stock outperforms competitors on strong trading day",
+      "translated": "新思科技 (Synopsys Inc.) 股票在强劲交易日表现优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "75a33ff62ffbe73f0a25c15cf7a8d76a357e0771b3f5b4f253720c97203ce9c1": {
+      "original": "NVDA Stock Could Follow Apple’s Playbook, Gene Munster Says — Even 85% Sales Growth May Not Ease 2028 Fears",
+      "translated": "吉恩·蒙斯特 (Gene Munster) 表示，NVDA 股票可能会效仿苹果的做法——即使销售额增长 85%，也可能无法缓解对 2028 年的担忧",
+      "provider": "Google Translate"
+    },
+    "96328622db4059c04d356009aeeea219d705a0cf7c5b527283109b7887f15f22": {
+      "original": "Woolies CEO’s grim admission after hack - Yahoo Finance Australia",
+      "translated": "Woolies 首席执行官在黑客攻击后严肃承认 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "3ddd1a385b63f3f119f9d12e65e9b1ccf1ec92e5fd0bd37e07ad0c5633f2f8e5": {
+      "original": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+      "translated": "据报道，特朗普直接向美联储理事发送电子邮件，敦促降低利率",
+      "provider": "Google Translate"
+    },
+    "91e66923368b44687f88340d9e83a67530591fa37e0554e4616a38bf7dadc57a": {
+      "original": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+      "translated": "INTC 股价一夜暴跌：英特尔认为 Nvidia 会抢占 AI 服务器 CPU 份额，但押注 AI 代理可以将其机会加倍",
+      "provider": "Google Translate"
+    },
+    "45bedce15c6629de7ec25caa8d6acfbdb76befcaf3012d4422e4d0a5f7182d8f": {
+      "original": "IBM Stock Edges Lower Overnight After Nearly 7% Rally: RBC Capital Raises Price Target Ahead Of Quantum Day",
+      "translated": "IBM 股价在上涨近 7% 后一夜小幅走低：RBC Capital 在量子日到来之前提高了价格目标",
+      "provider": "Google Translate"
+    },
+    "d96cb16881a4e58169c430441e3558006af0972d7228643a9c76c321ee43c444": {
+      "original": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+      "translated": "摩根士丹利下调布伦特原油预测，因 2027 年将出现盈余",
+      "provider": "Google Translate"
+    },
+    "4b265d71661a1a4546bcb0c3b960484010be055c2318fc0f9b854c0e4ddd3f0c": {
+      "original": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+      "translated": "即使苹果公司宣布中断，Cloudflare 仍否认重大中断 - NET 股价下跌",
+      "provider": "Google Translate"
+    },
+    "2673748dcf1eefde29e0bb2a9f33992af0146b8814942122f34ccadc0a69dbaa": {
+      "original": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History",
+      "translated": "亚马逊 (AMZN) 股票价格、新闻、报价和历史",
+      "provider": "Google Translate"
+    },
+    "a4b0825691b19d34e6ac66a94efa07e750b1f62215d7de46663f42b3c1d9791f": {
+      "original": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests.",
+      "translated": "您应该在 12 月 14 日之前购买 Anthropic 股票吗？这是历史的建议。",
+      "provider": "Google Translate"
+    },
+    "1f27736b6557e132dd4a5abb26c6d467ec134ac4fac56bc4df55e1f4dca4279a": {
+      "original": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+      "translated": "美联储加息美股期货下跌，英伟达文件成为焦点",
+      "provider": "Google Translate"
+    },
+    "926cca4b0d720174fca141ef2051b5516ed73c9343838a7b00ee67c50b823c26": {
+      "original": "SPDR Gold Shares (GLD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "SPDR Gold Shares (GLD) 股票价格、新闻、报价和历史 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "fdd4dc36baf166670da213d48ada4ffb1983834d400e16ed6718d45f88a2769f": {
+      "original": "Warren Buffett Said Not Buying or Selling a Share of Coca-Cola or American Express Extended Berkshire’s ‘Rip Van Winkle Slumber.’ Those Two Stocks Now Pay Greg Abel’s Berkshire More Than $1.4 Billion a Year in Dividends",
+      "translated": "沃伦·巴菲特表示，不会购买或出售可口可乐或美国运通的股票，这将延长伯克希尔哈撒韦公司的“瑞普·范·温克尔沉睡期”。这两只股票现在每年向格雷格·阿贝尔的伯克希尔哈撒韦公司支付超过 14 亿美元的股息",
+      "provider": "Google Translate"
+    },
+    "b5225e714598ee380a6f1bf1647d785f9f999282d575cbc42c83ee65ff1d832e": {
+      "original": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
+      "translated": "Jensen Huang 回归后，Nvidia 是否应该以 130 美元的价格买入？这是我的诚实看法",
+      "provider": "Google Translate"
+    },
+    "f3e28fc2adabd4a4fc588f20aab16081b8169adb9ca6cc962ab364804811852c": {
+      "original": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
+      "translated": "2027 年对冲基金中最受欢迎的 5 只机器人和自动化股票",
+      "provider": "Google Translate"
+    },
+    "4c651cd183ed21afdcc7f1bc6581ee2f0e0f1502e1690738b75c4ae2cadb9060": {
+      "original": "Chance of an AI accident 'is growing,' Microsoft president explains",
+      "translated": "微软总裁解释说，人工智能事故的可能性“正在增加”",
+      "provider": "Google Translate"
+    },
+    "ff6554f7c47c3187909b3ad35fbfadaac741fcc26dece93d37fff7c07df759ab": {
+      "original": "Synopsys surges 6.7% on strong Q4 beat and raised outlook",
+      "translated": "Synopsys 因第四季度表现强劲并上调前景而股价飙升 6.7%",
+      "provider": "Google Translate"
+    },
+    "2511487fcee7df935240c2fe6a1a673476df6f0d557b381aee0f1f4d3b4bf0b3": {
+      "original": "Lululemon stock falls on sales decline, downbeat guidance",
+      "translated": "Lululemon 股价因销售下滑和悲观指引而下跌",
+      "provider": "Google Translate"
+    },
+    "3386ca475340f16736408936f3fb40f286f0b50b9870382643300e65bd87a54e": {
+      "original": "Yahoo Finance - Stock Market Live, Quotes, Business & Finance News",
+      "translated": "雅虎财经 - 股市实时、行情、商业与财经新闻",
+      "provider": "Google Translate"
+    },
+    "f4522b1b5654fa98870e78b467b487a7b849fe2cfafcf655f695c449f3afb4e1": {
+      "original": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
+      "translated": "亿万富翁正在利用鲜为人知的期权技巧悄悄购买这 5 只人工智能股票",
+      "provider": "Google Translate"
+    },
+    "48248cb7cff51d1fbfd79d23d7b40a526e21e2bf8d717be51186de8a202dad8b": {
+      "original": "Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here’s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
+      "translated": "埃隆·马斯克 (Elon Musk) 的 SpaceX 将为太空部队发射火箭实验室的卫星。 Rocket Lab 刚刚上涨 4%。拥有 10 万美元的 65 岁老人在火箭实验室意味着什么",
+      "provider": "Google Translate"
+    },
+    "a6bc3d914a89f2abe254917da09d670e24f2b4c31b47b9f45a4a4770eefde1d9": {
+      "original": "Private markets are open to 401(k)s: What it means for your retirement savings",
+      "translated": "私人市场向 401(k)s 开放：这对您的退休储蓄意味着什么",
+      "provider": "Google Translate"
+    },
+    "1f390217df7944b5b5d25cf7713ba12e27a2537cf3e916662ad9fa9344568333": {
+      "original": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
+      "translated": "特朗普总统的股票在 2026 年上涨，但加密货币和 Truth Social 让他损失了 30 亿美元",
+      "provider": "Google Translate"
+    },
+    "516cd746c34047aaf502952c5efc983072e8583d076f4384d2778cf5aa5a6212": {
+      "original": "A 65-Year-Old Who Bought 1,000 IBM Shares at $102 Five Years Ago Just Watched It Rise 6% in a Day. Here’s How Much His Gain Has Grown",
+      "translated": "一位 65 岁的老人五年前以 102 美元的价格购买了 1,000 股 IBM 股票，结果一天之内股价上涨了 6%。这是他的收益增长了多少",
+      "provider": "Google Translate"
+    },
+    "ea3bad88ba9e2f609fca308479cdcb0031ec9bf11200b33e59da11b2e378a0a1": {
+      "original": "Nvidia investor sues board for financial damage caused by rehiring Jensen Huang",
+      "translated": "英伟达投资者起诉董事会，要求重新聘用黄仁勋造成经济损失",
+      "provider": "Google Translate"
+    },
+    "c98a90928678982e88d87d02dac6ea3bdbbe897eda751a6d6e22f2825af3d2f1": {
+      "original": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+      "translated": "特朗普为公司辩护，英伟达股价在连续 4 天下跌后波动，芯片行业试图反弹",
+      "provider": "Google Translate"
+    },
+    "5abf12f81a927000a11a6a5c0183ac9afc1a7ac31dbcef7c40ac0092c1475bd1": {
+      "original": "Nvidia's legal headache may only be beginning: Expert",
+      "translated": "专家：英伟达的法律难题可能才刚刚开始",
+      "provider": "Google Translate"
+    },
+    "cabb1ecfd063ec80b717609a2345dd74d2346cefa7ebcec574fbfd0e8c954184": {
+      "original": "Microsoft Defends AI Spending as Revenue Climbs 18% and Shareholders Reject Proposals",
+      "translated": "收入增长 18% 但股东拒绝提案，微软捍卫人工智能支出",
+      "provider": "Google Translate"
+    },
+    "bce7e3cb6f010b3df099dd7ddf40a1df91a1b16ed4bfeb66ca565bfd6f4f54b0": {
+      "original": "AppLovin shares volatile after Culper Research short report",
+      "translated": "Culper Research 做空报告发布后 AppLovin 股价大幅波动",
+      "provider": "Google Translate"
+    },
+    "5ab1f8c565c060e9f7608450b3ce8e76b0948e9778a369c866a6b508464525e2": {
+      "original": "Magna International Inc. (MG.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "麦格纳国际公司 (MG.TO) 股票价格、新闻、报价和历史 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "d641e32ba05841cf7836c1049b14edbf8ece76e3f7fb5b71f462e0ed2eb454f7": {
+      "original": "Poverty, not TikTok, drives them to migrate, say men in Senegalese fishing town",
+      "translated": "塞内加尔渔镇的男人说，是贫困，而不是 TikTok，促使他们迁移",
+      "provider": "Google Translate"
+    },
+    "1520490bf7ac6021cf9a752a5d22ebdf978bd04006ac3fcf4e8b862507c92422": {
+      "original": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+      "translated": "美国将8艘与伊朗有关的油轮从制裁名单中删除，似乎为报废扫清了道路",
+      "provider": "Google Translate"
+    },
+    "3fffd658f4427d7f7848b69316b53edc5046239bdf1417af0944e5d212bccb12": {
+      "original": "New York City teens charged with murder on subway, China protests killing",
+      "translated": "纽约青少年被控地铁谋杀 中国抗议杀人",
+      "provider": "Google Translate"
+    },
+    "3fcb4240e4ffc2176718642a776c25d4bac941870df47bc4aec08fcf8c58935b": {
+      "original": "Trump DOJ memo justifies using TikTok settlement funds to pay for triumphal arch",
+      "translated": "特朗普司法部备忘录证明使用 TikTok 和解资金支付凯旋门费用是合理的",
+      "provider": "Google Translate"
+    },
+    "ca086ff4c84765420afbb384fc7586b247b274a06bbabaa8ed2826a281053637": {
+      "original": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+      "translated": "Nvidia 律师称 Megaspeed 在客户审查期间没有提出“危险信号”",
+      "provider": "Google Translate"
+    },
+    "f87ba1d3af5fc9ff54f4f9ef303d129fe9079c8a42d4f230dc9c6dc3359c49e6": {
+      "original": "Wall Street extends the trading day, faces test of overnight liquidity",
+      "translated": "华尔街延长交易日，面临隔夜流动性考验",
+      "provider": "Google Translate"
+    },
+    "80535db99723db3dddc64ef3f09d068e6814d61b25b2f6fc82447c97dae35795": {
+      "original": "US State Department payment tool 'SHIFTS' breached in hack, NBC News reports",
+      "translated": "据 NBC 新闻报道，美国国务院支付工具“SHIFTS”遭到黑客攻击",
+      "provider": "Google Translate"
+    },
+    "2a3cf9e2ab3959cc7c80bfec6403f0a612658766c7ec098e05b3666c12c6e143": {
+      "original": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+      "translated": "美国参议员抨击英伟达为特朗普舞厅捐款是“付费播放计划”",
+      "provider": "Google Translate"
+    },
+    "b03bf257b815bc27b5f7791a77800d24100cf7e2e64c63da0f05e0ec83074ff6": {
+      "original": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+      "translated": "特斯拉、英伟达股价下跌；在美联储到来之前美国收益率和美元走软",
+      "provider": "Google Translate"
+    },
+    "839d7e3b689557ab7e17400cd7465e5e1acaa95e721ef7c5a97b86040804a043": {
+      "original": "Britain's sweeping social media ban for under-16s to begin in May 2027",
+      "translated": "英国将于 2027 年 5 月开始全面禁止 16 岁以下青少年使用社交媒体",
+      "provider": "Google Translate"
+    },
+    "4c07e50e4a5a20b760c30d6c2016e98d86a80f88d5d42e1037533752d216cd17": {
+      "original": "US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy",
+      "translated": "美国最高法院驳回英特尔、谷歌对美国机构专利审查政策的质疑",
+      "provider": "Google Translate"
+    },
+    "439363e19afc65e2c78cf8354aa67762c5b20aa22532cfda75cd03df75f3fb96": {
+      "original": "Toronto public health agency declares mpox outbreak, urges vaccination",
+      "translated": "多伦多公共卫生机构宣布MPOX爆发，敦促接种疫苗",
+      "provider": "Google Translate"
+    },
+    "b26f308199d0959732be4a3bc0f80c168e5b9c73c2a0fc1060ac7911c17fac6a": {
+      "original": "NASA unveils Nancy Grace Roman Space Telescope's 'magical' first images",
+      "translated": "美国宇航局公布南希·格雷斯·罗马太空望远镜“神奇”的第一张图像",
+      "provider": "Google Translate"
+    },
+    "c238f185205330e8ed5426739414cee9066495565aab26db76c0e850b9d101a1": {
+      "original": "Explainer: Why would the US government shut down?",
+      "translated": "解释者：美国政府为何要关门？",
+      "provider": "Google Translate"
+    },
+    "d22e42524453c9738a9b5ab3e46a90ea9494a429808b2a903d086b494065bc10": {
+      "original": "Hemp, Iran War, food stamps: what is in play as Congress weighs 'mega bill' to avert shutdown",
+      "translated": "大麻、伊朗战争、食品券：国会权衡避免关闭的“巨额法案”时正在发生什么",
+      "provider": "Google Translate"
+    },
+    "ed6f39b9768ddd8500099c82a726a699fb5c4c321273cc6008555f626a0c6d71": {
+      "original": "Oil Holds Three-Day Drop as Ample Supply Outweighs Ship Attacks",
+      "translated": "石油连续三天下跌，供应充足超过船只袭击",
+      "provider": "Google Translate"
+    },
+    "c2c71137df645188670a67beaab1dafc4530fddaeb4e5b19e3addb0d05de0b61": {
+      "original": "Trump Threatens Troop, Ukraine Aid Cuts If Government Shuts Down",
+      "translated": "特朗普威胁称，如果政府关门，乌克兰将削减军队和援助",
+      "provider": "Google Translate"
+    },
+    "3fc8e1099e464a4d457b3cddff4fcbcd0121424366f0b9f80710d6e883eb2d86": {
+      "original": "Nvidia Blocked Some Super Micro Deals Over Concerns About Smuggled Chips",
+      "translated": "英伟达因担心走私芯片而阻止了一些超微型交易",
+      "provider": "Google Translate"
+    },
+    "37a479e1884627c9b6fd53e53c86092c94ac9edabcdde9bddaf01b60137e1500": {
+      "original": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap",
+      "translated": "英伟达陷入困境扰乱人工智能交易，亚洲股市下跌：市场结束",
+      "provider": "Google Translate"
+    },
+    "662b62618f0426aaba18292577b38b77f70633975f6d35a872ef200a56990066": {
+      "original": "Schumer Vows ‘Total Overhaul’ of Tax Code on Democratic Agenda",
+      "translated": "舒默誓言在民主议程上“全面改革”税法",
+      "provider": "Google Translate"
+    },
+    "363b907e302a598a32361dc38bf0635887d8170f66e9b92cbbb4c7f08e89426c": {
+      "original": "Disappointing Wage Growth Is the Real Reveal in the Jobs Report",
+      "translated": "就业报告中真实揭示的工资增长令人失望",
+      "provider": "Google Translate"
+    },
+    "ff2c06e4c17f9c7c9df153ddc06447686f2aa49c2141f5cdbf2e99e63a987ed4": {
+      "original": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+      "translated": "特斯拉和 SpaceX 在陷入僵局后结束合并谈判",
+      "provider": "Google Translate"
+    },
+    "32b81c319933c3877a3f96d5370d77b1910a753026d98c6e29fea7397363b1a5": {
+      "original": "Nvidia Board Asked If Top Lawyer Would Resign When CEO Came Back",
+      "translated": "英伟达董事会询问首席执行官回归后顶级律师是否会辞职",
+      "provider": "Google Translate"
+    },
+    "f637adb1fd1f9f8d3bf4f8224194eb43b959da0dd39d6267a93c460f5d208337": {
+      "original": "Nvidia’s Teter Left Congress With Doubts, Transcript Shows",
+      "translated": "文字记录显示，英伟达的泰特让国会心存疑虑",
+      "provider": "Google Translate"
+    },
+    "c8a9c57a922b64a2644d6b41a6c8a101cb6f941a697f266a50f793d0e9b655dc": {
+      "original": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense",
+      "translated": "Coinbase、贝莱德加强比特币技术防御",
+      "provider": "Google Translate"
+    },
+    "c8f1b7df4939259bd8a055c5085a9aacb40cc2dab226270e39e1c650fe735f22": {
+      "original": "Michael Saylor’s $24 Billion Crypto Hangover Fuels Backlash",
+      "translated": "Michael Saylor 的 240 亿美元加密货币宿醉加剧了强烈反对",
+      "provider": "Google Translate"
+    },
+    "d13f7c5a58fe08336568cec2f74384b602b59f87fcda489daf0c10ade58c385d": {
+      "original": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
+      "translated": "英伟达引领科技股抛售，纳斯达克 100 指数下跌 2%：市场总结",
+      "provider": "Google Translate"
+    },
+    "4577a35bb076ec470391d2dbdc9abc38a86665c8c1b15f19cdbba642e494bed5": {
+      "original": "New Sleep Drug Heralds Start of Potential Blockbuster Treatments",
+      "translated": "新的睡眠药物预示着潜在的重磅药物治疗的开始",
+      "provider": "Google Translate"
+    },
+    "a8544253997b54236f6264a4fe93efef411f8d601ea9695666005309eed1a8aa": {
+      "original": "Japan’s Trillion-Dollar Homecoming Trade Unravels in Six Weeks",
+      "translated": "日本数万亿美元的回国贸易在六周内瓦解",
+      "provider": "Google Translate"
+    },
+    "532bedfc658126add83b6bbb6bb9575daa376ad52d6f03d40afb3e6e994ecd6c": {
+      "original": "China’s Cheap Money Prompts Mining Giant Fortescue to Sell Bond",
+      "translated": "中国的廉价资金促使矿业巨头福蒂斯丘出售债券",
+      "provider": "Google Translate"
+    },
+    "228ebf75b72e036d7db94435e981ff57523566527b9cb09b10a40bda016a20c4": {
+      "original": "The 10 Best Books of 2026",
+      "translated": "2026 年 10 部最佳书籍",
+      "provider": "Google Translate"
+    },
+    "a66fafe971d0da659e15ac73223f96d2fa5a8906d36a4d41dc635d65652e23b3": {
+      "original": "Small Importers Worry About Customs Crackdown",
+      "translated": "小型进口商担心海关打击",
+      "provider": "Google Translate"
+    },
+    "580b19bd027b13c31a7ca74eec023805ca0b2499faec7d9038e8e89ee86056da": {
+      "original": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+      "translated": "沃伦·巴菲特和查理·芒格如何建立有史以来最伟大的商业伙伴关系",
+      "provider": "Google Translate"
+    },
+    "b7510f83dbe3aa4c35cf5a7a39c50b094cd538e6fe47a4cc521c1e5bfa7f4220": {
+      "original": "Arizona Was a Model for School Choice. Now Democrats Want to Rein In Vouchers.",
+      "translated": "亚利桑那州是择校的典范。现在民主党想要控制优惠券。",
+      "provider": "Google Translate"
+    },
+    "a2a0767b527fabfd584235b6b077a009854cc73a7ff3f5ed07388efd6ed8c46c": {
+      "original": "The Agony and Awkwardness of Running With the Boss: ‘I Exploded With Sweat’",
+      "translated": "与老板一起奔跑的痛苦和尴尬：“我汗流浃背”",
+      "provider": "Google Translate"
+    },
+    "0d9538c8c60345dfc93be81b42aed1b8f3cb0e15cde352dc1f712d60d762662b": {
+      "original": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
+      "translated": "看看台湾希望阻止中国的无人机“地狱景观”",
+      "provider": "Google Translate"
+    },
+    "fe540264757b417cd08dbb8e5d538eb2f349c6e565718591236817535535cde4": {
+      "original": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
+      "translated": "摩根大通性侵犯诉讼问题层出不穷",
+      "provider": "Google Translate"
+    },
+    "aa8467f2b8a917aea2a1a28e3f974e8899d23e2ada3415be70ff6e2f171f8395": {
+      "original": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
+      "translated": "国会议员支持改革英国脱欧并使英国与欧盟一些规则保持一致的立法",
+      "provider": "Google Translate"
+    },
+    "6aa440e7f4de405aac08173d6f901eea2ee33fff505ddb2c2f99420dfbcc78eb": {
+      "original": "UK users face ID checks on social media sites to stop under-16s bypassing ban",
+      "translated": "英国用户在社交媒体网站上面临身份检查，以阻止 16 岁以下儿童绕过禁令",
+      "provider": "Google Translate"
+    },
+    "70c15eae93b9a45a65b1a4d15df86b6b23fd4143ad4a2094da7d953be6bfe514": {
+      "original": "Japanese trading house buys Gen Z wellness brand Kitsch",
+      "translated": "日本贸易公司收购 Z 世代健康品牌 Kitsch",
+      "provider": "Google Translate"
+    },
+    "ae189a7f04fa37e81a968c6299a556dc1e045179cd10c2805461dd67a67b4bd0": {
+      "original": "The City must be freed to function",
+      "translated": "城市必须自由运转",
+      "provider": "Google Translate"
+    },
+    "7f5483afb41d4560c20f5bf8667826654baea5ae2f963f89fe134fdd6b06b059": {
+      "original": "Korn Ferry Board Declared Quarterly Cash Dividend – Company Announcement",
+      "translated": "光辉国际董事会宣布季度现金股息 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "2b7a4348ec2d446b79d41cb1b203e75acb5055d7cc74ab4a2a37247a3a7fcb70": {
+      "original": "Primaris REIT Announces Distribution for December 2026",
+      "translated": "Primaris REIT 宣布 2026 年 12 月分配",
+      "provider": "Google Translate"
+    },
+    "0af49731733e77c7d39a9e66056a3ecdfd1e38982495a4c9261532896136a665": {
+      "original": "Carney gears up for electoral test as Trump fears fade in Canada",
+      "translated": "随着特朗普在加拿大的担忧消退，卡尼准备进行选举测试",
+      "provider": "Google Translate"
+    },
+    "3228edd2f882a39cd7c226b8990698dd245d1d600f159f2681c2930e5a049170": {
+      "original": "UK demands India ‘immediately’ resolve whisky trade dispute",
+      "translated": "英国要求印度“立即”解决威士忌贸易争端",
+      "provider": "Google Translate"
+    },
+    "8cdf1bce715d69650a1425b297c2565621e1d5fa1739048dfe53d8411a6eec62": {
+      "original": "The BBC needs a sustainable financial future",
+      "translated": "BBC 需要一个可持续的财务未来",
+      "provider": "Google Translate"
+    },
+    "e499b47fd6dda81218b560ba7b984c756d24ff52f6685d2eb1cd39c75ab18dc6": {
+      "original": "European Business Schools",
+      "translated": "欧洲商学院",
+      "provider": "Google Translate"
+    },
+    "7834e5642392b14bcb3564ce461aa830df34b66dcf2b13c1dd0ac9cd1f824b3a": {
+      "original": "Reducing friction isn’t always a good idea",
+      "translated": "减少摩擦并不总是一个好主意",
+      "provider": "Google Translate"
+    },
+    "5b274fa639fb46e3a13e63de5ef68720ffa815cd0839d098900f09d18162c5cb": {
+      "original": "Lula needs to do much more to save the Brazilian Amazon",
+      "translated": "卢拉需要采取更多行动来拯救巴西亚马逊",
+      "provider": "Google Translate"
+    },
+    "eff0e8bd3b6f1ede0433dd7e6c77b650312d2702040f37211c123582d9555404": {
+      "original": "Fidelity Emerging Markets Limited - Transaction in Own Shares – Company Announcement",
+      "translated": "富达新兴市场有限公司 - 自有股份交易 - 公司公告",
+      "provider": "Google Translate"
+    },
+    "f83c7adca947831295be15c669bcac720f98ab55c4eb8264eec83c7f76d043ca": {
+      "original": "Canadian Investment Regulatory Organization Trading Halt - PALI.WT – Company Announcement",
+      "translated": "加拿大投资监管组织暂停交易 - PALI.WT – 公司公告",
+      "provider": "Google Translate"
+    },
+    "72211f5abb26446376506997bd6f27a64c5fd5c76f66614e301bda8567c65441": {
+      "original": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+      "translated": "下任欧洲央行行长誓言在债券市场动荡时“采取果断行动”",
+      "provider": "Google Translate"
+    },
+    "b4bc90c8637d9ed9aefe67dae64c275daa46b8442f07590aeadcc32132c5385e": {
+      "original": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+      "translated": "SpaceX合并谈判陷入困境，特斯拉面临寻找新增长动力的压力",
+      "provider": "Google Translate"
+    },
+    "cb17e1bca86b95a591c95edd7fb918765037314390c9580978a242bcd3614537": {
+      "original": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "translated": "CNBC 的《中国连线》时事通讯：跨国公司面临的日益严峻的困境",
+      "provider": "Google Translate"
+    },
+    "017bbab639f71b19abdcb4e2836733b9fa8c8b3f2b3e2358a87806948dc72a75": {
+      "original": "Jensen Huang failed as a leader over the past year, says Deepwater's Gene Munster",
+      "translated": "Deepwater 的吉恩·蒙斯特 (Gene Munster) 表示，黄仁勋在过去的一年里作为领导者失败了",
+      "provider": "Google Translate"
+    },
+    "7e02fc65500f0572f20622078116e590aadd5a2b1b3bde562fd22f8152850370": {
+      "original": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "translated": "主要 401(k) 提供商面临多天中断：如何保护您的退休储蓄免受网络威胁",
+      "provider": "Google Translate"
+    },
+    "fa5efe0300a95fe84db92994c99a17e24b300ad16643f6ffe4845baad2b6bcb7": {
+      "original": "Top tech investor Dan Niles talks headwinds for the AI trade outside of Nvidia",
+      "translated": "顶级科技投资者丹·尼尔斯 (Dan Niles) 谈论 Nvidia 之外的人工智能行业的逆风",
+      "provider": "Google Translate"
+    },
+    "c4e34312cdd79c34c82cd688cb1f015bb06f8bafbbd4ea683fb05d4cff37287c": {
+      "original": "Apple’s iPhone Duo is single-handedly driving growth in the foldable phone market",
+      "translated": "苹果 iPhone Duo 独自推动可折叠手机市场的增长",
+      "provider": "Google Translate"
+    },
+    "8582d85806bbdc09366d2a31fe7928ed3b96aa57305d4c4e54a762b2ecf7cd23": {
+      "original": "1 1 2 3 4 COMMITTEE ON FOREIGN AFFAIRS, 5 joint with the 6 SELECT COMMITTEE ON THE STRATEGIC COMPETITION 7 BETWEEN THE UNITED ST",
+      "translated": "1 1 2 3 4 外交事务委员会， 5 与战略竞争特别委员会 5 联合 7 联合国之间",
+      "provider": "Google Translate"
+    },
+    "6099522800981c47d9eba07f7476c50caa721e9edd1def2ed461eb417c6e41fc": {
+      "original": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+      "translated": "Nvidia 律师蒂姆·泰特 (Tim Teter) 在 Megaspeed 销售区块上反驳黄仁勋 (Jensen Huang)：文字记录",
+      "provider": "Google Translate"
+    },
+    "98222d288b96c647b2355a260b1f6f8e9ca2f0a002d37cfe799ef02226456dc9": {
+      "original": "Uber Technologies, Inc.",
+      "translated": "优步科技公司",
+      "provider": "Google Translate"
+    },
+    "d33130ba42ccb9a037aff55496b7152b06b23c7141e05725925a3272333e2a8d": {
+      "original": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "translated": "美联储即将加息是最容易的部分。接下来的事情将会更加困难",
+      "provider": "Google Translate"
+    },
+    "33c23f5131e4dd34963bda66d49b645860db14b1784918a55d90dc0a0ac9e071": {
+      "original": "DoorDash linked to breach involving 274 million email addresses, service says",
+      "translated": "服务称 DoorDash 与涉及 2.74 亿个电子邮件地址的数据泄露有关",
+      "provider": "Google Translate"
+    },
+    "d182646ecbe733211bddfe612aa70da056e3771662590b8173713827a0c17c8d": {
+      "original": "CNBC TechCheck Evening Edition: December 7, 2026",
+      "translated": "CNBC TechCheck 晚间版：2026 年 12 月 7 日",
+      "provider": "Google Translate"
+    },
+    "f6e6887abef394b33949cac6a765d2355468d7dd7f6e886ab34f221b24978799": {
+      "original": "Wells Fargo says the S&P 500 should climb for another year, even in a 'show-me' market",
+      "translated": "富国银行表示，即使在“展示自我”的市场中，标准普尔 500 指数也应该会再攀升一年",
+      "provider": "Google Translate"
+    },
+    "7690e149d65e7d2683592c2aa1a5f9e8283be666ca312d24030d1869f7b4ac59": {
+      "original": "This undervalued wide-moat stock is near a 10-year-low P/E, even with record inflows and big profits",
+      "translated": "尽管资金流入创纪录且利润丰厚，这只被低估的宽护城股票市盈率仍接近 10 年低点",
+      "provider": "Google Translate"
+    },
+    "72a01f31304b8dbddfda1a30b7c753ac5bd087f6841929b6d9ed333c0a352132": {
+      "original": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "translated": "比特币波动性超越FTX崩盘风波",
+      "provider": "Google Translate"
+    },
+    "1999156729824c53cf9869a47aa99125d86a6eb23127a08ff0a272e06009fe64": {
+      "original": "Editorial | Spirit of Hong Kong Awards winners shine in testing times",
+      "translated": "社论 |香港精神奖获奖者在考验中闪耀",
+      "provider": "Google Translate"
+    },
+    "22ee1a950b6849b49c8b407fcb2634357e210f33a1c469c04c26bf2798ad84a5": {
+      "original": "UK social media ban for children under 16 set to come into force in May",
+      "translated": "英国针对 16 岁以下儿童的社交媒体禁令将于 5 月生效",
+      "provider": "Google Translate"
+    },
+    "132884748d5bc49d47b1837ebd1a837e6136fad78776b34a82bd69cef28a997b": {
+      "original": "6 Christmas gifts for the tech devotee",
+      "translated": "送给科技爱好者的 6 份圣诞礼物",
+      "provider": "Google Translate"
+    },
+    "26b3617b8f9fa081201b9b3cbc82e31d51ee5ead60ec297e782b7ebf63139a4b": {
+      "original": "Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang",
+      "translated": "青少年被指控在纽约地铁杀害中国厨师梁杰基谋杀案",
+      "provider": "Google Translate"
+    },
+    "479d1134d2a5957f06fd911209adb9867677bd2ea7d1a3aaeb507972aeaee690": {
+      "original": "Gavin Yeung",
+      "translated": "杨家文",
+      "provider": "Google Translate"
+    },
+    "8706e176c4b6cae5b4dad9e755c2ff16c820ff647568f786ab955f5e98c75286": {
+      "original": "Feng Chi-shun",
+      "translated": "冯其顺",
+      "provider": "Google Translate"
+    },
+    "37f400adb399240f91a8a028a88d87c2bba3260677662dd85fc9edc05e8338fc": {
+      "original": "Make Global Growth Truly Visible: Latest News and Updates",
+      "translated": "让全球增长真正可见：最新消息和更新",
+      "provider": "Google Translate"
+    },
+    "c7276cda303e2067f75f26a3e680b55bf748726a959bfff9672f592738492db0": {
+      "original": "Xiaohongshu Lifewriting Festival: Latest News and Updates",
+      "translated": "小红书写生节：最新动态",
+      "provider": "Google Translate"
+    },
+    "80f3d143030b0d187b4fbf70581472016394febd08bb8892774c105026b48b16": {
+      "original": "Dutch minister to make urgent trip to Washington over ASML curbs",
+      "translated": "荷兰部长因 ASML 限制紧急前往华盛顿",
+      "provider": "Google Translate"
+    },
+    "68e0aaff450bc6bbe2de3aad6fae10cd25317ab5510b77750d75d69f22335020": {
+      "original": "Student to master: China set to overtake France in installed nuclear power",
+      "translated": "从学生到大师：中国核电装机量将超越法国",
+      "provider": "Google Translate"
+    },
+    "4bbdd90a8ba72b805dcb3e1d05f747565f827bd7a697c8d176d5b5b6ad2e5e88": {
+      "original": "Trump’s fee, Nvidia’s China strategy: inside Jensen Huang’s closed-door grilling",
+      "translated": "特朗普的收费、英伟达的中国战略：黄仁勋的闭门拷问内幕",
+      "provider": "Google Translate"
+    },
+    "5e96e9c12be800fe3f1f7e85c07c4ec07f6b89bd760a9a4ad532e9c7a98877f6": {
+      "original": "US suppliers land bigger roles in China’s C929 project despite tech-ban risks",
+      "translated": "尽管存在技术禁令风险，美国供应商在中国 C929 项目中发挥更大作用",
+      "provider": "Google Translate"
+    },
+    "a2e1ccc0286c613763150b8430b30c40fea8854c8719625f78f1ed3174bea508": {
+      "original": "Breach at Hong Kong cinema chain Broadway Circuit exposes data of 30,000 members",
+      "translated": "香港连锁院线百老汇院线泄露 30,000 名会员数据",
+      "provider": "Google Translate"
+    },
+    "d201db40d437f97cb5f3530b36a5fa24098088c4d07f441ed0706de902e97837": {
+      "original": "China and Germany find common ground on European security in Beijing talks",
+      "translated": "中德在北京会谈中就欧洲安全问题达成共识",
+      "provider": "Google Translate"
+    },
+    "eadffd79d656e35b2e7ff90e056eb9cf02aa85f5148e216b163469d21cf2d4cd": {
+      "original": "Agile and stealthy: China displays confidence and strength at Zhuhai air show",
+      "translated": "敏捷隐秘：珠海航展中国展现自信与实力",
+      "provider": "Google Translate"
+    },
+    "8d34a1ced1ba67904eaf6bb8db026e271f39a64c0fa369b6a5a1b4822b39dae0": {
+      "original": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "translated": "纳斯达克和纽约证券交易所 Arca 隔夜营业时间推出 23/5 股票交易进展如何",
+      "provider": "Google Translate"
+    },
+    "ae4af7698c385a81e764433f229cbeffd0739266fc7ef6395a9f3c96dd8b10d2": {
+      "original": "Communications Services Up on Deal Activity - Communications Services Roundup",
+      "translated": "通信服务因交易活动而上涨 - 通信服务综述",
+      "provider": "Google Translate"
+    },
+    "94b5fbf242f79c426d953d421ba2f9b224a52d4f4f151cfc22f6ae5ac5d4e546": {
+      "original": "Tech Slides on Nvidia, AI Boom Worries - Tech Roundup",
+      "translated": "Nvidia 技术幻灯片、AI 繁荣担忧 - 技术综述",
+      "provider": "Google Translate"
+    },
+    "d04d1d2683a23fa92af0202e493a90360c2eed1d952c507e95f7748aacec16a5": {
+      "original": "Lime Bike Parent Neutron Authorizes $100M Buyback Program",
+      "translated": "Lime Bike 母公司 Neutron 授权 1 亿美元回购计划",
+      "provider": "Google Translate"
+    },
+    "2f9563373b276547af0401f0e716e116841e3c273d152d7c3025f3e407560e84": {
+      "original": "Cogent Biosciences Inhibitor Target Action Date Extended After FDA Feedback",
+      "translated": "FDA 反馈后，Cogent Biosciences 抑制剂目标行动日期延长",
+      "provider": "Google Translate"
+    },
+    "db2108d821449c33a6194cf8adc5f5ff4033fcc1c406563d962c2c176aa8c34e": {
+      "original": "Health Care Down, but Not by Much, on Defensive - Health Care Roundup",
+      "translated": "医疗保健在防御方面有所下降，但幅度不大 - 医疗保健综述",
+      "provider": "Google Translate"
+    },
+    "505534a2632bf86b6105ec21204402f9138f60093c26487ad72d6524fdb93cfb": {
+      "original": "Albemarle's Kemerton Lithium-Processing Operations in Western Australia to Remain Shut",
+      "translated": "雅宝 (Albemarle) 在西澳大利亚州的 Kemerton 锂加工业务将继续关闭",
+      "provider": "Google Translate"
+    },
+    "900858adfeae6a7dc5d80ab02898b6835f6daeb5e6c4d55b73fdecb62c476392": {
+      "original": "PASW | Ping An Biomedical Co. Ltd. Profile",
+      "translated": "帕莎 |平安生物医药简介",
+      "provider": "Google Translate"
+    },
+    "10c5ef72e4157ce0af0e4e1deb047433ec31838043cde7a8f90b409493773511": {
+      "original": "Plug Power Inc. stock underperforms Monday when compared to competitors",
+      "translated": "与竞争对手相比，普拉格能源公司 (Plug Power Inc.) 股票周一表现不佳",
+      "provider": "Google Translate"
+    },
+    "4b4bd327b0a33bfa64b7a005997a821128b260f20b6c905f50af79cda3ca6ca5": {
+      "original": "Agco Says Cyber Incident at PTx Likely to Hurt Financial Results",
+      "translated": "Agco 表示 PTx 的网络事件可能会损害财务业绩",
+      "provider": "Google Translate"
+    },
+    "47ce13887873330dffacbc6cbe423403e02573260402e48dd459d642f7736f0c": {
+      "original": "Enphase Energy Inc. stock outperforms competitors despite losses on the day",
+      "translated": "尽管当日亏损，Enphase Energy Inc. 的股票表现仍优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "bd0b7a79306d0fc0ba536a8505cb2348559b56c1d31d09e15521e7114f7e67d9": {
+      "original": "DXC Technology Co. stock outperforms competitors despite losses on the day",
+      "translated": "尽管当日亏损，DXC Technology Co. 股票的表现仍优于竞争对手",
+      "provider": "Google Translate"
+    },
+    "e4f5907726ab3ede9bfcbebdfc6cf8cdf1be3abdad389ba5a7e854ba5f301489": {
+      "original": "Amentum Holdings Inc. stock falls Monday, underperforms market",
+      "translated": "Amentum Holdings Inc. 股价周一下跌，表现逊于大盘",
+      "provider": "Google Translate"
+    },
+    "e1b93b55330f96be73344241f83c300b54e2d00eb3962e443fd42c66058a8fce": {
+      "original": "Alibaba Group Holding Ltd. ADR rises Monday, outperforms market",
+      "translated": "阿里巴巴集团控股有限公司 ADR 周一上涨，跑赢大市",
+      "provider": "Google Translate"
+    },
+    "241c1c63280df8f7b1ce25a32a9b01f3bb2c75d055e2ac792c6c93003b2f2989": {
+      "original": "Jabil Inc. stock underperforms Monday when compared to competitors",
+      "translated": "与竞争对手相比，捷普公司股票周一表现不佳",
+      "provider": "Google Translate"
+    },
+    "8e584df70e18091bba4e18aba980ac585446235b1ae1a9f619d7ae652fb634bd": {
+      "original": "Stock splits calendar for: - Yahoo Finance UK",
+      "translated": "股票分割日历： - 雅虎财经英国",
+      "provider": "Google Translate"
+    },
+    "bedb047394cde32387e8d32a3d053fa8ba63d01a92dd429fac5f5cd9ebafbbbc": {
+      "original": "SPCX 8-K & SEC Filings",
+      "translated": "SPCX 8-K 和 SEC 文件",
+      "provider": "Google Translate"
+    },
+    "abdd079591812cbb99d89f2f867eae8600f77b772c886553ec3ef9b8a9dde376": {
+      "original": "BSX 8-K & SEC Filings",
+      "translated": "BSX 8-K 和 SEC 文件",
+      "provider": "Google Translate"
+    },
+    "883d839a96e00efd36bb4c8ab5773c5ca94b4cad5c42012dd0ee6324b1183be8": {
+      "original": "Economic Events Calendar for: - Yahoo! Finance Canada",
+      "translated": "经济活动日历： - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "ac90cd409fc29e192f893027470e7c91cc6095f6b4d6fb04a30e70168fb15036": {
+      "original": "ASST : 8-K : Corporate Changes & Voting Matters",
+      "translated": "ASST：8-K：公司变更和投票事项",
+      "provider": "Google Translate"
+    },
+    "485f06ccdba918726ec754782ce8ec94b24ebad5d464846c9590196081b6ea33": {
+      "original": "ACN 8-K & SEC Filings",
+      "translated": "ACN 8-K 和 SEC 文件",
+      "provider": "Google Translate"
+    },
+    "44b1c4007a296a146f0324d3379c6512e8b79d5d61e88259e2671c7a615b62f4": {
+      "original": "Upcoming & Recent IPO's - IPOs Calendar",
+      "translated": "即将举行和最近的 IPO - IPO 日历",
+      "provider": "Google Translate"
+    },
+    "a8287cb8f75b0f29c70a91341febff47949b77227e7e4b6b353c0593cfbd05e8": {
+      "original": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
+      "translated": "亚马逊赞成在蒂赛德建设英国最大的数据中心 - ITV",
+      "provider": "Google Translate"
+    },
+    "03933f6ffa5116ea62e5b9aae5ed6569a3228bba9a6f816b7b7d19f34fe1f52b": {
+      "original": "Company earnings calendar - Yahoo Finance Australia",
+      "translated": "公司财报日历 - 雅虎财经（澳大利亚）",
+      "provider": "Google Translate"
+    },
+    "f38d5a97a022044874574667570aec637f7dc3cd2fa314845326493f83ea3741": {
+      "original": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+      "translated": "Nvidia 的坏消息：预计到 2030 年 Neocloud 支出将减少 5150 亿美元",
+      "provider": "Google Translate"
+    },
+    "ac8a3778e988e7df418c626a313708f011ec55dc56360945ec1b13710a42754a": {
+      "original": "LIGHT AI CALLS SPECIAL MEETING OF SHAREHOLDERS IN RESPONSE TO REQUISITION",
+      "translated": "Light AI 召开股东特别会议以回应请求",
+      "provider": "Google Translate"
+    },
+    "01fa20a3397e521151f21b98c8fb41b66a43a04ea415c7da01de925b2af7cf6e": {
+      "original": "Brand Engagement Network Inc (BNAI) (Q3 2026) Earnings Call Highlights: Revenue Surges Tenfold ...",
+      "translated": "Brand Engagement Network Inc (BNAI)（2026 年第三季度）财报电话会议亮点：收入激增十倍......",
+      "provider": "Google Translate"
+    },
+    "cdd79800e0ee06aa3e6b222033c247876aaa98dece3ae9a97c5c4a3c28c04c1c": {
+      "original": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+      "translated": "美军行刑队处决胡德堡枪手尼达尔·哈桑",
+      "provider": "Google Translate"
+    },
+    "5395de08d66a907afef5f41de24430615bfab32bae043cac3e387b91dc968163": {
+      "original": "Iowa State shuts down Purdue offense to cruise to victory",
+      "translated": "爱荷华州立大学关闭普渡大学进攻以取得胜利",
+      "provider": "Google Translate"
+    },
+    "53e141cb88310a5e9b43227482d0e62bf6fd584eeda6ce9e89bc067b70484198": {
+      "original": "Celtics rally past Pistons, book NBA Cup semifinal vs. Hawks",
+      "translated": "凯尔特人队战胜活塞队，预订 NBA 杯半决赛对阵老鹰队",
+      "provider": "Google Translate"
+    },
+    "51746356507dc6adbf4abb32b2ec03cd2c383fd636a0fcc2cade5c626041729c": {
+      "original": "New Zealand acting Prime Minister Luxon to be acting finance minister",
+      "translated": "新西兰代理总理卢克森将出任代理财政部长",
+      "provider": "Google Translate"
+    },
+    "e2a2e33c16628ddb6bf9525e5aa077fce1aaab2569112410fa6a9186e34db381": {
+      "original": "China fires water cannon at Philippine vessel in South China Sea",
+      "translated": "中国在南海向菲律宾船只发射水炮",
+      "provider": "Google Translate"
+    },
+    "8621ff678fc26822fe853869d18d2a786f5bbd799bd381d676551024b17deba4": {
+      "original": "GreenTree Hospitality Group Ltd (GHG) | Stock Price & Latest News",
+      "translated": "格林豪泰酒店集团有限公司（GHG）|股价及最新消息",
+      "provider": "Google Translate"
+    },
+    "1c1320a7bf7bc54edaa90064451bab1740e8e96be448243b7534586758efe9b2": {
+      "original": "Surfer killed in shark attack in Australia's New South Wales",
+      "translated": "澳大利亚新南威尔士州冲浪者遭鲨鱼袭击身亡",
+      "provider": "Google Translate"
+    },
+    "c650d86afe534529997efd684dc5b79ffe137ddf2bc5b75a491eb721b7998948": {
+      "original": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+      "translated": "中央情报局局长表示，俄罗斯不太可能在春季之前考虑结束乌克兰战争的协议",
+      "provider": "Google Translate"
+    },
+    "b7e6de341166e62e906e2ccb09f8295ab4d183e0cd9be32f1d58c5d57a14d12b": {
+      "original": "Man Utd end winless run after protest delays kickoff, Man City and Liverpool slip up",
+      "translated": "抗议推迟开球后，曼联结束不胜纪录，曼城和利物浦陷入困境",
+      "provider": "Google Translate"
+    },
+    "d9425de08ecb15dd0bc61b3491b27b08c15da529f7f22b9e1eadfe7403da080d": {
+      "original": "As crisis bites, Cuba’s endangered sea turtles fend for themselves",
+      "translated": "危机袭来，古巴濒临灭绝的海龟自生自灭",
+      "provider": "Google Translate"
+    },
+    "48ff29888aed8351f7da9e763ec1a41467905928e46f10ec4199084d0800455b": {
+      "original": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+      "translated": "英国军情六处间谍负责人警告人工智能危险，称与俄罗斯的冲突并非“不可避免”",
+      "provider": "Google Translate"
+    },
+    "ec403943b151ce6a0e102d7e8ddf4477aae687145caa17fba4a1dcbcb43a3e44": {
+      "original": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles",
+      "translated": "委内瑞拉反对派领导人马查多的车队遭到石块和瓶子袭击",
+      "provider": "Google Translate"
+    },
+    "797bbb6bab87e7e68e05740413cbcb3d4c88fe74f45c73f3959a925b090fc3bf": {
+      "original": "SMU recovers to edge DePaul after squandering big lead",
+      "translated": "SMU 在浪费巨大领先优势后恢复领先德保罗",
+      "provider": "Google Translate"
+    },
+    "b7ec66ec76f836787d670bbd07c890a56a406e5e8ff4189a7825e19499f8e994": {
+      "original": "Texxon Holding Ltd (NPT.O) | Stock Price & Latest News",
+      "translated": "德克森控股有限公司 (NPT.O) |股价及最新消息",
+      "provider": "Google Translate"
+    },
+    "c6ad54200789ce6815c500157c9586d10aa370dcb08eeb90f1ec7373648c8a7d": {
+      "original": "For Better or Worse, Locals Have Taken Over Art Basel Miami Beach",
+      "translated": "无论好坏，当地人已经接管了迈阿密海滩巴塞尔艺术展",
+      "provider": "Google Translate"
+    },
+    "4f140f38005b351a92746fd8f983521c89f8c1ac2cb0b2a625e31d56e96509db": {
+      "original": "Robert C Canby, Ebr Systems Inc: Profile and Biography",
+      "translated": "Robert C Canby，Ebr Systems Inc：简介和传记",
+      "provider": "Google Translate"
+    },
+    "fdea53dc18c8b8a1efe121add242fc25868e2068926439b13e69e0addb335f18": {
+      "original": "Susan Franklin, Central Sierra Electric Co Inc: Profile and Biography",
+      "translated": "苏珊·富兰克林 (Susan Franklin)，Central Sierra Electric Co Inc：简介和传记",
+      "provider": "Google Translate"
+    },
+    "9fdf175f05bc2140602c3610dfc4299c0a683ac2a76ac6816bb6171dc41e22dc": {
+      "original": "Karen Samples, Array Digital Infrastructure Inc: Profile and Biography",
+      "translated": "Karen Samples，Array Digital Infrastructure Inc：简介和传记",
+      "provider": "Google Translate"
+    },
+    "a3206a47fa9e19a82265528a673d9579e05c8c60bb4d5eda029a96cde18aa83e": {
+      "original": "Standard Chartered Suffers Widespread Digital Banking Outage",
+      "translated": "渣打银行遭遇大范围数字银行服务中断",
+      "provider": "Google Translate"
+    },
+    "b85db554759226f61f8110e2eeb93e5ae5da874758045025e867c6a79ebf9417": {
+      "original": "What 23-Hour Trading on Wall Street Means for Investors in Asia",
+      "translated": "华尔街 23 小时交易对亚洲投资者意味着什么",
+      "provider": "Google Translate"
+    },
+    "e4a0b1498ca6df7a2b2f30d9dcf9e916402f3dfe4637b2dcb3c83af8b396e216": {
+      "original": "CIA’s Ratcliffe Warns Cuba It Could See Maduro-Style Operation",
+      "translated": "中央情报局拉特克利夫警告古巴可能会看到马杜罗式的行动",
+      "provider": "Google Translate"
+    },
+    "a906fce9c62e65fcb5acdf0beb7a3420b1dc879cfbc3b55791d8702be1a5d930": {
+      "original": "Rybarstvi Telc as",
+      "translated": "雷巴尔斯特维·泰尔克",
+      "provider": "Google Translate"
+    },
+    "a458b22d8e0b9a7c80f01509b302f70fd90a5edae33f6cda834c7424f77b22df": {
+      "original": "US Army Executes Fort Hood Shooter by Firing Squad",
+      "translated": "美军射击队处决胡德堡枪手",
+      "provider": "Google Translate"
+    },
+    "65afff81d17416b5e163ffad55de2a049ac4f29f98c76e7cae091740eb3d1b03": {
+      "original": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+      "translated": "中央情报局局长称伊朗将在年底前失去所有石油收入",
+      "provider": "Google Translate"
+    },
+    "a21f812bcb4737876088910d5f0cc23271467715fd29540ad00e3e2c46608e23": {
+      "original": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+      "translated": "中国顶级基金经理在经历痛苦逆转后转向人工智能以外的领域",
+      "provider": "Google Translate"
+    },
+    "f0c947f35e263e5d4a57f700ed653ff238c04e325257fed6969b78c5b1f50d71": {
+      "original": "Daniela Merz, Santis-Schwebebahn AG: Profile and Biography",
+      "translated": "Daniela Merz，Santis-Schwebebahn AG：简介和传记",
+      "provider": "Google Translate"
+    },
+    "065921e992504fbc19022c06dfa8d171c9a780f1eaf199869f243f6efc2ccd37": {
+      "original": "Australian State Reviews Controversial $23 Billion Rail Project",
+      "translated": "澳大利亚政府审查备受争议的 230 亿美元铁路项目",
+      "provider": "Google Translate"
+    },
+    "5eab21d6935797a5bcd6bc6de16c25d2c3e13a72208fc6d243016d0d670f576b": {
+      "original": "Pentagon Official Puts $45 Billion Price Tag on Munitions Gap",
+      "translated": "五角大楼官员为军需缺口标价 450 亿美元",
+      "provider": "Google Translate"
+    },
+    "e5c0a2e55bea70edecd038fb04a72979934a61f0d1c0c6a97a45379797cdbc65": {
+      "original": "Australia to Rein In Spending in Budget Update, Chalmers Says",
+      "translated": "查尔默斯表示，澳大利亚将在预算更新中控制支出",
+      "provider": "Google Translate"
+    },
+    "9ef7f958872972bad9d8d19a2832e4ec2ede1f3fa8f8c678261a82efd5e4ffe1": {
+      "original": "Core & Main to Acquire Harrington Process Solutions for $2.05 Billion",
+      "translated": "Core & Main 将以 20.5 亿美元收购 Harrington Process Solutions",
+      "provider": "Google Translate"
+    },
+    "d8cbdf067553dbec0c9160959a2d4ba96a765cdce372a8295b5dda55a6d687f0": {
+      "original": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+      "translated": "重磅IPO可能会让股票充斥市场",
+      "provider": "Google Translate"
+    },
+    "0464a333c06ddba498b747380b246b34d33b8ba71caf327a25d449fe5e233b2a": {
+      "original": "Veteran Workers Are the Winners in America’s AI Economy",
+      "translated": "退伍军人是美国人工智能经济的赢家",
+      "provider": "Google Translate"
+    },
+    "14341cefbf8c416584761b49b0356327f078a77614f97928a0d37d05b708330b": {
+      "original": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+      "translated": "美联储可能会破坏股市出人意料的好年景",
+      "provider": "Google Translate"
+    },
+    "0bb0e26771ca6dfd312ed9e6b41a75d7c81143525b7e262a08bd8a4913b2a0d1": {
+      "original": "New York’s Rising Ballet Stars Hit the Town",
+      "translated": "纽约芭蕾舞新星云集小镇",
+      "provider": "Google Translate"
+    },
+    "2b0febbc105f189ce2b318fe4833c0bf4d84a113e6e101342be0f2e15d997d1e": {
+      "original": "The Wall Street Journal's News Archive for December 6, 2026 - WSJ.com",
+      "translated": "《华尔街日报》2026 年 12 月 6 日新闻档案 - WSJ.com",
+      "provider": "Google Translate"
+    },
+    "eb3e37cb8efba92b1ac40dedcdac8d32e04ece498f1bc0e7bffe821561c5341f": {
+      "original": "How Stephen Miller Learned to Bend the Government Bureaucracy to His Will",
+      "translated": "斯蒂芬·米勒如何学会让政府官僚机构屈服于他的意愿",
+      "provider": "Google Translate"
+    },
+    "533a57d66adbefcbe2e8c7b2068c400cb9f2eb10b5dee972a068be57292c5374": {
+      "original": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
+      "translated": "退休时最艰难的财务决定不是你的投资组合。这是你的房子。",
+      "provider": "Google Translate"
+    },
+    "8670d15035541891c7f541dc343eee80fb450b89f7ad207b2301e8869981baaf": {
+      "original": "Could Buffett have thrived in a post-American world?",
+      "translated": "巴菲特能否在后美国世界中蓬勃发展？",
+      "provider": "Google Translate"
+    },
+    "05e4ccf318fdf96b296657a7571152b23a601a2b2a91bf12b70c1a70ff6a6b33": {
+      "original": "Chipmakers seek to reduce dependence on Nvidia",
+      "translated": "芯片制造商寻求减少对英伟达的依赖",
+      "provider": "Google Translate"
+    },
+    "a3058a853cfef495582f60dd7ad0c6361e4d7049737bd5cb30f9eca46dafef3b": {
+      "original": "China’s EV triumph hammers Germany’s once-mighty unions",
+      "translated": "中国电动汽车的胜利打击了德国曾经强大的工会",
+      "provider": "Google Translate"
+    },
+    "6db56b14f2cf7e814d36b0230ff944c5f35d730304562eea30f8ad7d382aacfa": {
+      "original": "Le Pen to meet Meloni in surprise rapprochement",
+      "translated": "勒庞与梅洛尼意外和解",
+      "provider": "Google Translate"
+    },
+    "288dbc59a90c1e145e1c6970c5cdccc8c2c6039a2864103d66791767a45ffe6a": {
+      "original": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "translated": "“从纵火犯那里购买灭火器”：银行家对大型科技公司的人工智能风险感到愤怒",
+      "provider": "Google Translate"
+    },
+    "3532d2233eeca5f2102bf4bd96c1150003045d6d9f76977caf94c496692a3e0f": {
+      "original": "Wall Street prepares to pull an all-nighter on stock trading",
+      "translated": "华尔街准备在股票交易上通宵达旦",
+      "provider": "Google Translate"
+    },
+    "18b9ace030f28972718822b571378900238b18ca12a92431782311a799305357": {
+      "original": "The global truth behind the ‘Sister’ TV sketch",
+      "translated": "《姐姐》电视小品背后的全球真相",
+      "provider": "Google Translate"
+    },
+    "66e8fa4e09001434def2e5939e6c88e3b5f797d6edf2a877bc2277239f3b71ae": {
+      "original": "Luxury turnarounds borrow from the bog-standard kind",
+      "translated": "奢侈品转型借鉴了沼泽标准类型",
+      "provider": "Google Translate"
+    },
+    "3e5853a177f887dcda4a7cb4acab020741fa78536360392675ef3260c30bb5af": {
+      "original": "Lessons on Neets from around the world",
+      "translated": "来自世界各地的 Neets 的教训",
+      "provider": "Google Translate"
+    },
+    "3692ceadf39c482c70c36a064037f9d650db3ba067d5c2a717f5abac5c5683e7": {
+      "original": "Labour MPs in Leave-voting seats shown private polls that support Burnham’s EU push",
+      "translated": "脱欧派工党议员的私人民意调查显示支持伯纳姆的欧盟推动",
+      "provider": "Google Translate"
+    },
+    "11528ca8d8adf7afb38b645a5503b1f74b766c334b3d3f6df37248c0a9a39849": {
+      "original": "The struggle for the City of London’s soul",
+      "translated": "为伦敦金融城的灵魂而战",
+      "provider": "Google Translate"
+    },
+    "d24dda4461903a77525c8d069a21e1d51a4657b2d4498d79ec462bb7d6e89643": {
+      "original": "Can France’s biggest private equity firm preserve its independence?",
+      "translated": "法国最大的私募股权公司能否保持独立性？",
+      "provider": "Google Translate"
+    },
+    "c807af317d3b638ed6dbc6b2ac8b1345319c68160cd491805fd39af7c71d0606": {
+      "original": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+      "translated": "美元的“收益率至上”如何摆脱空头",
+      "provider": "Google Translate"
+    },
+    "88c25cbceba467d63e7f00d2f9b530910949193dc248527dd88db6844ad80d68": {
+      "original": "BCG ties promotions to Saudi relocation for Dubai staff",
+      "translated": "BCG 将升职与迪拜员工搬迁到沙特联系起来",
+      "provider": "Google Translate"
+    },
+    "f69052884c2e415637f73d94d41fb41471f68ac378d74c682c1368281c2118da": {
+      "original": "Mathematicians must emerge from the stages of AI grief",
+      "translated": "数学家必须摆脱人工智能悲伤的阶段",
+      "provider": "Google Translate"
+    },
+    "0052ef83d0f996677a202d739f0b4f10c3e4d330e91c0f3df23b3d0cbb33bbcc": {
+      "original": "Check out Inflection Point Acquisition Corp. VII's stock price (ELRY) in real time",
+      "translated": "实时查看 Inflection Point Acquisition Corp. VII 的股价 (ELRY)",
+      "provider": "Google Translate"
+    },
+    "502303f58b3cb6a527abb6bb062e18971b355c5489fc1634841b3ee997412076": {
+      "original": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+      "translated": "Nvidia 的 10 季度延迟加剧了投资者对黄仁勋证词的焦虑",
+      "provider": "Google Translate"
+    },
+    "363414e2f4690bd418d5d6df57f534369cefe15a092e5fc6dbfccc118c064597": {
+      "original": "Tobias Burns",
+      "translated": "托比亚斯·伯恩斯",
+      "provider": "Google Translate"
+    },
+    "04f51e077f621e1c9e0ab66281a9c1fd0c0adfd4dc32417014d2023be4ee866f": {
+      "original": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "translated": "前陆军少校尼达尔·哈桑在胡德堡被行刑队处决，他在那里杀死了 13 人",
+      "provider": "Google Translate"
+    },
+    "bc7d58f1a74d21cdac51ad0b6676b2f353ee7e16a47a6d422b2e3158fae4f6af": {
+      "original": "Deena Zaidi",
+      "translated": "迪娜·扎伊迪",
+      "provider": "Google Translate"
+    },
+    "bb645b52aaa0d3b00939e7e4a0ffb297e0745d81a4e4376dddafc2827866bc01": {
+      "original": "Scares on air: Southeast Asia’s horror podcasts go global",
+      "translated": "广播中的恐怖：东南亚的恐怖播客走向全球",
+      "provider": "Google Translate"
+    },
+    "dba3f05a3609d73832a734c905de020660ddb85c0f15264f919a024037a20910": {
+      "original": "‘Full circle’: woman born on Hong Kong ferry reunites with man who delivered her",
+      "translated": "“圆满”：在香港渡轮上出生的女子与接生她的男子团聚",
+      "provider": "Google Translate"
+    },
+    "2ce1d930ea1a50c40b1b387de21bec549395aca5a2d05789fe56300a3a1057ba": {
+      "original": "Minimum temperature of 24 degrees Celsius in Hong Kong, highest for December",
+      "translated": "香港最低气温24摄氏度 创12月最高气温",
+      "provider": "Google Translate"
+    },
+    "c6a0ead72c17ebc9d0abee49de21ae769e1ddcf4fd3859386c7d0424de658f4e": {
+      "original": "The ‘Robin Hood’ of the art world who sells his works to fund community projects",
+      "translated": "艺术界的“罗宾汉”出售自己的作品来资助社区项目",
+      "provider": "Google Translate"
+    },
+    "c48cd50cd6d0ed6f15c475d3f947d3336082af1cd76b40f6edff06f52bf2458c": {
+      "original": "Siobhan Haughey shakes off flu, qualifies for 200m freestyle final in Beijing",
+      "translated": "西沃恩·豪伊 (Siobhan Haughey) 摆脱流感，获得北京 200 米自由泳决赛资格",
+      "provider": "Google Translate"
+    },
+    "d0a9e07ce0e1e49dfc10f27b407d92174436affabf4acfde6aae667ab94bb8d9": {
+      "original": "Kids will be kids but can Hong Kong’s lonely goatherd avoid trouble and survive?",
+      "translated": "孩子就是孩子，但香港孤独的牧羊人能否避免麻烦并生存下来？",
+      "provider": "Google Translate"
+    },
+    "1d6194c5035b21a68715db823dca90ff869fce4c827bc28dc591a20da34e95bc": {
+      "original": "China’s living heritage model praised in wake of Apec soft power cultural boost",
+      "translated": "APEC文化软实力提升 中国活态遗产模式获赞",
+      "provider": "Google Translate"
+    },
+    "a3abe38cd056f1785e6d5160629e077397f456816d0d9c4cbc8cdd3d4dcb3286": {
+      "original": "Local growth or foreign yields? Indonesia’s wealth fund chases both",
+      "translated": "本地增长还是海外收益？印度尼西亚的财富基金追逐这两个目标",
+      "provider": "Google Translate"
+    },
+    "200e7c66b5863a675f809cb1fc29dd1a4a33082ba64aca91155a52a1d4e9a127": {
+      "original": "‘Patient’ Putin banking on another winter strike to break Ukraine: CIA chief",
+      "translated": "“耐心”普京指望再次冬季罢工来打破乌克兰：中央情报局局长",
+      "provider": "Google Translate"
+    },
+    "a13bd7d24e33d5c884498999f44ee348fdec7304b577590c9b516b732b4b2b56": {
+      "original": "What to learn from Sarah Lee, as she boldly goes into a new career",
+      "translated": "当莎拉·李大胆地进入新的职业生涯时，我们应该向她学习什么",
+      "provider": "Google Translate"
+    },
+    "231f94a1e5edaff2b3ba62227ac4eee3a50a39799149f6a4a5c15d26beae2f81": {
+      "original": "Hongkongers hail faster rides as last section of Central Kowloon Bypass opens",
+      "translated": "中九龙绕道最后一段通车后，香港人欢呼更快的乘车速度",
+      "provider": "Google Translate"
+    },
+    "70da5ae800e69dda8bd5516abdc17f6bb72b4614fdad4e35418baf8abd2e5d74": {
+      "original": "China’s strategy to ride a wave of demographic change: ‘tidal schools’",
+      "translated": "中国应对人口变化浪潮的战略：“潮汐学校”",
+      "provider": "Google Translate"
+    },
+    "a13b56d9abc71dc56806abe2514d055b33aeebf75700babf5d15bdb8b4c10323": {
+      "original": "South Korean minister nominee apologises over ‘dirtiest’ Singaporeans comment",
+      "translated": "韩国部长提名人就新加坡人的“最肮脏”言论道歉",
+      "provider": "Google Translate"
+    },
+    "0953ec530aa8f9999b7e9852f2359ec513c36283e7ecff89154daaf8ed490bb0": {
+      "original": "‘Mountain children need teachers’: ex-Chinese programmer praised for rural teaching",
+      "translated": "“山里的孩子需要老师”：前中国程序员乡村教学获赞",
+      "provider": "Google Translate"
+    },
+    "a6b5b7c6dcadc6087b0586e76c2eefb81f8d1490551f7b56639ccb96e0990ead": {
+      "original": "KMT chair Cheng’s checklist: cross-strait policy divide, party leadership",
+      "translated": "国民党主席郑氏的清单：两岸政策分歧、党的领导",
+      "provider": "Google Translate"
+    },
+    "ad55d600fe46f66f6c787256825ca427921be164b51344d952b0ae1d15ea2301": {
+      "original": "TSLA Stock Price | Tesla Inc. Stock Quote (U.S.: Nasdaq)",
+      "translated": "特斯拉股票价格|特斯拉公司股票行情（美国：纳斯达克）",
+      "provider": "Google Translate"
+    },
+    "eb65c8d0209e73a2a1640758e6d656349bdf2a59fd39a47e83bbf8b6889d9a34": {
+      "original": "Download QSPC.WT Data | Quantum Space Inc. Wt. Price Data",
+      "translated": "下载 QSPC.WT 数据 |量子空间公司重量。价格数据",
+      "provider": "Google Translate"
+    },
+    "dcb724fa411669967bf6fc701b1479166f1c36e4c6894bf6b59b0796d3f659ea": {
+      "original": "Download QP6 Data | Homeland Nickel Inc. Price Data",
+      "translated": "下载QP6数据|国土镍业公司价格数据",
+      "provider": "Google Translate"
+    },
+    "078cfb52154bd87cf05b31033a09b76ce065e73837a185d111fcd795fb3cfda8": {
+      "original": "Columbia Financial, Inc. (CLBK) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "哥伦比亚金融公司 (CLBK) 季节性回报图表 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "067a2cfa11b56f6012ab86360223294a414ed602b7551404411bd02512be1bca": {
+      "original": "BASF (XTRA:BAS) Stock Looks Below Fair Value On Future Cash Flow",
+      "translated": "巴斯夫（XTRA：BAS）股票未来现金流量看起来低于公允价值",
+      "provider": "Google Translate"
+    },
+    "3c76df7761a8d9abfae40ce0ccfc830d4ffaaca0e52dac84e8fc2087df235e92": {
+      "original": "DuPont de Nemours Sees Steady Growth Into 2027 Despite Weak Construction and Auto Markets",
+      "translated": "尽管建筑和汽车市场疲软，杜邦德内穆尔预计到 2027 年仍将实现稳定增长",
+      "provider": "Google Translate"
+    },
+    "1ea4fc228fc7ed15a96d4a0ebde73b7f0d730097c5a4a6d35a3f79e37a729c70": {
+      "original": "3 Automation Stocks Investors Are Watching As Skilled Labor Shortages Deepen",
+      "translated": "随着熟练劳动力短缺的加剧，投资者正在关注的 3 只自动化股票",
+      "provider": "Google Translate"
+    },
+    "8430d0162f05a69d93dc9bd9d676c8b46c9e27fe063f3c55aab56f9613bc6ed0": {
+      "original": "Guidewire Software (GWRE) Stock Sees Fair Value Cut As Analysts Trim Long Term Targets",
+      "translated": "由于分析师削减长期目标，Guidewire Software (GWRE) 股票的公允价值下降",
+      "provider": "Google Translate"
+    },
+    "f62083443bc7184d05ebfeb63d382f049e3b050c96a3d97c712270eaf8c0ce27": {
+      "original": "PharmaCorp Rx Inc. (PCRX.V) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "PharmaCorp Rx Inc. (PCRX.V) 季节性回报图表 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "d6e2028991205439abb64d6b0a33171df034eea7033fa661de5656425b0b85ee": {
+      "original": "Mitsubishi Motors Corporation (7211.T) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "三菱汽车公司 (7211.T) 季节性回报图表 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "042e66209442bfaf7d2ae2b8757233e2a465ef58a4822d9b0da63b140544f8e2": {
+      "original": "Brown Advisory Small-Cap Fdmtl Val Instl (BAUUX) Seasonal Returns Chart",
+      "translated": "Brown Advisory 小盘股 Fdmtl Val Instl (BAUUX) 季节性回报图",
+      "provider": "Google Translate"
+    },
+    "24ef0a4055bd1c518aa0c21e87db0c26f4babc7b799578a5d635109343e1fc9f": {
+      "original": "Toyota Boshoku Corp (TY7.HA) Stock Price, News, Quote & History",
+      "translated": "丰田纺织 (TY7.HA) 股票价格、新闻、报价和历史",
+      "provider": "Google Translate"
+    },
+    "20169a9cc77b5eec8e6e112b9b23172b67fe94a11293bf0fe3b3a264436d05e0": {
+      "original": "Southern’s Earnings Rose. Can Its Nuclear Upgrades Add More Growth?",
+      "translated": "南方航空的盈利上涨。其核升级能否带来更多增长？",
+      "provider": "Google Translate"
+    },
+    "220f90c209c10c036036f9adf6d6595573061eb6e369b750a19f21cb6afa4e8a": {
+      "original": "Bank of Montreal (BMO) Seasonal returns chart - Yahoo Finance Australia",
+      "translated": "蒙特利尔银行 (BMO) 季节性回报图表 - 雅虎财经",
+      "provider": "Google Translate"
+    },
+    "465d0093c53f812029a018c46dc5fc2fd5ce32f62b611411a237cb3a0d69a3da": {
+      "original": "Backblaze, Inc. (BLZE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "Backblaze, Inc. (BLZE) 季节性回报图表 - 雅虎财经 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "0d406245f734bb236092956ac600b4e32cc65d48099b53b032e2aa40970f7934": {
+      "original": "Canadian Uranium Corp. (CANU.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "加拿大铀业公司 (CANU.CN) 股票价格、新闻、报价和历史 - 雅虎！加拿大金融",
+      "provider": "Google Translate"
+    },
+    "9efc8b11648c934bd18b3eeaeb2eb657aef07b1aac0ebc7520b5c07342814a63": {
+      "original": "Permanent TSB Group Holdings plc (PTSB.L) Seasonal returns chart - Yahoo Finance Australia",
+      "translated": "Permanent TSB Group Holdings plc (PTSB.L) 季节性回报图表 - 雅虎财经",
+      "provider": "Google Translate"
     }
   }
 }
