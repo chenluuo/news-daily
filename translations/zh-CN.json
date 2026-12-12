@@ -6703,6 +6703,171 @@
       "translated": "(SNDK261218P00313750) 价格、新闻、报价及历史行情",
       "provider": "Google Translate",
       "reviewed": true
+    },
+    "2d1135b4af9d2f743eb01525a367b7ada06f1085d1b5494768ce7f50753e2cc0": {
+      "original": "OpenAI sets up first mainland China subsidiary",
+      "translated": "OpenAI 成立中国大陆第一子公司",
+      "provider": "Argos OPUS-MT"
+    },
+    "57c5afd3c466424185ceddc037a8ee19d5760d62a172a83599262903f1e1f7ca": {
+      "original": "US judge blocks Trump rule ending housing aid for mixed immigration status families",
+      "translated": "美国法官封锁特朗普规则 终止对混合移民身份家庭的住房援助",
+      "provider": "Argos OPUS-MT"
+    },
+    "9c62ee19c758e744eea60f7ae3be862f43ce844faa025a921bc113513036db68": {
+      "original": "US Senate passes stopgap bill to avert weekend government shutdown",
+      "translated": "美国参议院通过权宜之计 避免周末政府关门",
+      "provider": "Argos OPUS-MT"
+    },
+    "c7c791f73561af7a6dbf328b1723ed823ae34c9ec288d5aa026ca44c0bb3601f": {
+      "original": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+      "translated": "Gold Reserve声称,美国对委内瑞拉矿业交易的压力为12亿美元。",
+      "provider": "Argos OPUS-MT"
+    },
+    "3ce1999bacbfb592586668786c56095d15b0d2c971389e9e648a59bb63e0d534": {
+      "original": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+      "translated": "Anthropic to Enter Nasdaq 100, CoreWeave 退出索引调整",
+      "provider": "Argos OPUS-MT"
+    },
+    "b215dc5e2d0f4167cefe1363b612a74e5bd60723d3c25078aca2fd86e8a4a493": {
+      "original": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+      "translated": "美国开通德克萨斯港,供墨西哥牛使用,尽管有螺丝虫病例",
+      "provider": "Argos OPUS-MT"
+    },
+    "8637d837ca5b03434e8988b28326ef9f3752cdb3125294f579f99909929acd64": {
+      "original": "Monet’s House Was a Masterclass in Color. Here’s How to Decorate Like Him.",
+      "translated": "莫内的房子是一门彩色的大师课。 如何像他一样装饰。",
+      "provider": "Argos OPUS-MT"
+    },
+    "05c1242f5befd2012775c6a4f831aaa98cb7dd237cd3579ec9c9012ae0389221": {
+      "original": "How Hegseth Misplayed His Hand in Bid to Land $1.5 Trillion Budget for Pentagon",
+      "translated": "Hegseth如何在五角大楼的地盘上 玩弄他的手牌 15亿美元的预算",
+      "provider": "Argos OPUS-MT"
+    },
+    "ee89f100dc387b81bcd431be491ab2daea8272ea9b71033e12baac5ca21cad4e": {
+      "original": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+      "translated": "欧洲在战争的悬崖上 没人愿意承认它",
+      "provider": "Argos OPUS-MT"
+    },
+    "6cc47a38e1dbbb217437ba82fbb00c7e7c649d91d64f285aeeec3beb8963dd59": {
+      "original": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States",
+      "translated": "9个州的 \" 独家技术故障 \" 费用低廉护理法签章",
+      "provider": "Argos OPUS-MT"
+    },
+    "014316ddef7e73a379c04c7e878c6fef03d1a143ccd8b699e6f395ed5f2a0bd6": {
+      "original": "Jesse Eisenberg Made His New Musical Comedy Out of Fear",
+      "translated": "杰西·艾森伯格为了恐惧而制作他的新音乐喜剧",
+      "provider": "Argos OPUS-MT"
+    },
+    "83a4ac8272af0a1b36d3cd2226b48e536e2829ff2ae6090372f92343f0864c8f": {
+      "original": "Why Middle East food delivery giant Talabat is betting big on groceries",
+      "translated": "为什么中东的食品运送 巨头塔拉巴特 赌大钱买杂货",
+      "provider": "Argos OPUS-MT"
+    },
+    "ecc4b92d492740375a3d7a27435ab5e346bf5a4f9dda9e248de872dabce82ef3": {
+      "original": "Inside California's gold rush",
+      "translated": "在加州的淘金热中",
+      "provider": "Argos OPUS-MT"
+    },
+    "3ab77da4fea2e7f894361cfbded7fa627b2b5ef07822fec8a7d583de9b7f6c94": {
+      "original": "Cathay helps probe how teen boarded South Africa-Hong Kong flight without checks",
+      "translated": "Cathay帮助调查青少年如何在没有检查的情况下登上南非-香港航班",
+      "provider": "Argos OPUS-MT"
+    },
+    "56191ec2c26063174b3524e46f32190bb7b1c22b001f0d8f519f6723ff7858a0": {
+      "original": "Chinese chef Jacky Liang’s death in New York only tip of the iceberg",
+      "translated": "中国厨师Jacky Liang在纽约的死只是冰山一角",
+      "provider": "Argos OPUS-MT"
+    },
+    "d5b081ff47b43c515a3df676ce87589be575ee1631f9d2de1284a3bcf286993f": {
+      "original": "Tech firm snaps up Hong Kong offices at 43% discount amid high vacancy",
+      "translated": "科技公司以43%的折扣在高空的情况下 将香港的办事处整顿起来",
+      "provider": "Argos OPUS-MT"
+    },
+    "8c3822ea76049e4c0880a432a3696f9ab4c50f6516a3ed82e1a86563d34a63a6": {
+      "original": "Exclusive | Hong Kong saves HK$3.5 billion a year by overhauling construction standards",
+      "translated": "香港每年通过整顿建筑标准节省35亿港元",
+      "provider": "Argos OPUS-MT"
+    },
+    "5c4c431fb86bb8e33730317257b87e27b797895074fba11b910ece5b1b9fa201": {
+      "original": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "translated": "“我全职工作 ” : 我每月有4000美元的收入和146000美元的债务。 69岁时,我怎样从这个洞里挖出来?",
+      "provider": "Argos OPUS-MT"
+    },
+    "c02ca1d4bf4770adae14b3eb69677bf7e0e6237303fbc7bfb81a94979c032908": {
+      "original": "GHC 8-K & SEC Filings",
+      "translated": "GHC 8-K & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "3d63c7ca90c9dba627c40ed4b1acdbe858e915e0042831484e2d8751235b8fce": {
+      "original": "(ASML261218P01065000) Stock Price, News, Quote & History",
+      "translated": "(ASML261218P01065000) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "e209c54f7ae2735c6010278078e6a62e809957858fefb56e25214f63e576353a": {
+      "original": "WM 8-K/A & SEC Filings",
+      "translated": "WM 8-K/A & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "6e1e399abd2a192be3e9535e8b38f5cb29f1fa52d7adee6933e864380181d628": {
+      "original": "(ASML261218C01085000) Stock Price, News, Quote & History",
+      "translated": "(ASML261218C01085000) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "455bca863898d97ead42e1b462cb549390f8dfb1820a18d1240c81c4d597d3d3": {
+      "original": "PRGO 8-K & SEC Filings",
+      "translated": "PRGO 8-K & SEC 存档",
+      "provider": "Argos OPUS-MT"
+    },
+    "2be1ab172fd90c00251e65e5e81810b04d299edd1bd969b399cd0e2e60ab44e5": {
+      "original": "AGCO 8-K & SEC Filings",
+      "translated": "AGCO 8-K & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "b8e793e39360b807fb50880b30f897834f94cc593af65f637209404bfda35c98": {
+      "original": "KR 10-Q & SEC Filings",
+      "translated": "KR 10-Q & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "faa5fb13ab8b1998f4c549e3e4d066241d62891a90ca7dda8a8ced034a3af07d": {
+      "original": "CAST 8-K & SEC Filings",
+      "translated": "CAST 8-K & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "0db513d49716834fdd58d346773c720a443ee90b1461880d19e198c85c874d43": {
+      "original": "(AMD261214C00367500) Stock Price, News, Quote & History",
+      "translated": "(AMD261214C00367500) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "e39a69569c9d30fc122c0fdbe4685b1b6fe8b7b3029f1e75f765ca4fe0acf2cc": {
+      "original": "FLEX 8-K & SEC Filings",
+      "translated": "FLEX 8-K & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "a6a5d1652210af75d72dcdfc6d61be8b916fb75e61a283199c1380a63972d9ee": {
+      "original": "(AVGO261214P00362500) Stock Price, News, Quote & History",
+      "translated": "(AVGO261214P00362500) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "bca62fd8b662d889bc8f0d0d46e32f4a7dc456fdec496ad00d7e7614922e45cd": {
+      "original": "(AMD261214C00362500) Stock Price, News, Quote & History",
+      "translated": "(AMD261214C00362500) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "eecc473e68e2b0c3d5fee051a1a89c6073926513b04d024237556ecdb23f04c0": {
+      "original": "(AMD261214C00335000) Stock Price, News, Quote & History",
+      "translated": "(AMD261214C00335000) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "33982566a1d5bf2b312e1102c0cf463635ae707095117b1784f93513fc6ea9cc": {
+      "original": "(AVGO261214P00385000) Stock Price, News, Quote & History",
+      "translated": "(AVGO261214P00385000) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "7ae03bc24eb0c7940627fbd65d827b8c4d761aa42413b3516edb71d59d419c1e": {
+      "original": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+      "translated": "Shopify (SHOP) 刚刚从这些双倍催化器中评分了一个主要赢家",
+      "provider": "Argos OPUS-MT"
     }
   }
 }

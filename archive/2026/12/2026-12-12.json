@@ -1,24 +1,38 @@
 {
-  "updated": "2026-12-12T03:33:05.846983+00:00",
+  "updated": "2026-12-12T04:54:58.520514+00:00",
   "timezone": "Asia/Shanghai",
   "archive_date": "2026-12-12",
   "window_hours": 24,
-  "window_start": "2026-12-11T03:33:05.846983+00:00",
+  "window_start": "2026-12-11T04:54:58.520514+00:00",
   "sources": {
     "reuters": {
       "name": "Reuters",
       "name_cn": "路透社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 19,
       "articles": [
+        {
+          "title": "OpenAI sets up first mainland China subsidiary - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+          "published": "Sat, 12 Dec 2026 03:13:23 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5\" target=\"_blank\">OpenAI sets up first mainland China subsidiary</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "OpenAI 成立中国大陆第一子公司"
+        },
         {
           "title": "US Senate passes bill to avert government shutdown, sending it to Trump - Reuters",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
           "published": "Sat, 12 Dec 2026 02:42:52 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5\" target=\"_blank\">US Senate passes bill to avert government shutdown, sending it to Trump</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "title_cn": "美国参议院通过避免政府停摆的法案，送交特朗普签署"
+        },
+        {
+          "title": "US judge blocks Trump rule ending housing aid for mixed immigration status families - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JLemhVanpSb1dnZ1pIdHVPbDV4QWVLS3JlcC1fVWV5N3J5VVdaSWV3Q0ZZX0JtTHVrbjk3eU8yZUstcnRtV0RmZFh6RVhuNWlHOF9oSDU1a2oyN0c5QmU1cnlWb1BWMUYwUnNjWG1nQXRhbjgzRFU0bTZxdlNvbWhMUHhvSXRYRzBzcjVvLUpybjFNaHJYemJueTRTRWJuRHA0SDZtbldKMnpRaGdrR0N4RmZWUEw2RVgzV3lR?oc=5",
+          "published": "Sat, 12 Dec 2026 02:36:32 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOX1JLemhVanpSb1dnZ1pIdHVPbDV4QWVLS3JlcC1fVWV5N3J5VVdaSWV3Q0ZZX0JtTHVrbjk3eU8yZUstcnRtV0RmZFh6RVhuNWlHOF9oSDU1a2oyN0c5QmU1cnlWb1BWMUYwUnNjWG1nQXRhbjgzRFU0bTZxdlNvbWhMUHhvSXRYRzBzcjVvLUpybjFNaHJYemJueTRTRWJuRHA0SDZtbldKMnpRaGdrR0N4RmZWUEw2RVgzV3lR?oc=5\" target=\"_blank\">US judge blocks Trump rule ending housing aid for mixed immigration status families</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "美国法官封锁特朗普规则 终止对混合移民身份家庭的住房援助"
         },
         {
           "title": "Gunman bearing a swastika kills 1 at Milwaukee mosque, is then shot dead - Reuters",
@@ -35,6 +49,13 @@
           "title_cn": "莫迪在多伦多举行大型集会，开启修复印加关系、促进贸易之行"
         },
         {
+          "title": "US Senate passes stopgap bill to avert weekend government shutdown - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
+          "published": "Sat, 12 Dec 2026 02:06:18 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5\" target=\"_blank\">US Senate passes stopgap bill to avert weekend government shutdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "美国参议院通过权宜之计 避免周末政府关门"
+        },
+        {
           "title": "Data breach hits European airlines including Ryanair and Wizz Air - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5",
           "published": "Sat, 12 Dec 2026 01:33:44 GMT",
@@ -47,6 +68,13 @@
           "published": "Sat, 12 Dec 2026 01:16:40 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5\" target=\"_blank\">Nasdaq, S&amp;P 500 end higher with pause in tech selling, decline in oil</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
           "title_cn": "科技股抛压暂缓，油价下跌，纳指和标普500指数收高"
+        },
+        {
+          "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
+          "published": "Sat, 12 Dec 2026 00:14:57 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5\" target=\"_blank\">Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "Gold Reserve声称,美国对委内瑞拉矿业交易的压力为12亿美元。"
         },
         {
           "title": "Maryland governor declares state of emergency amid cyberattacks on unemployment insurance system - Reuters",
@@ -125,8 +153,8 @@
       "name_cn": "彭博社",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 17,
       "articles": [
         {
           "title": "Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War - Bloomberg",
@@ -134,6 +162,20 @@
           "published": "Sat, 12 Dec 2026 01:58:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTN0d3pORnlOWGVVZzJuZ19Fa0xwekJsVWRBOEZXdkpoZVFiVGt2UWZ0QzlwVzROQXFSVV9Xb01FdFV4MndLVjZIYXFZY1NBUlpqMnVvSmh3cjVqa2Q3RExMUy1oOVlkOF9oX2c3SlNoMVhJQ3JsY1JXRTJBaS0tY1lXRzVyTlFxVjVPSnNPdWl3QXFpUEhHbFFDY01CS29DaHpjakgzT2xxdVFyUzlLeEdzb0o?oc=5\" target=\"_blank\">Senate Passes Bill to Avert Shutdown, Delaying Fight on Iran War</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
           "title_cn": "美国参议院通过法案避免政府停摆，围绕伊朗战事的争议延后处理"
+        },
+        {
+          "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjZKWno2eHJod2Nyb290UGpkREg5WVM3TFFTNTFoZ2VUS3hpYjVNZ2VlQlBrTWpXdVJGRTdYNTVrMTg1bXg4UllLWGI0OVROd3BJeHpNSE1pbG9Vczhpelo0akxJd1VvV0NBeVlWVVFobmp6dUt6TzN4SEUxOWxWUnAzZzZxRzRtTWRHWm9QNjY4SkZ3MmhBMHJEa2lNZ2dGcUdHTkhmeHpyLVVkcy1SY0d5VTc?oc=5",
+          "published": "Sat, 12 Dec 2026 01:43:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMjZKWno2eHJod2Nyb290UGpkREg5WVM3TFFTNTFoZ2VUS3hpYjVNZ2VlQlBrTWpXdVJGRTdYNTVrMTg1bXg4UllLWGI0OVROd3BJeHpNSE1pbG9Vczhpelo0akxJd1VvV0NBeVlWVVFobmp6dUt6TzN4SEUxOWxWUnAzZzZxRzRtTWRHWm9QNjY4SkZ3MmhBMHJEa2lNZ2dGcUdHTkhmeHpyLVVkcy1SY0d5VTc?oc=5\" target=\"_blank\">Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "Anthropic to Enter Nasdaq 100, CoreWeave 退出索引调整"
+        },
+        {
+          "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUZvYkdnM2E5cVlvY1R4d1Nlcl9xdUlPZnFrZzN1RVg2Y2trOC1tMnk0cWVwakJPQzRxSjdjalZoRjhMZVpieWxrNzg5eXltclhROC0wVHNCa0JVTFZxaTFtNlY5MnhYMWV5QnVYazhGUERTVGhnejl0M0V4a0Z5SmVEc1NKTXpFcW9WYkI0M2dBQVNGOUFucEw5MHZkSnVpUGcycWgxcjdFZ0gyaEQwa2dOQ3huQQ?oc=5",
+          "published": "Sat, 12 Dec 2026 00:48:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUZvYkdnM2E5cVlvY1R4d1Nlcl9xdUlPZnFrZzN1RVg2Y2trOC1tMnk0cWVwakJPQzRxSjdjalZoRjhMZVpieWxrNzg5eXltclhROC0wVHNCa0JVTFZxaTFtNlY5MnhYMWV5QnVYazhGUERTVGhnejl0M0V4a0Z5SmVEc1NKTXpFcW9WYkI0M2dBQVNGOUFucEw5MHZkSnVpUGcycWgxcjdFZ0gyaEQwa2dOQ3huQQ?oc=5\" target=\"_blank\">US to Open Texas Port for Mexican Cattle Despite Screwworm Cases</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "美国开通德克萨斯港,供墨西哥牛使用,尽管有螺丝虫病例"
         },
         {
           "title": "US Treasury Helps Venezuela Pay About $3 Billion in IDB Debt - Bloomberg",
@@ -240,9 +282,16 @@
       "name_cn": "华尔街日报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 21,
       "articles": [
+        {
+          "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5",
+          "published": "Sat, 12 Dec 2026 04:49:10 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjY4RHp0YjZLbVFpVWdpQUQza2pkOWd6SGVTVWRBSi10Q3BCcW9Xa0xZVHZHMFpraFJIUFhXbHJKeDRLdHVRRjdTT2dyV1pCdlIybzd2VTJyQnpzT2hlNkxjYnFQd0NhWjB3b2c4cWR4Z1dxdHR6ak9meFJxNlI0OFh6SWJKR09pLU5hTHNMUmxzSmp3QWFiS2hNRlNIWlFo?oc=5\" target=\"_blank\">Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "Nvidia 的审计师普华永道 (PwC) 现在拥有黄仁勋 (Jensen Huang) 的实际权力"
+        },
         {
           "title": "How Lego Trounced the Rest of the Toy Industry - WSJ",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzUwRURaeWF2T0xMcVFSUHhHRm5MQ01nZ0pLSVlfOFd5d0wzWUlHNU11eE1ZV0QyTTRKRV8xZkpSQl9NcVJoNjNFTXFMX3BDWGh6QU01bTY5a2FHWFNMaHdIQkpDdV9yclVhMkFtZGVNZUFKaDlka0E1Yk1EWmRvZjZvYWt5WlZrb2VEbW9COGVrMTJiRUE?oc=5",
@@ -286,6 +335,20 @@
           "title_cn": "中国政治局坚持政策剧本，同时悄悄加强对科技的关注"
         },
         {
+          "title": "Monet’s House Was a Masterclass in Color. Here’s How to Decorate Like Him. - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXp0RENRM09rNWNBZFFMemlDODVwWlJMVUxrTi1TNUYwZ2tqVnRXMWRzLUxhTmZTRkc2ZVFfLXg1dlI5UnZiS2g3THhERkdsWHBGNUNVdTM5emNMaGs5X0Y1bnlYLWc5SVpUMGVQWGJ1ZGZCM0RENklXQ0Y0U0V5dFVkZWFmODRDRElj?oc=5",
+          "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXp0RENRM09rNWNBZFFMemlDODVwWlJMVUxrTi1TNUYwZ2tqVnRXMWRzLUxhTmZTRkc2ZVFfLXg1dlI5UnZiS2g3THhERkdsWHBGNUNVdTM5emNMaGs5X0Y1bnlYLWc5SVpUMGVQWGJ1ZGZCM0RENklXQ0Y0U0V5dFVkZWFmODRDRElj?oc=5\" target=\"_blank\">Monet’s House Was a Masterclass in Color. Here’s How to Decorate Like Him.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "莫内的房子是一门彩色的大师课。 如何像他一样装饰。"
+        },
+        {
+          "title": "How Hegseth Misplayed His Hand in Bid to Land $1.5 Trillion Budget for Pentagon - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lmSmlTeHpLc0dNOUkyQVJXTENPZXVoSXRkYjZKcTB0RkxSN1VxejJwV2NjN1d5RkVCZ2J0M1AwQzBIY3loR3c1bGIwOU0yclo0TGZHRXZrUHV1cmJud0tXeHZCWFRtTVNVSnVER0ppdlV0SXpBblU5VXhZeGJ5SjRHY0tiZ3NzOER6Z0F1emd6dw?oc=5",
+          "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lmSmlTeHpLc0dNOUkyQVJXTENPZXVoSXRkYjZKcTB0RkxSN1VxejJwV2NjN1d5RkVCZ2J0M1AwQzBIY3loR3c1bGIwOU0yclo0TGZHRXZrUHV1cmJud0tXeHZCWFRtTVNVSnVER0ppdlV0SXpBblU5VXhZeGJ5SjRHY0tiZ3NzOER6Z0F1emd6dw?oc=5\" target=\"_blank\">How Hegseth Misplayed His Hand in Bid to Land $1.5 Trillion Budget for Pentagon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "Hegseth如何在五角大楼的地盘上 玩弄他的手牌 15亿美元的预算"
+        },
+        {
           "title": "What We Know About the Fatal New York Subway Attack - WSJ",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2ZrOVhCTWJsbTlTUG9aekwtQnFXeHRJaWx4eTZ3a1FFUkxlcmJ3RGpvT0FON3A4Z1RRRVBrVFVmUTRKLURId2U1MWxEcF9UWWtoUHIwamY4STJ1MlNycFZMSTNFVGd3d05sWXl4Zmx5cGlwT3ozMFlacThydUhSYVFoMkxLbTNITWwzUTF0aVNzZw?oc=5",
           "published": "Sat, 12 Dec 2026 00:54:00 GMT",
@@ -295,7 +358,7 @@
         {
           "title": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset - WSJ",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1JPelFROUl5NEE2LXdPREJZcVRmVExBMXduTVVELWRiVDZDd25IN0hyazJzR2xWWmk3SXJXOGF2NVdzTXJjWTE4NzdScmdPNUZsRVVTQmdZd3NWNDI5OTc3OUhRa0hQSjhFRGJBVDZwM3AyRmZBeUZyY2ZiUHZpNU5KVV9ZeUV5YmY0cVd5RmU5UXFFMUJwY290Tl9kUkgwOEdYMTJYR1lNRzl1djRtblBnRERKbi1xRXlpenFSTFQ?oc=5",
-          "published": "Sat, 12 Dec 2026 00:52:44 GMT",
+          "published": "Sat, 12 Dec 2026 00:52:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1JPelFROUl5NEE2LXdPREJZcVRmVExBMXduTVVELWRiVDZDd25IN0hyazJzR2xWWmk3SXJXOGF2NVdzTXJjWTE4NzdScmdPNUZsRVVTQmdZd3NWNDI5OTc3OUhRa0hQSjhFRGJBVDZwM3AyRmZBeUZyY2ZiUHZpNU5KVV9ZeUV5YmY0cVd5RmU5UXFFMUJwY290Tl9kUkgwOEdYMTJYR1lNRzl1djRtblBnRERKbi1xRXlpenFSTFQ?oc=5\" target=\"_blank\">Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
           "title_cn": "印度总理访加备受礼遇，两国外交关系迅速转变"
         },
@@ -328,6 +391,13 @@
           "title_cn": "美联储加息"
         },
         {
+          "title": "Europe Is On the Brink of War. Nobody Wants To Admit It. - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5",
+          "published": "Sat, 12 Dec 2026 00:31:03 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBUZEpGYlNadTI0bTJobnRwX3dmNm1DejNEN2o1b1VXaS1YSlotbDJ1eVRha1dkSUVQSTQ2N2pUSUV4ZHBROWlNbXg1LTBfSWpNb0FYN1NuQ1JUa1N3QXpnSFdqU2o0M01jLUNEQ3dnNWwtNWRLanY1VVpkOU1NUWs?oc=5\" target=\"_blank\">Europe Is On the Brink of War. Nobody Wants To Admit It.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "欧洲在战争的悬崖上 没人愿意承认它"
+        },
+        {
           "title": "The Role Your Brain Plays in Chronic Back Pain - WSJ",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHJJMm1MVjJHT0hENERzMF9yMGVtV085bW1DbzAzQzB3ejVERElYc3A3dGxrNVVHcE50bFQteEtsTng2bHRSV2FncGpuclc3RnFyc1NKVHd2dlUwUUt4TG9mVnB5TlpOS25YanpqenRWUUU0VWV4M2ZFV2RLTGVKa1ZmNjl0bVF1cUpEbXNXdHNuNHdjYkE?oc=5",
           "published": "Sat, 12 Dec 2026 00:28:18 GMT",
@@ -347,6 +417,20 @@
           "published": "Sat, 12 Dec 2026 00:10:18 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnZuazFoX2t2dVNjUmEzNjlxME81YTlmdXRldDBQUWVfeWNhN1JNLVhVRHRhbDJFQzNXcGhQMnlCcmFvREFiMnJUbmQxbkxNMHlrVkhiaGFBRlNHem55OWRZWmhkbjJXcnB2elRRZWplczFWUjNSdFFtTUN4MHRXeExhemxMTEdWYjltTFlxd1ZIYzhORFVKWUROM1VSbnZ4UzU4YmZ6d1V3WGlvdUVr?oc=5\" target=\"_blank\">Gold Could Gain Up to 20% Next Year, Industry Body Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
           "title_cn": "行业机构称明年金价涨幅或达 20%"
+        },
+        {
+          "title": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9OTm4zWU43eHJlbTFWYkJTUlNueUFIaS1iRF9vOFBXamltNkUxMW1QXzdycmVmd29rZGlmMXp5QS12UFJKX2J3VHItSFhLTjl1RnRMbVBHejhCczVOcVAyR29ld29FWm1BYkEwblZ2MHh4R3lLcDNIS3JyLVlxWDh2ZFFqUDJ6WllGRTYtOXRoUHlkWTB1Zk10VTlScHhRbmtRbXBOUGJqMGw3THJiSQ?oc=5",
+          "published": "Sat, 12 Dec 2026 00:08:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQTk9OTm4zWU43eHJlbTFWYkJTUlNueUFIaS1iRF9vOFBXamltNkUxMW1QXzdycmVmd29rZGlmMXp5QS12UFJKX2J3VHItSFhLTjl1RnRMbVBHejhCczVOcVAyR29ld29FWm1BYkEwblZ2MHh4R3lLcDNIS3JyLVlxWDh2ZFFqUDJ6WllGRTYtOXRoUHlkWTB1Zk10VTlScHhRbmtRbXBOUGJqMGw3THJiSQ?oc=5\" target=\"_blank\">Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "9个州的 \" 独家技术故障 \" 费用低廉护理法签章"
+        },
+        {
+          "title": "Jesse Eisenberg Made His New Musical Comedy Out of Fear - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JMUR5WGdlZlNsR1U0enNhQ2JWd2p2WmVMVWxzd3ZKT3dUZ0JzZW5kYUxyYTV2RVFzeWprQUN0aUl0U3JzUUlRd2JiVXI2QjJtQW53elV6R2RTTk5vaS1saGVHX01FZ0NTeXFBZTBQQllsYmRMVUlv?oc=5",
+          "published": "Fri, 11 Dec 2026 23:45:36 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1JMUR5WGdlZlNsR1U0enNhQ2JWd2p2WmVMVWxzd3ZKT3dUZ0JzZW5kYUxyYTV2RVFzeWprQUN0aUl0U3JzUUlRd2JiVXI2QjJtQW53elV6R2RTTk5vaS1saGVHX01FZ0NTeXFBZTBQQllsYmRMVUlv?oc=5\" target=\"_blank\">Jesse Eisenberg Made His New Musical Comedy Out of Fear</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "杰西·艾森伯格为了恐惧而制作他的新音乐喜剧"
         }
       ]
     },
@@ -355,7 +439,7 @@
       "name_cn": "金融时报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
       "count": 15,
       "articles": [
         {
@@ -470,9 +554,16 @@
       "name_cn": "CNBC",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 17,
       "articles": [
+        {
+          "title": "Why Middle East food delivery giant Talabat is betting big on groceries - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcFJMRTJ3TU9lMUtDSTdnTFQtN0I1bFhYdDlIRHpYczRYUlBZVkxOT0NnSnJidVBIUlNHc2FXZWRQQlJycm1wd29SbmJOZDZLbC05ZmtLQkRpcGJBYXVWRjlzekZBcW0tTUFXSTBHZ1oxMERqWl9uMWtJT2EwUTBmY25ta0Y2N2Q4Y2U4TFRjeGRpZzZ5VGJKMVktSnlJWDRMZFQxSUtjT1FIQkRyRmc2empGTkp4Sl95MXhv?oc=5",
+          "published": "Sat, 12 Dec 2026 01:43:39 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcFJMRTJ3TU9lMUtDSTdnTFQtN0I1bFhYdDlIRHpYczRYUlBZVkxOT0NnSnJidVBIUlNHc2FXZWRQQlJycm1wd29SbmJOZDZLbC05ZmtLQkRpcGJBYXVWRjlzekZBcW0tTUFXSTBHZ1oxMERqWl9uMWtJT2EwUTBmY25ta0Y2N2Q4Y2U4TFRjeGRpZzZ5VGJKMVktSnlJWDRMZFQxSUtjT1FIQkRyRmc2empGTkp4Sl95MXhv?oc=5\" target=\"_blank\">Why Middle East food delivery giant Talabat is betting big on groceries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "为什么中东的食品运送 巨头塔拉巴特 赌大钱买杂货"
+        },
         {
           "title": "Ending soon: Earn up to 90,000 points toward a Southwest Companion Pass - CNBC",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uRllTdzhsY0NvdkhEcFh5QUx5Wi1mdDNFTGRhX0c1Skd3dUlRQS11SE9ibTc4ZmlmQXU5U0dyNFA3Sy1teFVKMWdKLWlOWDgzcWRnV1lHOG9GT1c0RDRQN25aaXJSVlBvMnhwMnlRdHRuWUJKT3Q4VURWaTUxOHPSAYQBQVVfeXFMTVNITjlGVm12UmlZbnpHb1lzdW9wYVBvdTN1aWtZampfZy1lcXhxdWJQNkk1Z01CZEdNSlJ0dWM3YkJ4UG9pb2g4dW9SM0FEeURwSVFSNkY5dTFvTllRQlBWRE9mc0pkWVhhVUkwTlMyYUZRWkN5Z3pPYm82dE1DRXR5ektp?oc=5",
@@ -483,7 +574,7 @@
         {
           "title": "Final Trade: UL, TCEHY, SLV, CEG - CNBC",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3a3QtcTdfSDNlOGg4b3pNdjJ1V0ExZXhvcU1wbnNEZU83U180aF9kY0c3VHBkTUVSTnhpbXhXTlQ3Q3JMTE16amtwUmllYl9YQlFJOURoTjVReklzQ0R3QVhtY3lRa1ZFQTZ5Mkx1dHRxcHpkNFI0ejJEdw?oc=5",
-          "published": "Fri, 11 Dec 2026 23:20:44 GMT",
+          "published": "Fri, 11 Dec 2026 22:50:45 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFA3a3QtcTdfSDNlOGg4b3pNdjJ1V0ExZXhvcU1wbnNEZU83U180aF9kY0c3VHBkTUVSTnhpbXhXTlQ3Q3JMTE16amtwUmllYl9YQlFJOURoTjVReklzQ0R3QVhtY3lRa1ZFQTZ5Mkx1dHRxcHpkNFI0ejJEdw?oc=5\" target=\"_blank\">Final Trade: UL, TCEHY, SLV, CEG</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
           "title_cn": "尾盘交易精选｜UL、TCEHY、SLV、CEG"
         },
@@ -511,7 +602,7 @@
         {
           "title": "'Fast Money' traders discuss AI's wild week - CNBC",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGY0TU9qM3hnNDFqbzRiR3dxLWpDVkVPa1Y5S0d4bV9OTTZ1RV9iQlpjZ21IYTFxazBrU0ZOY0pCcEVNNEVxZllONnY0SUtLaXBJUGZVZlhjVVZDZGViMFhaWVIzd0tRMzlNS1cwQ0pwUkpmY25kaExnRlNxSkhTQXBPbm1tSTFLX2JN?oc=5",
-          "published": "Fri, 11 Dec 2026 22:18:36 GMT",
+          "published": "Fri, 11 Dec 2026 22:19:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGY0TU9qM3hnNDFqbzRiR3dxLWpDVkVPa1Y5S0d4bV9OTTZ1RV9iQlpjZ21IYTFxazBrU0ZOY0pCcEVNNEVxZllONnY0SUtLaXBJUGZVZlhjVVZDZGViMFhaWVIzd0tRMzlNS1cwQ0pwUkpmY25kaExnRlNxSkhTQXBPbm1tSTFLX2JN?oc=5\" target=\"_blank\">'Fast Money' traders discuss AI's wild week</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
           "title_cn": "《Fast Money》交易员谈人工智能板块剧烈波动的一周"
         },
@@ -544,6 +635,13 @@
           "title_cn": "在股市原本平静的周五，有人买入 VIX 上的“世界末日”看涨期权"
         },
         {
+          "title": "All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93Sm9qcW5HMUxtbndTT3I3THRwVlJlUWQtNXJ0M2ZUekJERW9kNnVpQ3FrM1pnWEs1VDdUUWRWbE1UZnBldHVxdUUxWVotejZITHZrNllYREZnMTg4ZDdNQ01SaktpM19OQnhrV09ESE42Z9IBd0FVX3lxTE1TY1laVVhmem5qdGpvdHlZaGszUklNV3ZjSVd4Q0p5RXM5bUJLVnUtNDdELWpOZHYzcXJhajJVV0NBbGVfQ19fOE1UNEZfeUU2UXU1OFhqYWU2aks3a2o5Z3FQYTRpb05LNXJ0Q2YwZ3czVGw2Tks4?oc=5",
+          "published": "Fri, 11 Dec 2026 20:15:23 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE93Sm9qcW5HMUxtbndTT3I3THRwVlJlUWQtNXJ0M2ZUekJERW9kNnVpQ3FrM1pnWEs1VDdUUWRWbE1UZnBldHVxdUUxWVotejZITHZrNllYREZnMTg4ZDdNQ01SaktpM19OQnhrV09ESE42Z9IBd0FVX3lxTE1TY1laVVhmem5qdGpvdHlZaGszUklNV3ZjSVd4Q0p5RXM5bUJLVnUtNDdELWpOZHYzcXJhajJVV0NBbGVfQ19fOE1UNEZfeUU2UXU1OFhqYWU2aks3a2o5Z3FQYTRpb05LNXJ0Q2YwZ3czVGw2Tks4?oc=5\" target=\"_blank\">All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "历史最高 200,000 积分优惠：以下 5 种方式可让您从希尔顿信用卡奖金和福利中获得价值超过 1,500 美元的奖励"
+        },
+        {
           "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5",
           "published": "Fri, 11 Dec 2026 19:57:26 GMT",
@@ -551,18 +649,18 @@
           "title_cn": "年末反弹希望减弱，下周将公布更多通胀数据和人工智能企业财报"
         },
         {
-          "title": "All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits - CNBC",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93Sm9qcW5HMUxtbndTT3I3THRwVlJlUWQtNXJ0M2ZUekJERW9kNnVpQ3FrM1pnWEs1VDdUUWRWbE1UZnBldHVxdUUxWVotejZITHZrNllYREZnMTg4ZDdNQ01SaktpM19OQnhrV09ESE42Z9IBd0FVX3lxTE1TY1laVVhmem5qdGpvdHlZaGszUklNV3ZjSVd4Q0p5RXM5bUJLVnUtNDdELWpOZHYzcXJhajJVV0NBbGVfQ19fOE1UNEZfeUU2UXU1OFhqYWU2aks3a2o5Z3FQYTRpb05LNXJ0Q2YwZ3czVGw2Tks4?oc=5",
-          "published": "Fri, 11 Dec 2026 19:54:16 GMT",
-          "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE93Sm9qcW5HMUxtbndTT3I3THRwVlJlUWQtNXJ0M2ZUekJERW9kNnVpQ3FrM1pnWEs1VDdUUWRWbE1UZnBldHVxdUUxWVotejZITHZrNllYREZnMTg4ZDdNQ01SaktpM19OQnhrV09ESE42Z9IBd0FVX3lxTE1TY1laVVhmem5qdGpvdHlZaGszUklNV3ZjSVd4Q0p5RXM5bUJLVnUtNDdELWpOZHYzcXJhajJVV0NBbGVfQ19fOE1UNEZfeUU2UXU1OFhqYWU2aks3a2o5Z3FQYTRpb05LNXJ0Q2YwZ3czVGw2Tks4?oc=5\" target=\"_blank\">All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-          "title_cn": "历史最高 200,000 积分优惠：以下 5 种方式可让您从希尔顿信用卡奖金和福利中获得价值超过 1,500 美元的奖励"
-        },
-        {
           "title": "Oliver Kharraz, Zocdoc CEO: A Fortt Knox Update - CNBC",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWZlSFI5WnRoRUNNM0ctcEtEWllKNGlobFlmWmRVaURYR3RCcFkyaUVBRDlMbjQtTmZYblFCR1liTHo4NUlaVGEwMk9mTklYT2hZYlRMT2p6WWRqZHp2eDlCZlNxRk1PQzRlWmx5WDNxdzRfWmVGeHRWRFdTZGNGdVl3VUJuZWVZdnBLZzlHVXdrZw?oc=5",
           "published": "Fri, 11 Dec 2026 19:43:05 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWZlSFI5WnRoRUNNM0ctcEtEWllKNGlobFlmWmRVaURYR3RCcFkyaUVBRDlMbjQtTmZYblFCR1liTHo4NUlaVGEwMk9mTklYT2hZYlRMT2p6WWRqZHp2eDlCZlNxRk1PQzRlWmx5WDNxdzRfWmVGeHRWRFdTZGNGdVl3VUJuZWVZdnBLZzlHVXdrZw?oc=5\" target=\"_blank\">Oliver Kharraz, Zocdoc CEO: A Fortt Knox Update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
           "title_cn": "《Fortt Knox》近况访谈｜Zocdoc 首席执行官 Oliver Kharraz"
+        },
+        {
+          "title": "Inside California's gold rush - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUeUxwY2U1R00xYWRnY01tS1lwTTM3NE1RRWlqM21MZlBLVFVBNnJJOE9YMjZHVGxCTDI2a2VZT0lzV0NJNV9ZYzBBZUhsZjRMUF9yemU2VlVGdzdHNFR2aGF6QURuaFFkTm1oeFdtaVNpUTJ0SWxJTXBQWQ?oc=5",
+          "published": "Fri, 11 Dec 2026 19:42:50 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBUeUxwY2U1R00xYWRnY01tS1lwTTM3NE1RRWlqM21MZlBLVFVBNnJJOE9YMjZHVGxCTDI2a2VZT0lzV0NJNV9ZYzBBZUhsZjRMUF9yemU2VlVGdzdHNFR2aGF6QURuaFFkTm1oeFdtaVNpUTJ0SWxJTXBQWQ?oc=5\" target=\"_blank\">Inside California's gold rush</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "在加州的淘金热中"
         },
         {
           "title": "Meta soars in a tough week for the market. What's going right there - CNBC",
@@ -585,9 +683,30 @@
       "name_cn": "南华早报",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 19,
       "articles": [
+        {
+          "title": "Cathay helps probe how teen boarded South Africa-Hong Kong flight without checks - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZk1yLVBfdWxlV0Ytb21HNG9nT0xRWkJQclk4QTNNcVIzTHNHVkFkb1ZjYklWUTEzTjUwQXppOVFQR1dBY0h1dEk3Y3g4OU1US3FwOVlWWmk3a1NIUG5vRUlHeVMwZFZJYkk2UFpSRktvdnh5cHVXd0JkM1BsZHNQcTJXdUVNSFBIdTFjVW9Xc1lRQTFLZU93aVlyUzZsVUN1LXBPVTB4N2FnVWx4UVozeW9mNUpPaFU5S05DM3dGYlQwa3VlRXVEU0V3UVg3ZVVreUNJWDF5TUgwd9IB2gFBVV95cUxOT21rcV9rTlZMbW1VTjlCSUc0SHFXSElhWFY5VXlmQzd2Qm5vX244Y296R0tmZkc4cF9reEhrTGxhdG5mV1pNV2I0cFN4djV3YTNxWmRyekJoay1lcDBOMHdDMVZjSExDcld5TnZNMEdnek9mTWlXX0NfX0RZaE1QamZVYjdzaE9XVzUzMlVLUldlNGtTUFBRTDVuOGdLTEtlQWVybTVNaTBLZHQyLXdabXloNjFGell4dTVPUHJ1bEJoR3BGTGJnQ2tBbTM1VXFzeXdldmZqSlBsUQ?oc=5",
+          "published": "Sat, 12 Dec 2026 04:29:38 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZk1yLVBfdWxlV0Ytb21HNG9nT0xRWkJQclk4QTNNcVIzTHNHVkFkb1ZjYklWUTEzTjUwQXppOVFQR1dBY0h1dEk3Y3g4OU1US3FwOVlWWmk3a1NIUG5vRUlHeVMwZFZJYkk2UFpSRktvdnh5cHVXd0JkM1BsZHNQcTJXdUVNSFBIdTFjVW9Xc1lRQTFLZU93aVlyUzZsVUN1LXBPVTB4N2FnVWx4UVozeW9mNUpPaFU5S05DM3dGYlQwa3VlRXVEU0V3UVg3ZVVreUNJWDF5TUgwd9IB2gFBVV95cUxOT21rcV9rTlZMbW1VTjlCSUc0SHFXSElhWFY5VXlmQzd2Qm5vX244Y296R0tmZkc4cF9reEhrTGxhdG5mV1pNV2I0cFN4djV3YTNxWmRyekJoay1lcDBOMHdDMVZjSExDcld5TnZNMEdnek9mTWlXX0NfX0RZaE1QamZVYjdzaE9XVzUzMlVLUldlNGtTUFBRTDVuOGdLTEtlQWVybTVNaTBLZHQyLXdabXloNjFGell4dTVPUHJ1bEJoR3BGTGJnQ2tBbTM1VXFzeXdldmZqSlBsUQ?oc=5\" target=\"_blank\">Cathay helps probe how teen boarded South Africa-Hong Kong flight without checks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "Cathay帮助调查青少年如何在没有检查的情况下登上南非-香港航班"
+        },
+        {
+          "title": "Chinese chef Jacky Liang’s death in New York only tip of the iceberg - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjBxUzVkc203RWF6WFA4Q0FrWER3aGxzYWNDSDZ3OFdKV0F1MEJfUktZMW5Kd2JMX05SNzVVUzExdjE5aG1ZYktwN2NNUnBCRWwwSDJxczgzQk1xTWh4a3Uwa3MwMExNZzhleEZJX1RTZ1JYdDBNLWxMNnM1Y3p1VkdkdWFQZ0xTYTVRdnJPZ2ozY0RCazhlSjdBYkdNWTdFSWktSmh2bVU0UjRjNkRR0gGvAUFVX3lxTE5hRHlIdUlzQ1ZaWU1DZ3hGZzU5U3B4eEZhVUJSemhiWU5pbVdVYldEbXNGMXFqYUpmZ3BhNmk1ZlhubFUwaDA5RUxfbFp0S1JycE8zMldNclpVVk1ZenAwWGxMWkVaSmQ5RDZDT204YWZVcXNCUHFySHYxOTE3RjJvQmpjcWV5S2pLUk5SQlVRazk5MEEtaVhLdDU0MUl0NTl2eG9OTnlzUllBQndqVkk?oc=5",
+          "published": "Sat, 12 Dec 2026 03:30:06 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjBxUzVkc203RWF6WFA4Q0FrWER3aGxzYWNDSDZ3OFdKV0F1MEJfUktZMW5Kd2JMX05SNzVVUzExdjE5aG1ZYktwN2NNUnBCRWwwSDJxczgzQk1xTWh4a3Uwa3MwMExNZzhleEZJX1RTZ1JYdDBNLWxMNnM1Y3p1VkdkdWFQZ0xTYTVRdnJPZ2ozY0RCazhlSjdBYkdNWTdFSWktSmh2bVU0UjRjNkRR0gGvAUFVX3lxTE5hRHlIdUlzQ1ZaWU1DZ3hGZzU5U3B4eEZhVUJSemhiWU5pbVdVYldEbXNGMXFqYUpmZ3BhNmk1ZlhubFUwaDA5RUxfbFp0S1JycE8zMldNclpVVk1ZenAwWGxMWkVaSmQ5RDZDT204YWZVcXNCUHFySHYxOTE3RjJvQmpjcWV5S2pLUk5SQlVRazk5MEEtaVhLdDU0MUl0NTl2eG9OTnlzUllBQndqVkk?oc=5\" target=\"_blank\">Chinese chef Jacky Liang’s death in New York only tip of the iceberg</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "中国厨师Jacky Liang在纽约的死只是冰山一角"
+        },
+        {
+          "title": "Tech firm snaps up Hong Kong offices at 43% discount amid high vacancy - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFN0eUxyR3dhZzdjdkFhN1pJV2xVUmFnc2tPUEt0Z2NrREFva2ducUpIaTB6WGNTQU5sQ1VyRmJwaWYtdDdRZ3BsTENLTXRoQjc0Y1ZQWjRXUGRTQjVxdnEtdVR3bHE0OWdzaUJscHFKOHlBN2pWSHZtQVVXY1RUQkJzVzI0bXVyMXBlNTY0Sk1sMWZNc3RYT2p5S19OU0tLcUZvNmhyMk1USE5zY2Q5czFuYXRJVmFzenfSAboBQVVfeXFMT2VabkNkSTNwbHVfZ2xTU29EUjFUWTA2Tk1SZ1BuRkJTTHpabDVoT29oRlhnR245c2I1MTlXOWhNRzlQRVFfYUp0LXZwSE5DcW1wWjJ4akViWDZWcVo4ZXRpZHI1ZnQzODM2c1ZtOVhHN2l5bk5SR2dqVy1FYkE3dUJHOUE5X2hON2xvUVlJYm83YzZNeTc1aWU1dWpWcHFkSVMwOUNRVHlRbFZzTWxnZHZZRzRDd2ItMHpB?oc=5",
+          "published": "Sat, 12 Dec 2026 03:00:10 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFN0eUxyR3dhZzdjdkFhN1pJV2xVUmFnc2tPUEt0Z2NrREFva2ducUpIaTB6WGNTQU5sQ1VyRmJwaWYtdDdRZ3BsTENLTXRoQjc0Y1ZQWjRXUGRTQjVxdnEtdVR3bHE0OWdzaUJscHFKOHlBN2pWSHZtQVVXY1RUQkJzVzI0bXVyMXBlNTY0Sk1sMWZNc3RYT2p5S19OU0tLcUZvNmhyMk1USE5zY2Q5czFuYXRJVmFzenfSAboBQVVfeXFMT2VabkNkSTNwbHVfZ2xTU29EUjFUWTA2Tk1SZ1BuRkJTTHpabDVoT29oRlhnR245c2I1MTlXOWhNRzlQRVFfYUp0LXZwSE5DcW1wWjJ4akViWDZWcVo4ZXRpZHI1ZnQzODM2c1ZtOVhHN2l5bk5SR2dqVy1FYkE3dUJHOUE5X2hON2xvUVlJYm83YzZNeTc1aWU1dWpWcHFkSVMwOUNRVHlRbFZzTWxnZHZZRzRDd2ItMHpB?oc=5\" target=\"_blank\">Tech firm snaps up Hong Kong offices at 43% discount amid high vacancy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "科技公司以43%的折扣在高空的情况下 将香港的办事处整顿起来"
+        },
         {
           "title": "US Senate passes bill to keep government open, sends it to Trump - South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMG1FbnRwdmNqN1IteXJ0MTVsSEpvWk9qS0VweVpKd2lUWFZocGtneWpNM19BNEJFRFdaOVVTR0RnR3VPdDcxVGxmbW56V2NXdTlZS0tNNzdvOHlPbzVqNDAwLUgwU3lFUUNYdHVrZmFzUHJiLXdweUFONXY2NDVhamZGZWJRTUhQVFVyRDZDNDVMUmcyNG1NbE5mTjMxdjZlUVNlWmQ1OHdrWnpET2NwM1dzMm9vRzhIVXh4QVg0T2hBUHp00gHEAUFVX3lxTE5YLW1HQXNnT3V6MnRUcE5qMTh5V1lmRzQtdk43SVliWGJtTExYclRWeEhlQ2ItX2QtY1NYdU8wNnhoMS12VTMwNnNnMlA2QVdhV3dadC1NbzU4ZVhBQW5DaU1sTDV4VzVQd1FHRjY1QmRZeF9vMzNUNVVJbllaZjVXS0pBRm04bXBiUG9oVElzRVFyNFBRNS1mbUFSaXl5SkpsUW1NbTVHN2tVZHQtT2RhVWZmU2U1dzgxM3h4NkpqZGhwRHM?oc=5",
@@ -622,6 +741,13 @@
           "published": "Sat, 12 Dec 2026 01:30:08 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHNkZlFGeHpSZmFRbGtQZjlBTGY1UHBWWmg5MWh4SE1QcjRmSTFrWW92bnR3UUpJcjFfcnBIT29zN1FINkpaT2xUWVhTeklzbFB6MU9oZjU1NGkxZUdveU5idTZoNDhZOVo2NGV0WkFxV2ZOc01fVkU2bkwyWDczdU05dHliSW01TmFtZjdCRlcxWGZMZ3BfZzRJMUVIa2ZJTVdhcktoYTRteDTSAasBQVVfeXFMTVhCM1VrZExNUzI2NHVYQTZJbWZ2NGdhUzNjSE9iRjUyRU5MbF9EMHB6cFROVWZBTlVpMGxkMmN6eGlOcVI3Tnc3eERvaGZwSFVTZEZNcjdyaHhNNlJXaG5ERXppc1NRNFBWWW1HUzFJeXVhOE1Qc2k1S0Q1TnQ3bzFCY1dEdGk1U3F3TDJWU0lzUlFnVU5ldkdyaEhtaFFZelpfdkxWbTRuOC1F?oc=5\" target=\"_blank\">As I See It | What if Jack the Ripper lectured China on women’s rights?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
           "title_cn": "我见｜假如开膛手杰克来给中国讲女性权利，会怎样？"
+        },
+        {
+          "title": "Exclusive | Hong Kong saves HK$3.5 billion a year by overhauling construction standards - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWdteGVYcVdYOFc4bHZwVkIwQkQ2Sy1YeWV6WGM1ZUdrSWY4ZGtmdGJXZGNtcThyMl9RN19MdFE1YmdrWmxiNmhQdWpWLTFfOVF0bmpXLVhORl85OTN1WmR4YnpEYmZqbDVmSjVsNmJNU211X0hkeEtsblk4cWJTcFVLY1gxZVdITFd2X0N1bEJFU2FMOFNEVTZGeDBGWk9LV2pnMERCSE9qUnltNnkzOFBENG91ZGZiN0NSUU9Uc0pKX3hLOW9Z0gHHAUFVX3lxTFBLZlZsMHlkRk9CblFnX0MxZnR6dGRhcDRUTEppWTJGNXBQWlN5ME82Y0x6X25VN2VnM1hrSDMwbzFWalBUTVFZdjVpQ3dXeXpWMXNSV1RGRHNpa2hJZ25kX0xUdnZ1MFRaclgyUlFMei1QZnRpeUJtM1pGX2NDNEtweEp1TTVGdkVYVUp4Z3k3YlFHMFZfWFdYSm52aVV1T2xDN3BFLTFMdTFwUjFqY3VTU0NxcEtJRlVHZXhCaXBtc09kM19pU0U?oc=5",
+          "published": "Sat, 12 Dec 2026 01:00:13 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPMWdteGVYcVdYOFc4bHZwVkIwQkQ2Sy1YeWV6WGM1ZUdrSWY4ZGtmdGJXZGNtcThyMl9RN19MdFE1YmdrWmxiNmhQdWpWLTFfOVF0bmpXLVhORl85OTN1WmR4YnpEYmZqbDVmSjVsNmJNU211X0hkeEtsblk4cWJTcFVLY1gxZVdITFd2X0N1bEJFU2FMOFNEVTZGeDBGWk9LV2pnMERCSE9qUnltNnkzOFBENG91ZGZiN0NSUU9Uc0pKX3hLOW9Z0gHHAUFVX3lxTFBLZlZsMHlkRk9CblFnX0MxZnR6dGRhcDRUTEppWTJGNXBQWlN5ME82Y0x6X25VN2VnM1hrSDMwbzFWalBUTVFZdjVpQ3dXeXpWMXNSV1RGRHNpa2hJZ25kX0xUdnZ1MFRaclgyUlFMei1QZnRpeUJtM1pGX2NDNEtweEp1TTVGdkVYVUp4Z3k3YlFHMFZfWFdYSm52aVV1T2xDN3BFLTFMdTFwUjFqY3VTU0NxcEtJRlVHZXhCaXBtc09kM19pU0U?oc=5\" target=\"_blank\">Exclusive | Hong Kong saves HK$3.5 billion a year by overhauling construction standards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "香港每年通过整顿建筑标准节省35亿港元"
         },
         {
           "title": "Conservationists raise alarms over Indonesia’s whale shark tourism boom - South China Morning Post",
@@ -700,8 +826,8 @@
       "name_cn": "MarketWatch",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 16,
       "articles": [
         {
           "title": "My brother stole $550,000 while our mother was dying in her hospital bed. The worst part? I watched him do it. - MarketWatch",
@@ -709,6 +835,13 @@
           "published": "Sat, 12 Dec 2026 02:30:00 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS1hLSkVrdTY2Tktqc3dQNmtpbFA3cEpHNlZ0dnhCWEhwaUhEaTVlMk5ZcHpEbjNlSmhJclItWXR1cUhaOXFUVlhDa095b1BvOEVhdzVZMEh1TjQwYzVBYlJFbmNCOXZCRjluWEdrUFBJUlVHNXlVbGVjYk11bHEzN3NYNW55V2daVUxjRXR2enBFaWo1a1RkX0lqZjZZWTlwM0NiYmZLalBGTm1xcXAzNkNkSkdRZ1FBbnF4SDkxaDdNZHdVYUp6T1lwN3psUTAwR3JwMlVQTFBqLUlCenpTM01JZw?oc=5\" target=\"_blank\">My brother stole $550,000 while our mother was dying in her hospital bed. The worst part? I watched him do it.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
           "title_cn": "当我们的母亲在医院病床上生命垂危时，我哥哥偷了 55 万美元。最糟糕的部分？我看着他这么做。"
+        },
+        {
+          "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole? - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1h6ZEdoOUtJS3AzWTU5WUg0NTJXejJ5RGlYWFdrdmF5UzJZX0piWTJZRDcwLTNqa3dxTGQtdktUTnotbFJLTWJXVmhfWXNOcWQtNFZuU1NWLXNjZzJiLVQ1SGtKNXB1RDhuQmt6aFlYOWtWUHVlUnFzVXpMUUttZm9FdHdUeUp4b3pRQVRBU1ZndURKNE1QZWowQTE5Z0lEOGcwaExXYTZsd3FOSG9vYnBzV01GY0JSR0tpbDg2ZnBiWmkwTEtaOVdn?oc=5",
+          "published": "Sat, 12 Dec 2026 02:01:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1h6ZEdoOUtJS3AzWTU5WUg0NTJXejJ5RGlYWFdrdmF5UzJZX0piWTJZRDcwLTNqa3dxTGQtdktUTnotbFJLTWJXVmhfWXNOcWQtNFZuU1NWLXNjZzJiLVQ1SGtKNXB1RDhuQmt6aFlYOWtWUHVlUnFzVXpMUUttZm9FdHdUeUp4b3pRQVRBU1ZndURKNE1QZWowQTE5Z0lEOGcwaExXYTZsd3FOSG9vYnBzV01GY0JSR0tpbDg2ZnBiWmkwTEtaOVdn?oc=5\" target=\"_blank\">‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "“我全职工作 ” : 我每月有4000美元的收入和146000美元的债务。 69岁时,我怎样从这个洞里挖出来?"
         },
         {
           "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. - MarketWatch",
@@ -727,7 +860,7 @@
         {
           "title": "Investing News - Investment Articles - Investing Research - MarketWatch",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUVY2dUg5SnJzM3NBRjBBSkNtLURrU2xENGt1TjVZMy1YTEFuUDJJaDU2SXNJQjFCQkVCOS1zR3FkTzRIc0phXzVHejY1UQ?oc=5",
-          "published": "Fri, 11 Dec 2026 23:59:12 GMT",
+          "published": "Sat, 12 Dec 2026 00:57:26 GMT",
           "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPUVY2dUg5SnJzM3NBRjBBSkNtLURrU2xENGt1TjVZMy1YTEFuUDJJaDU2SXNJQjFCQkVCOS1zR3FkTzRIc0phXzVHejY1UQ?oc=5\" target=\"_blank\">Investing News - Investment Articles - Investing Research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
           "title_cn": "投资新闻 - 投资文章 - 投资研究"
         },
@@ -815,9 +948,114 @@
       "name_cn": "雅虎财经",
       "status": "ok",
       "error": null,
-      "last_successful": "2026-12-12T03:33:05.846983+00:00",
-      "count": 15,
+      "last_successful": "2026-12-12T04:54:58.520514+00:00",
+      "count": 30,
       "articles": [
+        {
+          "title": "GHC 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxRE55T1VnYkM2SXdlR18zX0RBMkNIUUZkUUNCdnVRWDZrcFZQSFJJUVlPdEVQdFNtYjBhNDJuU0RiOUNCU1B6OGxoM24tc21ueUNIekpuYmFYMWx2X3VMcUY3QkdxX3RvcDE2NnFvbkwzMlhyLXBV?oc=5",
+          "published": "Sat, 12 Dec 2026 04:43:16 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFAxRE55T1VnYkM2SXdlR18zX0RBMkNIUUZkUUNCdnVRWDZrcFZQSFJJUVlPdEVQdFNtYjBhNDJuU0RiOUNCU1B6OGxoM24tc21ueUNIekpuYmFYMWx2X3VMcUY3QkdxX3RvcDE2NnFvbkwzMlhyLXBV?oc=5\" target=\"_blank\">GHC 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "GHC 8-K & SEC 档案"
+        },
+        {
+          "title": "(ASML261218P01065000) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hdXRnREp2U0c5bm9HSWdzNGhXcVZOdXpaZUJQUTJPT21WZXhzVnZiWHBuUUFESnhrSkJlTF9jcUEzNGc5Vm5sU2dDWTMzSXR0MVp5bWJGWFFaOVRQUXY4MWt3?oc=5",
+          "published": "Sat, 12 Dec 2026 04:27:12 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hdXRnREp2U0c5bm9HSWdzNGhXcVZOdXpaZUJQUTJPT21WZXhzVnZiWHBuUUFESnhrSkJlTF9jcUEzNGc5Vm5sU2dDWTMzSXR0MVp5bWJGWFFaOVRQUXY4MWt3?oc=5\" target=\"_blank\">(ASML261218P01065000) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(ASML261218P01065000) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "WM 8-K/A & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTeGVUVmZLRkFuZ2lsZHVSdWg4Z2ktTjVfb3E5b0VsdjZkbnhIU3FoX1hVajMzX0R3d1ZYUkhLdzVua0hhM0JNdW9hY3RhZkZWZDExcVJ3bVc5VkJRaUVGVzltSkV1TTBfbTRRQUt2ekpLa1dGNHc?oc=5",
+          "published": "Sat, 12 Dec 2026 04:26:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBTeGVUVmZLRkFuZ2lsZHVSdWg4Z2ktTjVfb3E5b0VsdjZkbnhIU3FoX1hVajMzX0R3d1ZYUkhLdzVua0hhM0JNdW9hY3RhZkZWZDExcVJ3bVc5VkJRaUVGVzltSkV1TTBfbTRRQUt2ekpLa1dGNHc?oc=5\" target=\"_blank\">WM 8-K/A & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "WM 8-K/A & SEC 档案"
+        },
+        {
+          "title": "(ASML261218C01085000) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GX2ZlM0h0ZWxINlVkNkV6LTJHMGlsZnB4WjZnRDN5Q2V4dTJLMDVsc2Y3RmJSM3p1c0hiaWhHeW0xbF8tUnZPbHV5RktNTWRwRVdCVTlsdkxLQjdESWFtbmJn?oc=5",
+          "published": "Sat, 12 Dec 2026 04:26:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GX2ZlM0h0ZWxINlVkNkV6LTJHMGlsZnB4WjZnRDN5Q2V4dTJLMDVsc2Y3RmJSM3p1c0hiaWhHeW0xbF8tUnZPbHV5RktNTWRwRVdCVTlsdkxLQjdESWFtbmJn?oc=5\" target=\"_blank\">(ASML261218C01085000) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(ASML261218C01085000) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "PRGO 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BUzZKanJZM3lHMUh3VThxTDlnMWMyZ2FROU9vd1lIQjBBUTdKb1JILVVwdE9QZDBwU0g3UjZpaUQ2VW5NeDZESVFiaG8zNTZKbmd0dXNaY295Y3ZpOGJUWXdWLXh3SEh5bVZJa3Jkdmk0MTNLTUJUejln?oc=5",
+          "published": "Sat, 12 Dec 2026 04:25:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5BUzZKanJZM3lHMUh3VThxTDlnMWMyZ2FROU9vd1lIQjBBUTdKb1JILVVwdE9QZDBwU0g3UjZpaUQ2VW5NeDZESVFiaG8zNTZKbmd0dXNaY295Y3ZpOGJUWXdWLXh3SEh5bVZJa3Jkdmk0MTNLTUJUejln?oc=5\" target=\"_blank\">PRGO 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "PRGO 8-K & SEC 存档"
+        },
+        {
+          "title": "AGCO 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9POXVvc3VrOW83RFcwWTd4dnJHZjcyeTZxbGxBd3VuUzBUU2VJSGZrUmZFYjVtaVQwYmdBc0FVWWs2b0MxWHlNeE9RVkFvSWJ3WGxkVXNQRFlwRVRlNUUtTVBMX0VablRSZ29xYUtTUVA5OEU0dnFyTw?oc=5",
+          "published": "Sat, 12 Dec 2026 04:25:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE9POXVvc3VrOW83RFcwWTd4dnJHZjcyeTZxbGxBd3VuUzBUU2VJSGZrUmZFYjVtaVQwYmdBc0FVWWs2b0MxWHlNeE9RVkFvSWJ3WGxkVXNQRFlwRVRlNUUtTVBMX0VablRSZ29xYUtTUVA5OEU0dnFyTw?oc=5\" target=\"_blank\">AGCO 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "AGCO 8-K & SEC 档案"
+        },
+        {
+          "title": "KR 10-Q & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yN0ktcEg2a1hiQmIza1NHNkdHbm9VS0xRcHVoazJXQTlpWUtSazhONVdHTldGcXpURkVkM2dVWnhRZWJZN04zM1k2R2MxTkUtNkh0ajQxNGpldFlEWEI5OE9RN1hJYXdtN1RCWklPd3BGcjFa?oc=5",
+          "published": "Sat, 12 Dec 2026 04:25:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9yN0ktcEg2a1hiQmIza1NHNkdHbm9VS0xRcHVoazJXQTlpWUtSazhONVdHTldGcXpURkVkM2dVWnhRZWJZN04zM1k2R2MxTkUtNkh0ajQxNGpldFlEWEI5OE9RN1hJYXdtN1RCWklPd3BGcjFa?oc=5\" target=\"_blank\">KR 10-Q & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "KR 10-Q & SEC 档案"
+        },
+        {
+          "title": "CAST 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hTWh0M3h3Rlh4R08tcWh1MmhXSFIzdkZZZ1ZvZVdwX0RxUk5UU1RCN19sZURnU2ZzZGtaUXZPLWwwNXFTbENPQnNaekppclV2Q1hGb1FzOGFNNUNqX1pOTW5rcWVhNHJVa3d0NVdJdWpkeDF3djFMa1dn?oc=5",
+          "published": "Sat, 12 Dec 2026 04:25:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5hTWh0M3h3Rlh4R08tcWh1MmhXSFIzdkZZZ1ZvZVdwX0RxUk5UU1RCN19sZURnU2ZzZGtaUXZPLWwwNXFTbENPQnNaekppclV2Q1hGb1FzOGFNNUNqX1pOTW5rcWVhNHJVa3d0NVdJdWpkeDF3djFMa1dn?oc=5\" target=\"_blank\">CAST 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "CAST 8-K & SEC 档案"
+        },
+        {
+          "title": "(AMD261214C00367500) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WZ0ktZ00wZGhwbGtDYVA4cm1pVlBOSl9reldIeURXNWdjYk5FUzh4SE5WRmxad005XzJzU1Z2RWRLQ1BsXzdCX3F4OFVYVjZWaGdwRkRxdWRMS0x4TlFsaA?oc=5",
+          "published": "Sat, 12 Dec 2026 04:25:07 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WZ0ktZ00wZGhwbGtDYVA4cm1pVlBOSl9reldIeURXNWdjYk5FUzh4SE5WRmxad005XzJzU1Z2RWRLQ1BsXzdCX3F4OFVYVjZWaGdwRkRxdWRMS0x4TlFsaA?oc=5\" target=\"_blank\">(AMD261214C00367500) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(AMD261214C00367500) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "FLEX 8-K & SEC Filings - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BMnJRX1R5UFRzQUZXT2IxeDAzX2Ryc0VjWFg0d2E4YVBaSzZseHp1emVNdjk3V2cyUFJTWnhxTFhSQWI1ZFNNM3ZkU0luWW83WHF1dUYxYWxYOU5XcmRFV0NteHA2OFQ3UUZoczU3OWtja2FYSmxwbw?oc=5",
+          "published": "Sat, 12 Dec 2026 04:23:57 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5BMnJRX1R5UFRzQUZXT2IxeDAzX2Ryc0VjWFg0d2E4YVBaSzZseHp1emVNdjk3V2cyUFJTWnhxTFhSQWI1ZFNNM3ZkU0luWW83WHF1dUYxYWxYOU5XcmRFV0NteHA2OFQ3UUZoczU3OWtja2FYSmxwbw?oc=5\" target=\"_blank\">FLEX 8-K & SEC Filings</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "FLEX 8-K & SEC 档案"
+        },
+        {
+          "title": "(AVGO261214P00362500) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hQ0JBSWxEb1NKQ0RsXy02b2dGSkVPNXk5VWtGSHJYWGpDTWVBa2c4NG1nZjVPNzZCOGRsNHFnMllTc1YxdnZyMHIxRHFoQXZzeUhqVWNyM2Fma09penBPd3VR?oc=5",
+          "published": "Sat, 12 Dec 2026 04:20:55 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hQ0JBSWxEb1NKQ0RsXy02b2dGSkVPNXk5VWtGSHJYWGpDTWVBa2c4NG1nZjVPNzZCOGRsNHFnMllTc1YxdnZyMHIxRHFoQXZzeUhqVWNyM2Fma09penBPd3VR?oc=5\" target=\"_blank\">(AVGO261214P00362500) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(AVGO261214P00362500) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "(AMD261214C00362500) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VZUt3VGlqRW5VLTNzZDJjQUg4TGdUNnJKQVJFdWg2dkVQbjJDNklCQ2dyeldwaUt5V2lVSlZfMDJ0UEVCcVdDQjFNLWkzZWpNRjFORWotN2p2QTZWQkFaRQ?oc=5",
+          "published": "Sat, 12 Dec 2026 04:20:54 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VZUt3VGlqRW5VLTNzZDJjQUg4TGdUNnJKQVJFdWg2dkVQbjJDNklCQ2dyeldwaUt5V2lVSlZfMDJ0UEVCcVdDQjFNLWkzZWpNRjFORWotN2p2QTZWQkFaRQ?oc=5\" target=\"_blank\">(AMD261214C00362500) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(AMD261214C00362500) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "(AMD261214C00335000) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QcWw2bGNCSFFoLXp1dzFFQV9sNHBvbjU0V3BZSVJrSnRITDFEZWpxR1FmMHRnS3VLYm1ZSEoyZVNvdkhvTDVqRU11NlNhZ1NzdUV2UWpfTE03dGtVbkJ4cw?oc=5",
+          "published": "Sat, 12 Dec 2026 04:20:54 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QcWw2bGNCSFFoLXp1dzFFQV9sNHBvbjU0V3BZSVJrSnRITDFEZWpxR1FmMHRnS3VLYm1ZSEoyZVNvdkhvTDVqRU11NlNhZ1NzdUV2UWpfTE03dGtVbkJ4cw?oc=5\" target=\"_blank\">(AMD261214C00335000) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(AMD261214C00335000) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "(AVGO261214P00385000) Stock Price, News, Quote & History - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1VWVhbktOWmd0RjNKUXQ5YXI1Z3B3NmZ1YTZkVndEei1vRUJWTFduQzlLcHBROElQV2VSV3FrajhhRnAxYXlIVXdqUUNaTGZOUkhJdzNrSnh4al9zc29rNmxR?oc=5",
+          "published": "Sat, 12 Dec 2026 04:20:54 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1VWVhbktOWmd0RjNKUXQ5YXI1Z3B3NmZ1YTZkVndEei1vRUJWTFduQzlLcHBROElQV2VSV3FrajhhRnAxYXlIVXdqUUNaTGZOUkhJdzNrSnh4al9zc29rNmxR?oc=5\" target=\"_blank\">(AVGO261214P00385000) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "(AVGO261214P00385000) 股价,新闻,引文和历史"
+        },
+        {
+          "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWRDbXdjTUNmcXpLZjVSMUFWdTBteXRfM3BOcllMNUh3TzFHc01ObFItbFk3WHVaWk5MS1BEY0wzdDlhQzdQUUdhZERxcTkwV0NqVGdfS0ZvSWVTVWlrYWRDelVtZ0pmUWJ2cFgtVVE3LWlYNjZvR2Zqd3IxRTlNcGp1U2N1QVFDSVN5N21sSEQ3LWdQc1B0S2o5NA?oc=5",
+          "published": "Sat, 12 Dec 2026 02:19:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWRDbXdjTUNmcXpLZjVSMUFWdTBteXRfM3BOcllMNUh3TzFHc01ObFItbFk3WHVaWk5MS1BEY0wzdDlhQzdQUUdhZERxcTkwV0NqVGdfS0ZvSWVTVWlrYWRDelVtZ0pmUWJ2cFgtVVE3LWlYNjZvR2Zqd3IxRTlNcGp1U2N1QVFDSVN5N21sSEQ3LWdQc1B0S2o5NA?oc=5\" target=\"_blank\">Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "Shopify (SHOP) 刚刚从这些双倍催化器中评分了一个主要赢家"
+        },
         {
           "title": "(NOW261218P00336000) Stock Price, News, Quote & History - Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Pc29nOWljNnlJWlFPRVFVM2RkT2RLS3hvRVZNRHFremg2dTBhbUNMRUNuemVrYzB3U0l2RHRpNm1pYmgxMFFmemVQUmRCV0JaenFaTHhTQU1vQ2tIWHh6TA?oc=5",
@@ -928,10 +1166,10 @@
   },
   "first_updated": "2026-12-12T03:33:05.846983+00:00",
   "translation": {
-    "provider": "Google Translate",
+    "provider": "Argos OPUS-MT + Google Translate",
     "language": "zh-CN",
-    "translated": 120,
-    "total": 120,
+    "translated": 154,
+    "total": 154,
     "failed": 0
   }
 }
