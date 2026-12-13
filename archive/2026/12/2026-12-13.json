@@ -1,0 +1,937 @@
+{
+  "updated": "2026-12-13T03:40:53.503562+00:00",
+  "timezone": "Asia/Shanghai",
+  "archive_date": "2026-12-13",
+  "window_hours": 24,
+  "window_start": "2026-12-12T03:40:53.503562+00:00",
+  "sources": {
+    "reuters": {
+      "name": "Reuters",
+      "name_cn": "路透社",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "Owen Power scores in OT to lift Sabres over Ducks - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUlXbkp1cmpXc3VuMzdNRGswVVVYYkVUdE9TampHUTNOaERSaTFhTFNYOTZpd0lZR2Y5djdSWUtQV2t6UE54OWZ4SjQ0TDFtV01jaGlwQW1wNjEtMkF2QjFyeXNKbUVxeEFXZ0habU1Ob25tMTFFaGNCZGxjaUUtT0R0d0VUVDhjdkhVRXVfX2Z1MHpEdW9LSlBMRQ?oc=5",
+          "published": "Sun, 13 Dec 2026 03:20:36 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNcUlXbkp1cmpXc3VuMzdNRGswVVVYYkVUdE9TampHUTNOaERSaTFhTFNYOTZpd0lZR2Y5djdSWUtQV2t6UE54OWZ4SjQ0TDFtV01jaGlwQW1wNjEtMkF2QjFyeXNKbUVxeEFXZ0habU1Ob25tMTFFaGNCZGxjaUUtT0R0d0VUVDhjdkhVRXVfX2Z1MHpEdW9LSlBMRQ?oc=5\" target=\"_blank\">Owen Power scores in OT to lift Sabres over Ducks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "欧文·鲍尔 (Owen Power) 加时得分帮助军刀队战胜鸭队"
+        },
+        {
+          "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+          "published": "Sun, 13 Dec 2026 03:10:58 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5\" target=\"_blank\">Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "特朗普在G20峰会前夕敦促泽连斯基同意和平协议"
+        },
+        {
+          "title": "No. 24 Nebraska stages comeback to stun Missouri in OT - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWg2WVFvTU1LTUpzU3B2QV9oRHBRSDhYcEhVZDBFN3NIUGJwNHlFRlVvTGdHandUTnk4MkdITVhxQ2I0WkR6S2ZvRkxQOFNOOUFyRndwMm1rb1pOU1NabVV4aWU0RmFVclo5RUE5ZVRsYjBWQWNPblRLTldOeTBnTk43UFdFcUZHd3FSaDNCTFdJVjktTU54WHpvNS1Gb3RmSXFKbmFiZWdUQQ?oc=5",
+          "published": "Sun, 13 Dec 2026 03:10:36 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcWg2WVFvTU1LTUpzU3B2QV9oRHBRSDhYcEhVZDBFN3NIUGJwNHlFRlVvTGdHandUTnk4MkdITVhxQ2I0WkR6S2ZvRkxQOFNOOUFyRndwMm1rb1pOU1NabVV4aWU0RmFVclo5RUE5ZVRsYjBWQWNPblRLTldOeTBnTk43UFdFcUZHd3FSaDNCTFdJVjktTU54WHpvNS1Gb3RmSXFKbmFiZWdUQQ?oc=5\" target=\"_blank\">No. 24 Nebraska stages comeback to stun Missouri in OT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "24号内布拉斯加队在加时赛中逆转击败密苏里州"
+        },
+        {
+          "title": "'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5",
+          "published": "Sun, 13 Dec 2026 02:42:51 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDNZb0Eyam9MVHU1ZmlEYmh3RWF1RVhWRkVNMmFrWHJOYlZDQ2N3RWRsdU5meEhXSkxXQnh5OVRWUGhOcXZwT1Z1Q2pNdnZWR0RFa2h0OUZxVUhxQ0xvcUFDM2tWWEpxQVhOdXEzOEtuRmNSTzVlMWtmTXFfQXBGQV9xR0JSZDBZWlJRVUxaRnB2d0ZUMnNR?oc=5\" target=\"_blank\">'Era of globalism is over,' Vance tells CEOs as he warns of rising worker discontent</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "万斯对首席执行官们表示，“全球化时代已经结束”，并警告工人的不满情绪日益高涨"
+        },
+        {
+          "title": "No. 3 Texas rallies to force OT, beats No. 16 Miami in Houston - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2VMdUpxRzBoVDFUMjY1RFVVMWJjVTgtdHhTM3FQbGg3QVBmUjRHVEN1a1dmSmJhLVdwVGFtdS11N016MlBiOVNBc19XNnhZeVNCcGIxdU9CMzZ5MFI5Y2NpMEtQSC1SandmdXNZVW1KaVE3ZTBnNlFPQVljdWtPNmg4NHVQYlZGNEUwRnlJc3BJUWZaUFVYd0ZDenV4V183X2MxX05QNjB2bXEzbTA5TTJn?oc=5",
+          "published": "Sun, 13 Dec 2026 02:21:24 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2VMdUpxRzBoVDFUMjY1RFVVMWJjVTgtdHhTM3FQbGg3QVBmUjRHVEN1a1dmSmJhLVdwVGFtdS11N016MlBiOVNBc19XNnhZeVNCcGIxdU9CMzZ5MFI5Y2NpMEtQSC1SandmdXNZVW1KaVE3ZTBnNlFPQVljdWtPNmg4NHVQYlZGNEUwRnlJc3BJUWZaUFVYd0ZDenV4V183X2MxX05QNjB2bXEzbTA5TTJn?oc=5\" target=\"_blank\">No. 3 Texas rallies to force OT, beats No. 16 Miami in Houston</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "排名第 3 的德克萨斯队在休斯顿击败排名第 16 的迈阿密队，迫使加时赛"
+        },
+        {
+          "title": "More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXIxeVk1M1F5SDgzdFNNbVFZQTNzMnQ1REhERm91cDVNZlg1NU90NTVPTkJidGdUZEdxVDQtU3NybmdKVU42a0REMDZMbnVMSXhWQjNIZzF1ZjIwdDBwTkRjendPQTBrc2Z4UFFZUzFpa0VoUVg2R2dQMVV2WnJnRmhNWjMxYlg5U3o0UnJQd1NiMW9BamRQdHY5U19aTmVDWXVpMkdWbzUzYWd4MFlMVE1COEVPYU5VcllDRnJscHZmb214aEpV?oc=5",
+          "published": "Sun, 13 Dec 2026 01:58:28 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOUXIxeVk1M1F5SDgzdFNNbVFZQTNzMnQ1REhERm91cDVNZlg1NU90NTVPTkJidGdUZEdxVDQtU3NybmdKVU42a0REMDZMbnVMSXhWQjNIZzF1ZjIwdDBwTkRjendPQTBrc2Z4UFFZUzFpa0VoUVg2R2dQMVV2WnJnRmhNWjMxYlg5U3o0UnJQd1NiMW9BamRQdHY5U19aTmVDWXVpMkdWbzUzYWd4MFlMVE1COEVPYU5VcllDRnJscHZmb214aEpV?oc=5\" target=\"_blank\">More than 20 Chinese workers injured in blast at Serbian defence facility, embassy says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "大使馆称塞尔维亚国防设施爆炸造成20多名中国工人受伤"
+        },
+        {
+          "title": "Reuters - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOblZfSUlNTGNNQWNxakk1M0RFRXdVQnVDQXcwQ1F1RlV1LTF4Qzdqa0l5OHJYX2JHa3dzNEhRWGlKY0oyeHdNb1hRd2h0a2pXMndyNU9Kbm9WT01WWmljaWV3Q1I1WUpqekt2dDBEcWJKVFVqWW4xa1ZySkRtUVg5Z3B0RFV1RlBNaDVSUWJLOXRvZ2o1WE5CMmVjRlRYUjFEMVZGSEJLcTFmdTRTUUJsYUs4a0hNNy0zT0VyWWZaUi1yaGFWWnRrV3VtUTBrRnZiTHl4ZTVUR2RrY0ZDcktwVjh5dkIwR1ExUnV4dEhVdEl3dUxLbHYwREM2LXJvS1ZKR2MwenhIMkduUFRWWUNlS1Z6SGJ1ak10MFpnZ2JTeGttd21fbWVpVWhqeTg1MEZBM0U0OG5lWnhRWXF3Vl9OcnU5NA?oc=5",
+          "published": "Sun, 13 Dec 2026 01:39:28 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwJBVV95cUxOblZfSUlNTGNNQWNxakk1M0RFRXdVQnVDQXcwQ1F1RlV1LTF4Qzdqa0l5OHJYX2JHa3dzNEhRWGlKY0oyeHdNb1hRd2h0a2pXMndyNU9Kbm9WT01WWmljaWV3Q1I1WUpqekt2dDBEcWJKVFVqWW4xa1ZySkRtUVg5Z3B0RFV1RlBNaDVSUWJLOXRvZ2o1WE5CMmVjRlRYUjFEMVZGSEJLcTFmdTRTUUJsYUs4a0hNNy0zT0VyWWZaUi1yaGFWWnRrV3VtUTBrRnZiTHl4ZTVUR2RrY0ZDcktwVjh5dkIwR1ExUnV4dEhVdEl3dUxLbHYwREM2LXJvS1ZKR2MwenhIMkduUFRWWUNlS1Z6SGJ1ak10MFpnZ2JTeGttd21fbWVpVWhqeTg1MEZBM0U0OG5lWnhRWXF3Vl9OcnU5NA?oc=5\" target=\"_blank\">Reuters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "路透社"
+        },
+        {
+          "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+          "published": "Sun, 13 Dec 2026 01:28:14 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5\" target=\"_blank\">Family of Chinese immigrant killed on New York subway has arrived in US, Trump says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "特朗普称纽约地铁遇害中国移民家属已抵达美国"
+        },
+        {
+          "title": "'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5",
+          "published": "Sun, 13 Dec 2026 01:27:14 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5\" target=\"_blank\">'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "“就像一部恐怖电影”：乌克兰教师讲述俄罗斯公交车罢工事件，造成27人死亡"
+        },
+        {
+          "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+          "published": "Sun, 13 Dec 2026 01:17:25 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5\" target=\"_blank\">Canada clinches India trade deal with farm tariff concessions, investment pledges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "加拿大通过农业关税减让和投资承诺与印度达成贸易协议"
+        },
+        {
+          "title": "Louisiana runoffs to settle final balance in US House - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZyb1pKUjJrUFdoeE00QTgxRmxSaHJfVFBLRnRCOTAtLWdCQ3NKWU9ubnhnUUpRMzJzQlRPOVhvbUtMRVpISGFZM1NweWdGdmpITUVFVHpHdGhDOUo0eWpQanRhUWRvRHlZUWR3N2w4dkk2UVVwRjJfSkpJTXQtVHZPenZRaHBDY0t0MF9qN2VIS0x3X1VR?oc=5",
+          "published": "Sun, 13 Dec 2026 00:42:36 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZyb1pKUjJrUFdoeE00QTgxRmxSaHJfVFBLRnRCOTAtLWdCQ3NKWU9ubnhnUUpRMzJzQlRPOVhvbUtMRVpISGFZM1NweWdGdmpITUVFVHpHdGhDOUo0eWpQanRhUWRvRHlZUWR3N2w4dkk2UVVwRjJfSkpJTXQtVHZPenZRaHBDY0t0MF9qN2VIS0x3X1VR?oc=5\" target=\"_blank\">Louisiana runoffs to settle final balance in US House</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "路易斯安那州决选将在美国众议院解决最终平衡"
+        },
+        {
+          "title": "Haitians fleeing gang violence ferried to safety as fighting displaces thousands - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5",
+          "published": "Sun, 13 Dec 2026 00:08:32 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUdrby0wWi1CRW9vUUdwaDZKeGZNM21yVmx1MExNREtyanZnWnk0eTJBYXBGeGlGRUVXV3I3THlicjZvbUxrZlN0V2Znb2FzeWdQXzVEYlpab2g2SG9CSmgwX3NNblZkWHItelhfajl3T0FHX1FnenVnd1lTcVFSTzVvaUtlZ1pLaGZOYjNHVTZLUDBuNTVacjVuUENOekVZaEwtWjRjVFRNV3p2TzE4UkppNUp2bUh3WVBJUUNrclQwWjg?oc=5\" target=\"_blank\">Haitians fleeing gang violence ferried to safety as fighting displaces thousands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "由于战斗导致数千人流离失所，逃离帮派暴力的海地人被送往安全地带"
+        },
+        {
+          "title": "Britain's Burnham heads to G20 with ambitious AI aims - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
+          "published": "Sun, 13 Dec 2026 00:05:55 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5\" target=\"_blank\">Britain's Burnham heads to G20 with ambitious AI aims</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "英国伯纳姆带着雄心勃勃的人工智能目标前往 G20"
+        },
+        {
+          "title": "0770stat.HK - | Stock Price & Latest News - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3J1bmE2cjZKZmlVWm5zYzNTUUVsUkNhekJ0Mnp3T0dzZWtfNjZwdExkbnVXZGJ0eXF1MmVkOWtPaUpzQkNJVVZ4amxPTXBrSWtrVG1IazFnQXhkMGZMLWZlSEZ0N3dRYzdjS1JqeFpSZE9fdjhMaENnTlNHVk5ZdGZkRE5HQnM1ZDJsS1hUYlR0MnFUNkE?oc=5",
+          "published": "Sat, 12 Dec 2026 23:40:29 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOX3J1bmE2cjZKZmlVWm5zYzNTUUVsUkNhekJ0Mnp3T0dzZWtfNjZwdExkbnVXZGJ0eXF1MmVkOWtPaUpzQkNJVVZ4amxPTXBrSWtrVG1IazFnQXhkMGZMLWZlSEZ0N3dRYzdjS1JqeFpSZE9fdjhMaENnTlNHVk5ZdGZkRE5HQnM1ZDJsS1hUYlR0MnFUNkE?oc=5\" target=\"_blank\">0770stat.HK - | Stock Price & Latest News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "0770stat.HK - |股价及最新消息"
+        },
+        {
+          "title": "Quick scoring burst raises spirits as Wild fend off Jets 3-1 - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDBvdHR2OGNLZDdOM2I2OWUxLXl4Y1l0cmFVM3ZidjVmMHptWXFZOUtXV0hDYm9QRjNoV0l2QnBtVF83Q3ZGQ1BXYUhnYVJNTVNJbUhOUVJwS2FpeHF1N3h0MmRPanVFdEJIVGZCekx0bUpjTU96WFJhZ1RkOGhFV0piTHdrdjZMemFESzV0VlBOY2l0aHdpNTJlYUtWakt3RThGenBIblVVS2ZpZ1E?oc=5",
+          "published": "Sat, 12 Dec 2026 23:35:22 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQcDBvdHR2OGNLZDdOM2I2OWUxLXl4Y1l0cmFVM3ZidjVmMHptWXFZOUtXV0hDYm9QRjNoV0l2QnBtVF83Q3ZGQ1BXYUhnYVJNTVNJbUhOUVJwS2FpeHF1N3h0MmRPanVFdEJIVGZCekx0bUpjTU96WFJhZ1RkOGhFV0piTHdrdjZMemFESzV0VlBOY2l0aHdpNTJlYUtWakt3RThGenBIblVVS2ZpZ1E?oc=5\" target=\"_blank\">Quick scoring burst raises spirits as Wild fend off Jets 3-1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+          "title_cn": "狂野队 3-1 击退喷气机队，快速得分爆发振奋士气"
+        }
+      ]
+    },
+    "bloomberg": {
+      "name": "Bloomberg",
+      "name_cn": "彭博社",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEpPN1RlS3FTVE9yZVV2eVlQY1RzWFhSR3FLdVdfNjJBT2hBVG5JeEwyblNKWFhsRHI2c0otYllMTW5sSmVxVkp2cFpVSTV0SFFZakVUb21WOE5GOWI0S3RmbEdlLVRmRVdqWmlfbXA5WXd2VER6dGE3SnM4RFFrbVExeVpSNXVBTjk4T0VSTC1QcHMwam84SDREdTQzWkNoZGJyeA?oc=5",
+          "published": "Sun, 13 Dec 2026 02:46:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEpPN1RlS3FTVE9yZVV2eVlQY1RzWFhSR3FLdVdfNjJBT2hBVG5JeEwyblNKWFhsRHI2c0otYllMTW5sSmVxVkp2cFpVSTV0SFFZakVUb21WOE5GOWI0S3RmbEdlLVRmRVdqWmlfbXA5WXd2VER6dGE3SnM4RFFrbVExeVpSNXVBTjk4T0VSTC1QcHMwam84SDREdTQzWkNoZGJyeA?oc=5\" target=\"_blank\">China’s Xi Leaves for G20 Summit in US, CCTV Reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "中央电视台报道中国习近平启程前往美国参加G20峰会"
+        },
+        {
+          "title": "Nobuyasu Imaeda, Aixia Corp: Profile and Biography - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xX0VNY3hxelRZQWpnOXI5dE9nTmJDaGxtS0lkRzllcXZtYzh0UGFrZENYdmFLZTRHcERxVG1KV0F2cXFMTlBFRWdzTk9MVC03N2ZqdVhqbmFxb01ZM1JJdVREQU1pWlFXSUtHSG81T3hhLWZk?oc=5",
+          "published": "Sun, 13 Dec 2026 02:04:10 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE4xX0VNY3hxelRZQWpnOXI5dE9nTmJDaGxtS0lkRzllcXZtYzh0UGFrZENYdmFLZTRHcERxVG1KV0F2cXFMTlBFRWdzTk9MVC03N2ZqdVhqbmFxb01ZM1JJdVREQU1pWlFXSUtHSG81T3hhLWZk?oc=5\" target=\"_blank\">Nobuyasu Imaeda, Aixia Corp: Profile and Biography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "今枝信泰 (Aixia Corp)：简介和传记"
+        },
+        {
+          "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027 - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5",
+          "published": "Sun, 13 Dec 2026 02:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5\" target=\"_blank\">India’s $814 Billion Comeback Faces a Test Beyond AI in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "印度8140亿美元的卷土重来，2027年面临人工智能以外的考验"
+        },
+        {
+          "title": "Malaysia’s Sarawak Autonomy Push Gains Momentum After Poll Win - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVRYS2xmS2k0cGFmU1FNQmhDYWFwYVBaNkpyTXU1d01iWW1OMUZOcjFJYTA3THVzNHRqb1F2TDQ1T0s1MG85T1lOb3puREdSMTV2S1FaMks1eUVoMGxDQ0tGUDFCWjY2Z3A4Z3AydTlsUkVVMTdBcXItQ1l5MHR6bUFjRGt0eTVLYVNOSlRwX0ozaE45aGJXZkJmS0NoaEpmd0dzelVsRFI3ZXdoZnQzUW5kTQ?oc=5",
+          "published": "Sun, 13 Dec 2026 01:53:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVRYS2xmS2k0cGFmU1FNQmhDYWFwYVBaNkpyTXU1d01iWW1OMUZOcjFJYTA3THVzNHRqb1F2TDQ1T0s1MG85T1lOb3puREdSMTV2S1FaMks1eUVoMGxDQ0tGUDFCWjY2Z3A4Z3AydTlsUkVVMTdBcXItQ1l5MHR6bUFjRGt0eTVLYVNOSlRwX0ozaE45aGJXZkJmS0NoaEpmd0dzelVsRFI3ZXdoZnQzUW5kTQ?oc=5\" target=\"_blank\">Malaysia’s Sarawak Autonomy Push Gains Momentum After Poll Win</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "马来西亚砂拉越自治运动在民意调查获胜后势头强劲"
+        },
+        {
+          "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNTJwR0drWEk3X1AwMXlHNzdtYnAzVXdhZWZWOEhOcHNIUEJXSmpWMUJibEU0anVvSHh1QUJ4NHN0czhtbVNVVmVVXzh0OTN0R1I0ZktVMVJibVZLOWNlSjd1OXBwWVBjeFhNODBvQUg2UDgyRXNST3lHOF96MWtXaE1HZTB4cTVOQXJlSVJnNHI3a3QtU2JKV0hfZThCcXdyNVRZMG95TnVyejZWYmR2bHVQX1dRdw?oc=5",
+          "published": "Sun, 13 Dec 2026 01:30:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQNTJwR0drWEk3X1AwMXlHNzdtYnAzVXdhZWZWOEhOcHNIUEJXSmpWMUJibEU0anVvSHh1QUJ4NHN0czhtbVNVVmVVXzh0OTN0R1I0ZktVMVJibVZLOWNlSjd1OXBwWVBjeFhNODBvQUg2UDgyRXNST3lHOF96MWtXaE1HZTB4cTVOQXJlSVJnNHI3a3QtU2JKV0hfZThCcXdyNVRZMG95TnVyejZWYmR2bHVQX1dRdw?oc=5\" target=\"_blank\">Most Australian Homes Go Unsold at Auction for Fifth Week in Row</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "大多数澳大利亚房屋连续第五周在拍卖会上未售出"
+        },
+        {
+          "title": "Claire Litz, Twelve Oaks Catering Co LC: Profile and Biography - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcDEwM09PTXA5QU42bUI4WGRJQjBjeTZ3WmJVSEJfaDR1Z3VrZ2gwdVdQWkZJZGhhUmEzQzJfUFdMdkZjQzhGNXhpbGlsLWlrN1dYeVNhQ0M4RlhWT3llMXFhNGlseks4NTRza2I5WQ?oc=5",
+          "published": "Sun, 13 Dec 2026 00:20:08 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBzcDEwM09PTXA5QU42bUI4WGRJQjBjeTZ3WmJVSEJfaDR1Z3VrZ2gwdVdQWkZJZGhhUmEzQzJfUFdMdkZjQzhGNXhpbGlsLWlrN1dYeVNhQ0M4RlhWT3llMXFhNGlseks4NTRza2I5WQ?oc=5\" target=\"_blank\">Claire Litz, Twelve Oaks Catering Co LC: Profile and Biography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "克莱尔·利茨 (Claire Litz)，十二橡树餐饮公司 LC：简介和传记"
+        },
+        {
+          "title": "Trump & Xi Will Dine After G20, Trump Rails About Rates, More - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYldRQW5LLTBzVUpBVHJVWHR6OGJRNU9RQ0FtcHVQZ2ZpTHNIUnpBVENuTVVHTFpxVG1Ha3NoUzFQZDRERnhYRGxuaWJ0MHJnMEJzOFJBTlF6b0N5aHRZVTNyMzY1Sll4QjVYZlBOM2txR2g2THhkNEY1WlZjZ0E3YWUwUjZlblRQNV9NZlVKUGt4T01OMVpQMlA3QWtwRmdUM0NqVkNWVFI?oc=5",
+          "published": "Sun, 13 Dec 2026 00:18:03 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYldRQW5LLTBzVUpBVHJVWHR6OGJRNU9RQ0FtcHVQZ2ZpTHNIUnpBVENuTVVHTFpxVG1Ha3NoUzFQZDRERnhYRGxuaWJ0MHJnMEJzOFJBTlF6b0N5aHRZVTNyMzY1Sll4QjVYZlBOM2txR2g2THhkNEY1WlZjZ0E3YWUwUjZlblRQNV9NZlVKUGt4T01OMVpQMlA3QWtwRmdUM0NqVkNWVFI?oc=5\" target=\"_blank\">Trump & Xi Will Dine After G20, Trump Rails About Rates, More</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "特朗普和习近平将在 G20 峰会后共进晚餐，特朗普抱怨利率等问题"
+        },
+        {
+          "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
+          "published": "Sun, 13 Dec 2026 00:07:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5\" target=\"_blank\">Australia’s Albanese to Discuss Cyberattacks With AI Leaders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "澳大利亚阿尔巴尼斯将与人工智能领导者讨论网络攻击"
+        },
+        {
+          "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5",
+          "published": "Sun, 13 Dec 2026 00:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5\" target=\"_blank\">AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "AI Boom 最大的杠杆 ETF 押注以崩溃和清算结束"
+        },
+        {
+          "title": "Canton Library Has Hong Kong’s Best View to Go With Local Specialties - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbWpIVE8zcTFxaWNfUHJCX19FSmVfNks0emxYaHo2Q2RDYUdHRUlSbFlMNUNvc194dkpwdnA1T2ZNVUVXN3drLXRzc3RtcWEzVGFBS0ltYTFjbllNclVEa2VoXzF3UTd2dVBjWW5hRVFJekg2di1pU2s2cUZSTTlzSS1RUDB0SE11VWdBSUVxMDNOMjhqakhBVUJVeC1mVnJLaFI2eGw2OFVDZk4zWmxCem5ERlJueDVRb2tN?oc=5",
+          "published": "Sun, 13 Dec 2026 00:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbWpIVE8zcTFxaWNfUHJCX19FSmVfNks0emxYaHo2Q2RDYUdHRUlSbFlMNUNvc194dkpwdnA1T2ZNVUVXN3drLXRzc3RtcWEzVGFBS0ltYTFjbllNclVEa2VoXzF3UTd2dVBjWW5hRVFJekg2di1pU2s2cUZSTTlzSS1RUDB0SE11VWdBSUVxMDNOMjhqakhBVUJVeC1mVnJLaFI2eGw2OFVDZk4zWmxCem5ERlJueDVRb2tN?oc=5\" target=\"_blank\">Canton Library Has Hong Kong’s Best View to Go With Local Specialties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "广州图书馆坐拥香港最佳景观搭配当地特色美食"
+        },
+        {
+          "title": "Vance Implores Business Leaders to Boost Worker Prosperity - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjM1Sm96TUR0QlloTzBYMHBzVGxLd09XS0pxaWg3Z1ExQ0VEazFjUU1rU0xYeEQ0STV6blFkVGg4Ynpoa21xQ2h3eDlJblFOSVhZSmg4SVRCaUtfSnh3ZWMtMTZkdVFNMzhKcHNwWGNrVS1aYXlfWE1vdW0xU0xSb2F4cWRBZFNETFFJSXVUR05iSWhJUFhUdnRJM2E3U3B6NWtPVVBJRTNIdUR5eWhQdA?oc=5",
+          "published": "Sat, 12 Dec 2026 23:50:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjM1Sm96TUR0QlloTzBYMHBzVGxLd09XS0pxaWg3Z1ExQ0VEazFjUU1rU0xYeEQ0STV6blFkVGg4Ynpoa21xQ2h3eDlJblFOSVhZSmg4SVRCaUtfSnh3ZWMtMTZkdVFNMzhKcHNwWGNrVS1aYXlfWE1vdW0xU0xSb2F4cWRBZFNETFFJSXVUR05iSWhJUFhUdnRJM2E3U3B6NWtPVVBJRTNIdUR5eWhQdA?oc=5\" target=\"_blank\">Vance Implores Business Leaders to Boost Worker Prosperity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "万斯恳求商界领袖促进工人的繁荣"
+        },
+        {
+          "title": "Trump & Xi to Dine After G20, Trump Rails About Rates, More - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONm43NVFaU0FiTGh2U1NwUTZwcWNURmJ4SGM5STVlRnpmcVZnMXZFZkRwalJtQWRRZ3Q5aFA3T2hrcExqbDkzT0k1a2l3eGlGXzJ3VVRqTGZFNHhHTDB4aXFDcVdSUGhiZnJDZVBOVFN5UUNqOTVDTmV2VW9tVDJybjBIci0zdWtEVWRKd0hrV0oyNi1KNzAxdUpWU0s0Q0d6X0ZNVWh3?oc=5",
+          "published": "Sat, 12 Dec 2026 23:03:56 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxONm43NVFaU0FiTGh2U1NwUTZwcWNURmJ4SGM5STVlRnpmcVZnMXZFZkRwalJtQWRRZ3Q5aFA3T2hrcExqbDkzT0k1a2l3eGlGXzJ3VVRqTGZFNHhHTDB4aXFDcVdSUGhiZnJDZVBOVFN5UUNqOTVDTmV2VW9tVDJybjBIci0zdWtEVWRKd0hrV0oyNi1KNzAxdUpWU0s0Q0d6X0ZNVWh3?oc=5\" target=\"_blank\">Trump & Xi to Dine After G20, Trump Rails About Rates, More</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "特朗普与习近平将在 G20 峰会后共进晚餐，特朗普抱怨利率等问题"
+        },
+        {
+          "title": "Carney, Modi Agree to Trade and Defense Pacts in Canada-India Reset - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWVtQTNKdnhKSFdBOW9DRWJmMlF3S2M3b1dxcUtKaWRkS2lmcXY5X0h0dUt0M21ZY3UxR0RNbUJaY3JwOFVnemoxQlg1amRlNEpFYjFGSnlROFhrbVZyNnIyN3NoZUJMWXVmUThSMHB5aHRUb2phUXBtT25JaS1wQmNEWDBuekExc0ttT2FXQ2xaT25Yc0I2azNXRHN3dzFNU0JPZDU2TXVwQ2ZrMEpsaVJoY1AxeUNq?oc=5",
+          "published": "Sat, 12 Dec 2026 22:33:25 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWVtQTNKdnhKSFdBOW9DRWJmMlF3S2M3b1dxcUtKaWRkS2lmcXY5X0h0dUt0M21ZY3UxR0RNbUJaY3JwOFVnemoxQlg1amRlNEpFYjFGSnlROFhrbVZyNnIyN3NoZUJMWXVmUThSMHB5aHRUb2phUXBtT25JaS1wQmNEWDBuekExc0ttT2FXQ2xaT25Yc0I2azNXRHN3dzFNU0JPZDU2TXVwQ2ZrMEpsaVJoY1AxeUNq?oc=5\" target=\"_blank\">Carney, Modi Agree to Trade and Defense Pacts in Canada-India Reset</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "卡尼和莫迪同意加拿大-印度重置中的贸易和防务协定"
+        },
+        {
+          "title": "PepsiCo’s Board Considering Ousting CEO Laguarta, WSJ Reports - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0pRX0FFVlZmSFowSWRjdzRxX0FWNndSNlFIWEN3MFNuS0N2MEQ3dXgwLThWWGFhRmIzTGxtV01fdDZuYTE1RzFBd0doSG84dEI4WmcwUW1ySDVBZHVuRmREdWlPempWblhBbTZrX045TktmUW1seWZQTTh6V0x0Z1JZU0wtZjdqRTkzN1UxdHRkQ3lYQkhndXdkcDl3TEh2YzYyUmFrU284YkhsUTVaZQ?oc=5",
+          "published": "Sat, 12 Dec 2026 22:25:13 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0pRX0FFVlZmSFowSWRjdzRxX0FWNndSNlFIWEN3MFNuS0N2MEQ3dXgwLThWWGFhRmIzTGxtV01fdDZuYTE1RzFBd0doSG84dEI4WmcwUW1ySDVBZHVuRmREdWlPempWblhBbTZrX045TktmUW1seWZQTTh6V0x0Z1JZU0wtZjdqRTkzN1UxdHRkQ3lYQkhndXdkcDl3TEh2YzYyUmFrU284YkhsUTVaZQ?oc=5\" target=\"_blank\">PepsiCo’s Board Considering Ousting CEO Laguarta, WSJ Reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "据《华尔街日报》报道，百事可乐董事会考虑罢免首席执行官拉瓜塔"
+        },
+        {
+          "title": "Weekend Law:Mangione, Privacy, Deportations & Betting - Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHkyQktJc0JMSTJtRVpyYWxiak04WGx3aFpBZXJXMFhYaXo0RU1GOGpBVWVSd1VTZXVnQzVNVGZFMEdsTFhGbDdqNVJ5ZnFucE9lczlQR2M1d3BxNHNLZVYybHdGZFBPel9YQUFHaGh6cUphTzltQVE4bk9LclhqQzJUNEFIVF94X011bGlaNjNNVkZ4blBibnNNeExSNE1tcVJOa1FRV20?oc=5",
+          "published": "Sat, 12 Dec 2026 22:17:55 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHkyQktJc0JMSTJtRVpyYWxiak04WGx3aFpBZXJXMFhYaXo0RU1GOGpBVWVSd1VTZXVnQzVNVGZFMEdsTFhGbDdqNVJ5ZnFucE9lczlQR2M1d3BxNHNLZVYybHdGZFBPel9YQUFHaGh6cUphTzltQVE4bk9LclhqQzJUNEFIVF94X011bGlaNjNNVkZ4blBibnNNeExSNE1tcVJOa1FRV20?oc=5\" target=\"_blank\">Weekend Law:Mangione, Privacy, Deportations & Betting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
+          "title_cn": "周末法：Mangione、隐私、驱逐和博彩"
+        }
+      ]
+    },
+    "wsj": {
+      "name": "Wall Street Journal",
+      "name_cn": "华尔街日报",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "Print Edition | Wall Street Journal - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvMThRRTVoUWQ2S1pmUEg5SUNXR3ViUG0xZW83YzRHRXBtNjNIWThzeU01NGdpMjA1Tnl4cXlJUmROZXBhOVd5cXUwUDdXMW5GbzJjVHZsWk5JRE03ald4aFFn?oc=5",
+          "published": "Sun, 13 Dec 2026 03:16:52 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvMThRRTVoUWQ2S1pmUEg5SUNXR3ViUG0xZW83YzRHRXBtNjNIWThzeU01NGdpMjA1Tnl4cXlJUmROZXBhOVd5cXUwUDdXMW5GbzJjVHZsWk5JRE03ald4aFFn?oc=5\" target=\"_blank\">Print Edition | Wall Street Journal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "印刷版 |华尔街日报"
+        },
+        {
+          "title": "Democratic Governors Mingle—and Prepare to Battle in Presidential Primary - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmwzdWhGZjZpWkY2WElNZ2NsQ1JFemduVGxzbWM0anFROGJvMUdpU0s3UFFuNjZfdEZsLUFzRWlVaGRIYmtybm5jZGNKS2JoMkprdEFuU0pSTjRXQnkzcnZ5T2c3V1h1NVo5NlVSVG91VTNSQlhFTnFuOUhiZUx2bUNkUjV4VXJGbUpHcGJiZzh2QkNOZ1V6aUxxZXE0cm4tRk9WQXM4bl9ISXZoS1BNUG9ETGlxSWstSkluVg?oc=5",
+          "published": "Sun, 13 Dec 2026 03:16:18 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPWmwzdWhGZjZpWkY2WElNZ2NsQ1JFemduVGxzbWM0anFROGJvMUdpU0s3UFFuNjZfdEZsLUFzRWlVaGRIYmtybm5jZGNKS2JoMkprdEFuU0pSTjRXQnkzcnZ5T2c3V1h1NVo5NlVSVG91VTNSQlhFTnFuOUhiZUx2bUNkUjV4VXJGbUpHcGJiZzh2QkNOZ1V6aUxxZXE0cm4tRk9WQXM4bl9ISXZoS1BNUG9ETGlxSWstSkluVg?oc=5\" target=\"_blank\">Democratic Governors Mingle—and Prepare to Battle in Presidential Primary</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "民主党州长们相互交流并准备在总统初选中战斗"
+        },
+        {
+          "title": "New York Advances Bill to Regulate Amazon Deliveries - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaTJTb0N2SUdtUHRBenRKS280RXJUS0NiVzNXOVoxMDZPaTUzdWgzTGN3NWNIbkFTQzlsRDFFS0E5YWZkRjZyTFgyd1d6QUVBeXZRRnMtSWdsY21tX3FWUnBNNFRrS1J2M3hVXzRpUjIwWnFGcFdHVFczZWdHV0NDRUkxVnFoUE9Xc2t2ZzdzWFV2dkJCQWFlWExBSGNiZlk?oc=5",
+          "published": "Sun, 13 Dec 2026 03:15:46 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQaTJTb0N2SUdtUHRBenRKS280RXJUS0NiVzNXOVoxMDZPaTUzdWgzTGN3NWNIbkFTQzlsRDFFS0E5YWZkRjZyTFgyd1d6QUVBeXZRRnMtSWdsY21tX3FWUnBNNFRrS1J2M3hVXzRpUjIwWnFGcFdHVFczZWdHV0NDRUkxVnFoUE9Xc2t2ZzdzWFV2dkJCQWFlWExBSGNiZlk?oc=5\" target=\"_blank\">New York Advances Bill to Regulate Amazon Deliveries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "纽约提出监管亚马逊送货的法案"
+        },
+        {
+          "title": "BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWNtX1VlalR0STFlM3VJblVDY1ltSFY0bmVkMHdhSW1Jc0c0VTl6VEhlSnVGYzhEanQyNWJBanBuT1pjZFo5b25hR1YzS3N3cGV4SGVXMlNJNWFJNEJHUmp6MndSbGp2TTR4U1A5NXYyRUdRbmtWNXpsNFp0SFR5MnJqT0hLVGpYWllaU19jVVNpOEV6VDBRYjYzRy05cHh5bUc2cEcwRW9rNTg?oc=5",
+          "published": "Sun, 13 Dec 2026 03:13:36 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWNtX1VlalR0STFlM3VJblVDY1ltSFY0bmVkMHdhSW1Jc0c0VTl6VEhlSnVGYzhEanQyNWJBanBuT1pjZFo5b25hR1YzS3N3cGV4SGVXMlNJNWFJNEJHUmp6MndSbGp2TTR4U1A5NXYyRUdRbmtWNXpsNFp0SFR5MnJqT0hLVGpYWllaU19jVVNpOEV6VDBRYjYzRy05cHh5bUc2cEcwRW9rNTg?oc=5\" target=\"_blank\">BOE, U.K. Watchdog Set out Plans for Regulating Blockchain-Based Assets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "英国央行和英国监管机构制定了监管区块链资产的计划"
+        },
+        {
+          "title": "FBI Director Patel Makes Unannounced Trip to Russia - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXpCSXlnWnBCakFnOXVoYXliU2s3ODZTd1RiWFdNSk1pbktuTFlOXzFtUGVKRzdsT1pNd19MQzg5d2JGa1hPM3dpTG1Pc09INHhrbHRNQkljYkdjaXFBSUdCZUlrTTYwd2Zra3ZaQWhleWlCcjlyODVUVlROc1pQTDJrOXRTMXY5eWxOVE0tN3Nobk5rTWk0?oc=5",
+          "published": "Sun, 13 Dec 2026 03:13:28 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXpCSXlnWnBCakFnOXVoYXliU2s3ODZTd1RiWFdNSk1pbktuTFlOXzFtUGVKRzdsT1pNd19MQzg5d2JGa1hPM3dpTG1Pc09INHhrbHRNQkljYkdjaXFBSUdCZUlrTTYwd2Zra3ZaQWhleWlCcjlyODVUVlROc1pQTDJrOXRTMXY5eWxOVE0tN3Nobk5rTWk0?oc=5\" target=\"_blank\">FBI Director Patel Makes Unannounced Trip to Russia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "联邦调查局局长帕特尔突然访问俄罗斯"
+        },
+        {
+          "title": "Exclusive | A California Mansion With a Moat and 1,000-Square-Foot Closet Asks $135 Million - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelpNTjJmb0xJdnYzRTMzSVg4ZDc2QkM5VE1RSldQUUhNRnRuOUdkODZucUJEZUlReU9jV3NSMUk3WGJOTFpHRmlVRWhTVEliUDlvRXFXd0FFeVMyM1pvSGpsZHhpWUQ1aXcwelVPRF92Q1Q3Z0tyZUhUSUszWl9OOG12cWpmSWcyd0NiMTFfTkJkNVBoRlNsSWh1YmFsQQ?oc=5",
+          "published": "Sun, 13 Dec 2026 03:12:12 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQelpNTjJmb0xJdnYzRTMzSVg4ZDc2QkM5VE1RSldQUUhNRnRuOUdkODZucUJEZUlReU9jV3NSMUk3WGJOTFpHRmlVRWhTVEliUDlvRXFXd0FFeVMyM1pvSGpsZHhpWUQ1aXcwelVPRF92Q1Q3Z0tyZUhUSUszWl9OOG12cWpmSWcyd0NiMTFfTkJkNVBoRlNsSWh1YmFsQQ?oc=5\" target=\"_blank\">Exclusive | A California Mansion With a Moat and 1,000-Square-Foot Closet Asks $135 Million</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "独家|加州一栋带有护城河和 1,000 平方英尺衣柜的豪宅要价 1.35 亿美元"
+        },
+        {
+          "title": "New Chip Shortage Looms Over Automakers - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2xkdTF1WUNFam85UzJVLUdHSmNoQl9mNlZRUWdSUHk5NUt1ZHlsWkZkaVZXVnN5V2loUHpuVXRORkExUXQ1eDQyMnRuTFQxMmJSOFFJb1NiVS0zMDJKd1IxNE5Ucjd0U0xUZy10alRtdmdEa1dnQUl5ekFzRlpMaWxKZlFTekFjbkFwbk9R?oc=5",
+          "published": "Sun, 13 Dec 2026 03:00:45 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNU2xkdTF1WUNFam85UzJVLUdHSmNoQl9mNlZRUWdSUHk5NUt1ZHlsWkZkaVZXVnN5V2loUHpuVXRORkExUXQ1eDQyMnRuTFQxMmJSOFFJb1NiVS0zMDJKd1IxNE5Ucjd0U0xUZy10alRtdmdEa1dnQUl5ekFzRlpMaWxKZlFTekFjbkFwbk9R?oc=5\" target=\"_blank\">New Chip Shortage Looms Over Automakers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "汽车制造商面临新的芯片短缺问题"
+        },
+        {
+          "title": "Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5",
+          "published": "Sun, 13 Dec 2026 03:00:17 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQdnNVamZyLWVMOWI4VmQ0ZDY1djZQSGVxX2lQM01sZ3lEQzE0aDZyWDJDQkgwN3A3anBJZmI1WEdlWUM2UENMM2NiNG5yYnNMTHBfYTBTWk9GZXVqY3RVcjlNUXVwVy1mNE5ENTAwbXVobUt2TlJ2NXZ2UHlhalA3MXQwRElTQ3MxMXR2RXRWUUdiXzJUdzMzeHk1X3NacnJCSnlySWh4eC1LNjZo?oc=5\" target=\"_blank\">Nvidia Files Its Delayed 10-Q, Awards CFO $15 Million Retention Bonus</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "Nvidia 提交了延迟的 10-Q 财报，并授予 CFO 1500 万美元保留奖金"
+        },
+        {
+          "title": "Exclusive | Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5",
+          "published": "Sun, 13 Dec 2026 03:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPRUVDVEdtMTZpSVpMdFl2M1ZHNXBrR3lVWFByQVpEbjVLRWZrUGx3VlVoZHJ0Yjh0WC1OZzZndi01Y1FDQ3FVUE04NkIxS0hpQ2VZQkNUb1hlbmMyX2VXQlpPQmpDMEt4cWVlN2FneS1iN240dUpVNVVIOHJibi1Tc2U2UmhMOTVZYk9VREpmaFhkLWNQWXBDTEJMaXgzUQ?oc=5\" target=\"_blank\">Exclusive | Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "独家|习近平清洗上海老总的背后：人工智能政策冲突"
+        },
+        {
+          "title": "The Wall Street Journal's News Archive for December 13, 2026 - WSJ.com - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44LThyRGNtbi1qV2pBcmtLMF9rODRUTmVqakxIMXdscXNESWdsRW9GNFVIMnJxVG1YRGtKTkpaUEczQ3YzOVBBVkVSbEc3ZVZMNlVEcFpn?oc=5",
+          "published": "Sun, 13 Dec 2026 02:48:12 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE44LThyRGNtbi1qV2pBcmtLMF9rODRUTmVqakxIMXdscXNESWdsRW9GNFVIMnJxVG1YRGtKTkpaUEczQ3YzOVBBVkVSbEc3ZVZMNlVEcFpn?oc=5\" target=\"_blank\">The Wall Street Journal's News Archive for December 13, 2026 - WSJ.com</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "《华尔街日报》2026 年 12 月 13 日新闻档案 - WSJ.com"
+        },
+        {
+          "title": "Kim Jong Un’s Deeply Held State Secret: A Potential Male Heir - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDNCZEVXNlpwZ1QwX1laenZWb2NKOGxpb1Q2UHBiX1FCWmhDdmt3WVVocnRlaHd5cXZ4YmhXdjJVb2s1UnRoLVAyWWVmRzQ1cnJFLU4wLXU1bzk1b2dYODhMa1BYRUNaQWwtMDdTaHo0OXNzWDFWM2VzRHBMV2tPTjU5NWlCd1p0c00zVEFBYS1qOXViMjJfaDAxRUpwZi1P?oc=5",
+          "published": "Sun, 13 Dec 2026 02:37:33 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPUDNCZEVXNlpwZ1QwX1laenZWb2NKOGxpb1Q2UHBiX1FCWmhDdmt3WVVocnRlaHd5cXZ4YmhXdjJVb2s1UnRoLVAyWWVmRzQ1cnJFLU4wLXU1bzk1b2dYODhMa1BYRUNaQWwtMDdTaHo0OXNzWDFWM2VzRHBMV2tPTjU5NWlCd1p0c00zVEFBYS1qOXViMjJfaDAxRUpwZi1P?oc=5\" target=\"_blank\">Kim Jong Un’s Deeply Held State Secret: A Potential Male Heir</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "金正恩深藏的国家秘密：潜在的男性继承人"
+        },
+        {
+          "title": "Auto & Transport Roundup: Market Talk - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnhfMlhFUG1CcHNhTkpSVmJtMHBicGY0MnMtTUtmS0dZUHBkZ2FmLVNJSUpsYS05b2g1c2YxbGEyRW5UaWJGUm1IXzZZQUhVT3FDczltOTNUMkVwdFZLQW1XeF9lTHlCWk9MZmxDV1ZwRzFOdjdZbEpFNmljM1p6dHdSZWxQcndF?oc=5",
+          "published": "Sun, 13 Dec 2026 02:33:42 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnhfMlhFUG1CcHNhTkpSVmJtMHBicGY0MnMtTUtmS0dZUHBkZ2FmLVNJSUpsYS05b2g1c2YxbGEyRW5UaWJGUm1IXzZZQUhVT3FDczltOTNUMkVwdFZLQW1XeF9lTHlCWk9MZmxDV1ZwRzFOdjdZbEpFNmljM1p6dHdSZWxQcndF?oc=5\" target=\"_blank\">Auto & Transport Roundup: Market Talk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "汽车与运输综述：市场讨论"
+        },
+        {
+          "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFpncUZtREZ4MklhcUZZajRUejk3Yy03RjY0LXY1WkN2cFdxdlltN29qY2FvS1V2cm9xWEduNTZSS3JGTGs1VmhiU3cwQXZJc1Nadk8wdWRUa1BKOVkwMm9xcy1POVVITnpzYXc4Y1liZVFTaU1vUlB0eHAxMGpjR0tzNVp6WlpaR05XX0xWdk1JWlBVWEpqaGUxR2pua3d0clFBTk41MnlremFnUjhCVzdGVlB6RDFMZXA3Yg?oc=5",
+          "published": "Sun, 13 Dec 2026 02:17:13 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxORFpncUZtREZ4MklhcUZZajRUejk3Yy03RjY0LXY1WkN2cFdxdlltN29qY2FvS1V2cm9xWEduNTZSS3JGTGs1VmhiU3cwQXZJc1Nadk8wdWRUa1BKOVkwMm9xcy1POVVITnpzYXc4Y1liZVFTaU1vUlB0eHAxMGpjR0tzNVp6WlpaR05XX0xWdk1JWlBVWEpqaGUxR2pua3d0clFBTk41MnlremFnUjhCVzdGVlB6RDFMZXA3Yg?oc=5\" target=\"_blank\">Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "日本航空因设备问题取消 100 多个国内航班"
+        },
+        {
+          "title": "Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVElrMkJ1dnk1VDQ5c2N6RjB0NExaYnBMWTI1bDlNZUxVYXVXN3NUS2liOXVidTlCaTNKYkVEZlNDZkNSQ0hXTkdwR3duSXNQMUdpQk1PMDdKVk9lR0xUNnhReFFRaFlOeUk3M2ZIcVVzYndtX1ZESHFqSnU3X3ctczlNTDVKTEhSTXY0R2lEYmttMXJEdjE0Ui1BckNienZIYWJrblJZWmlscUdv?oc=5",
+          "published": "Sun, 13 Dec 2026 02:15:04 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPVElrMkJ1dnk1VDQ5c2N6RjB0NExaYnBMWTI1bDlNZUxVYXVXN3NUS2liOXVidTlCaTNKYkVEZlNDZkNSQ0hXTkdwR3duSXNQMUdpQk1PMDdKVk9lR0xUNnhReFFRaFlOeUk3M2ZIcVVzYndtX1ZESHFqSnU3X3ctczlNTDVKTEhSTXY0R2lEYmttMXJEdjE0Ui1BckNienZIYWJrblJZWmlscUdv?oc=5\" target=\"_blank\">Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "随着预算紧张的购物者寻求价值，Dollarama 提升同店销售前景"
+        },
+        {
+          "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1ZXWEdlUWFNMXpIWGlyMnItbGpVdWY0TWt4VlBVbEJuVGl5UnpLQ1ZKcEZzWWFYS2VydG5wVW5TelVMbmZfMzM2YzR5UldkaGJtMkpWZVp2a3VNV1kwa3ZfQkxBTXpGYjVYeU90YUY2aW1CTnpWMU1rd0Nha3QtZjVRbnhNUUs1Q0FzckVHemNpYVdqel9zS3FtUGstTTV5bklGREVnQ0tsTWxNdW13?oc=5",
+          "published": "Sun, 13 Dec 2026 02:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNd1ZXWEdlUWFNMXpIWGlyMnItbGpVdWY0TWt4VlBVbEJuVGl5UnpLQ1ZKcEZzWWFYS2VydG5wVW5TelVMbmZfMzM2YzR5UldkaGJtMkpWZVp2a3VNV1kwa3ZfQkxBTXpGYjVYeU90YUY2aW1CTnpWMU1rd0Nha3QtZjVRbnhNUUs1Q0FzckVHemNpYVdqel9zS3FtUGstTTV5bklGREVnQ0tsTWxNdW13?oc=5\" target=\"_blank\">Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+          "title_cn": "华尔街斗士卡尔·伊坎正在为拯救他摇摇欲坠的帝国而战"
+        }
+      ]
+    },
+    "ft": {
+      "name": "Financial Times",
+      "name_cn": "金融时报",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "CMS Energy Announces Pricing, Expiration and Results of Tender Offer for Any and All of its Outstanding 3.45% Senior Notes due 2027 – Company Announcement - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVFJdFROLVlpMk44SWhsZTVkRVBpTG9wVkRIWFBrRWZxWmhsTjJBci1kSWdHLU1rYk9sc013QWotRnhMUEZfeldFeEpTQlduTjBIQ3RuWWViOU5WWFZFaFo0NnhORV9LM0h3YWhzZGJuTXZLTEJqOWZhZXVOZEthTTRHdWlkMDdEZy1fTHUyUDY0V2NaZEJhNw?oc=5",
+          "published": "Sun, 13 Dec 2026 03:12:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVFJdFROLVlpMk44SWhsZTVkRVBpTG9wVkRIWFBrRWZxWmhsTjJBci1kSWdHLU1rYk9sc013QWotRnhMUEZfeldFeEpTQlduTjBIQ3RuWWViOU5WWFZFaFo0NnhORV9LM0h3YWhzZGJuTXZLTEJqOWZhZXVOZEthTTRHdWlkMDdEZy1fTHUyUDY0V2NaZEJhNw?oc=5\" target=\"_blank\">CMS Energy Announces Pricing, Expiration and Results of Tender Offer for Any and All of its Outstanding 3.45% Senior Notes due 2027 – Company Announcement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "CMS Energy 宣布其所有 2027 年到期、已发行 3.45% 优先票据的定价、到期日和要约收购结果 – 公司公告"
+        },
+        {
+          "title": "W - Financial Times - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5VdGVpNkdldjdNRDBUU1BEb3hXTzV0NE0xX3owV0ZWdlQwMWN2QXhxODdkckRobFctZVNTcHNJUQ?oc=5",
+          "published": "Sun, 13 Dec 2026 01:08:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiP0FVX3lxTE5VdGVpNkdldjdNRDBUU1BEb3hXTzV0NE0xX3owV0ZWdlQwMWN2QXhxODdkckRobFctZVNTcHNJUQ?oc=5\" target=\"_blank\">W - Financial Times</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "W-金融时报"
+        },
+        {
+          "title": "El Niño casts another cloud over south-east Asia’s data centre boom - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSU9kS1lxX0hiRzVHUlBoZkxNOTZ6OHFxaVhfTk10NVFEZ3Z2WHVSUF8tNmhtcmVHMUV6X1U4T3BoZjhvU2xRSHpRbUJiQVlhMFlWcFUtSWlLQkxwR1hHdEhWWGF6aFVpNmQ3c0ppdnVLaHlOZDZOWHJLUnRabUk0d0xEVUE?oc=5",
+          "published": "Sun, 13 Dec 2026 01:01:41 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPSU9kS1lxX0hiRzVHUlBoZkxNOTZ6OHFxaVhfTk10NVFEZ3Z2WHVSUF8tNmhtcmVHMUV6X1U4T3BoZjhvU2xRSHpRbUJiQVlhMFlWcFUtSWlLQkxwR1hHdEhWWGF6aFVpNmQ3c0ppdnVLaHlOZDZOWHJLUnRabUk0d0xEVUE?oc=5\" target=\"_blank\">El Niño casts another cloud over south-east Asia’s data centre boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "厄尔尼诺现象给东南亚数据中心的繁荣蒙上了一层阴影"
+        },
+        {
+          "title": "LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXdOS0NaU2NwNUVhZURtU0pOUTkwZzdqVjBUeGJUMFpnYWE1eURVaDg2RnRhWU9HZ3RFOEQtT1o1XzVIY3FjdmFMVUJ6c2FLM1R3X2ZhaE1vUF9UUHBDdVV6b2tpU25SZkI2WnR6U242TmJaR3llbjZ1NDVHZFlLUmk0Y2ZSMnZMSGQ3dzUzaFhvV1k3aXpyag?oc=5",
+          "published": "Sun, 13 Dec 2026 01:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQeXdOS0NaU2NwNUVhZURtU0pOUTkwZzdqVjBUeGJUMFpnYWE1eURVaDg2RnRhWU9HZ3RFOEQtT1o1XzVIY3FjdmFMVUJ6c2FLM1R3X2ZhaE1vUF9UUHBDdVV6b2tpU25SZkI2WnR6U242TmJaR3llbjZ1NDVHZFlLUmk0Y2ZSMnZMSGQ3dzUzaFhvV1k3aXpyag?oc=5\" target=\"_blank\">LG Display brings breakthrough 'robot face' to CES 2027, unveiling next-generation mobility display solutions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "LG Display 在 CES 2027 上带来突破性的“机器人脸”，推出下一代移动显示解决方案"
+        },
+        {
+          "title": "Presidential candidate’s convoy attacked in southern Nigeria - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUU3NEpIX2dQTzkwdzZiUHlkTjZyN3Fnd09HUTJzZm1VZEpGc2NnWndTaTN1SFg5U21IUDFvbGRiaGFmNTRNUlQ0ZmdacHl6dGdxamoyUnpXb1kwUVdHNjdFaWg2bHI2R1pSdTBLaVJjVUxDWHh0OGFGbnNpV3dJWGkyaVo?oc=5",
+          "published": "Sun, 13 Dec 2026 00:26:53 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNMUU3NEpIX2dQTzkwdzZiUHlkTjZyN3Fnd09HUTJzZm1VZEpGc2NnWndTaTN1SFg5U21IUDFvbGRiaGFmNTRNUlQ0ZmdacHl6dGdxamoyUnpXb1kwUVdHNjdFaWg2bHI2R1pSdTBLaVJjVUxDWHh0OGFGbnNpV3dJWGkyaVo?oc=5\" target=\"_blank\">Presidential candidate’s convoy attacked in southern Nigeria</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "总统候选人的车队在尼日利亚南部遭到袭击"
+        },
+        {
+          "title": "Sunday Number 175: Numbers Puzzle - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSEU3aTExQ3dfdnhPUE9BNXZkdHA5RGt2bm5ROUtTTXQ1ajJTaUo5dF9jYlU4U09wYThjU200LXZoXzQ3MU1oQTYyaUZUaHplOVRfSmtRMlBRMHZqelNsWTNabU1nVExyQ0ptSHJjNFI?oc=5",
+          "published": "Sun, 13 Dec 2026 00:00:07 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSEU3aTExQ3dfdnhPUE9BNXZkdHA5RGt2bm5ROUtTTXQ1ajJTaUo5dF9jYlU4U09wYThjU200LXZoXzQ3MU1oQTYyaUZUaHplOVRfSmtRMlBRMHZqelNsWTNabU1nVExyQ0ptSHJjNFI?oc=5\" target=\"_blank\">Sunday Number 175: Numbers Puzzle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "周日编号 175：数字谜题"
+        },
+        {
+          "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year – Company Announcement - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2V2bmI3WGcyNWFDb1QyU2R1b2F5TEhVTlg2ZTBVY3J0U1Rkd29XU3J2NDY0czhUYkN3N1EtZndxaHlsRERHVHpLbXJsaXdyUFFSUVdhQUtaNi0zQmdsZVp3cHo1MFpCcUpNcFBlbTFOWWRCclFWempJeEhsWnU3MEU2VWxrRXEyUHpxM1FWSmhaNkxiZERUTQ?oc=5",
+          "published": "Sat, 12 Dec 2026 23:30:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2V2bmI3WGcyNWFDb1QyU2R1b2F5TEhVTlg2ZTBVY3J0U1Rkd29XU3J2NDY0czhUYkN3N1EtZndxaHlsRERHVHpLbXJsaXdyUFFSUVdhQUtaNi0zQmdsZVp3cHo1MFpCcUpNcFBlbTFOWWRCclFWempJeEhsWnU3MEU2VWxrRXEyUHpxM1FWSmhaNkxiZERUTQ?oc=5\" target=\"_blank\">SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year – Company Announcement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "SK 海力士连续第二年荣获 GSA 大奖 – 公司公告"
+        },
+        {
+          "title": "Canada and India sign deal to cut or lower 95% of tariffs - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMDF1dmhGOHM3dzdIOGpFYWFsaEpPTEdreG1lQ0xmUTMxbmd0ekk0RDFWRUh6clVma05tcEhZQV84UFdGb0IwN0t1Y19MUGtrdTEyNUVmeG1FQjFYOVo5TlpvcVVGdEIxZXRmbldMME40OTdJZG4zNDBHeE9ubzBoMlVlemc?oc=5",
+          "published": "Sat, 12 Dec 2026 23:21:34 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPMDF1dmhGOHM3dzdIOGpFYWFsaEpPTEdreG1lQ0xmUTMxbmd0ekk0RDFWRUh6clVma05tcEhZQV84UFdGb0IwN0t1Y19MUGtrdTEyNUVmeG1FQjFYOVo5TlpvcVVGdEIxZXRmbldMME40OTdJZG4zNDBHeE9ubzBoMlVlemc?oc=5\" target=\"_blank\">Canada and India sign deal to cut or lower 95% of tariffs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "加拿大和印度签署协议削减95%关税"
+        },
+        {
+          "title": "Lyell Immunopharma Presents Updated Second-Line Ronde-Cel Clinical Data at ASH 2026 Demonstrating High Rates of Durable Complete Responses in Large B-Cell Lymphoma – Company Announcement - FT.com - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGN6Mjd5WkNvTk1KMC1GWXNWS09ENG14aEV2Q3VPODRiZkZ1dE1sWDNrVHhOV3k0T0t2NVYtUDBpTk82OFZhM2c5VlVBdVdxeU8waG11NHhaRjNLWk1vXzNwY3VoOXVFSnJPTENrYVRwcl9ONThDSEt2SDdHVGFBNjQ3d05tVm9RT2NWNlFsbm9SeElfUGlv?oc=5",
+          "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGN6Mjd5WkNvTk1KMC1GWXNWS09ENG14aEV2Q3VPODRiZkZ1dE1sWDNrVHhOV3k0T0t2NVYtUDBpTk82OFZhM2c5VlVBdVdxeU8waG11NHhaRjNLWk1vXzNwY3VoOXVFSnJPTENrYVRwcl9ONThDSEt2SDdHVGFBNjQ3d05tVm9RT2NWNlFsbm9SeElfUGlv?oc=5\" target=\"_blank\">Lyell Immunopharma Presents Updated Second-Line Ronde-Cel Clinical Data at ASH 2026 Demonstrating High Rates of Durable Complete Responses in Large B-Cell Lymphoma – Company Announcement - FT.com</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "Lyell Nutrition 在 ASH 2026 上展示更新的二线 Ronde-Cel 临床数据，展示大 B 细胞淋巴瘤的高持久完全缓解率 – 公司公告 - FT.com"
+        },
+        {
+          "title": "Incyte Announces New Data Demonstrating Robust and Sustained Clinical and Molecular Activity of INCA033989 in Patients with Myelofibrosis in the First Line Setting – Company Announcement - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkJ0OTJWRTlwX3QtNWdQWF9BMElmdlkyMjdFMTRMYTJmTXcyZ1pRdVhWcWZmVXhkazlYaEs2QTZaT1VTbUxRa1ZNUDd1akVLaEZTVUpKN05qcW1TLXFYOG11YzU1N2pxcnZQWTFLVGRRNXUxYmJodE5TVGF2VEM0djVGbnRJbTlTenRZNWRYTEl0ZDBxUkFzb1g0ZzhMSDE5aklyamFB?oc=5",
+          "published": "Sat, 12 Dec 2026 22:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNVkJ0OTJWRTlwX3QtNWdQWF9BMElmdlkyMjdFMTRMYTJmTXcyZ1pRdVhWcWZmVXhkazlYaEs2QTZaT1VTbUxRa1ZNUDd1akVLaEZTVUpKN05qcW1TLXFYOG11YzU1N2pxcnZQWTFLVGRRNXUxYmJodE5TVGF2VEM0djVGbnRJbTlTenRZNWRYTEl0ZDBxUkFzb1g0ZzhMSDE5aklyamFB?oc=5\" target=\"_blank\">Incyte Announces New Data Demonstrating Robust and Sustained Clinical and Molecular Activity of INCA033989 in Patients with Myelofibrosis in the First Line Setting – Company Announcement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "Incyte 公布新数据，证明 INCA033989 在一线治疗骨髓纤维化患者中具有稳健且持续的临床和分子活性 – 公司公告"
+        },
+        {
+          "title": "JD Vance declares end of globalism as he hones populist pitch - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRGZmSkpMd3hjU016b2ZmQVY0aHlqNHAxSXViM1VON0RTNjNxR09pdkJST1dCd0tFS1BrRGxpUV9McU9fSzJaclhmRF9nZDEzYVhNMDhMZ1puclpvdmpoZURwUEx0bkxhU0t2V3FsSHZaeXdGWGNJVzVXbm9DRDVvSXpoSWk?oc=5",
+          "published": "Sat, 12 Dec 2026 20:41:44 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQRGZmSkpMd3hjU016b2ZmQVY0aHlqNHAxSXViM1VON0RTNjNxR09pdkJST1dCd0tFS1BrRGxpUV9McU9fSzJaclhmRF9nZDEzYVhNMDhMZ1puclpvdmpoZURwUEx0bkxhU0t2V3FsSHZaeXdGWGNJVzVXbm9DRDVvSXpoSWk?oc=5\" target=\"_blank\">JD Vance declares end of globalism as he hones populist pitch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "JD万斯在磨练民粹主义立场时宣布全球主义的终结"
+        },
+        {
+          "title": "Anito-cel Shows Durable Disease Control as Multiple Myeloma Data Matures – Company Announcement - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWgwVnBtVmZKd0lVcXZ0ZTJZSEszWm1OMldvT0c1UEZ1Vnh3Wl9oTFM2QTRsZkI0Zl9ib2VoVm9lbnU1ejJsQW54anRBU09iVWJuWTMtNS1GWmpMTHZSM2ZQRDRSeEV0NUdKZmRVbTN0Yl9VU0tNelBLVjlyLVlHRDNJZHJPZ1FZZThOYXBIQnZ2WUwxRUNjSHhNc1IwZENGS2hCcFdR?oc=5",
+          "published": "Sat, 12 Dec 2026 20:03:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQWWgwVnBtVmZKd0lVcXZ0ZTJZSEszWm1OMldvT0c1UEZ1Vnh3Wl9oTFM2QTRsZkI0Zl9ib2VoVm9lbnU1ejJsQW54anRBU09iVWJuWTMtNS1GWmpMTHZSM2ZQRDRSeEV0NUdKZmRVbTN0Yl9VU0tNelBLVjlyLVlHRDNJZHJPZ1FZZThOYXBIQnZ2WUwxRUNjSHhNc1IwZENGS2hCcFdR?oc=5\" target=\"_blank\">Anito-cel Shows Durable Disease Control as Multiple Myeloma Data Matures – Company Announcement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "随着多发性骨髓瘤数据的成熟，Anito-cel 显示出持久的疾病控制能力 – 公司公告"
+        },
+        {
+          "title": "Rigel Presents Updated Data from the Ongoing Phase 1b Study Evaluating R289 in Patients with Lower-Risk MDS at the 68th ASH Annual Meeting and Exposition – Company Announcement - FT.com - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTlwbTFYaDRWOVViVVRmQV9HV0dSUTNocEpBUzhDQnpyY1UycG9qb0FkeVhnUUxsYllYUVhLN3dhLURHVlROdGh0SWJ1UUt4bHllcmNCZnpOSzR3akhVLUFmaWxsWFZzd2JpNjBIR2JBVmV1dzE2dTVBdUhjMlJMNEZXTThteUZDbGRhVmZmVkk1UVk2Z2c2cg?oc=5",
+          "published": "Sat, 12 Dec 2026 20:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTlwbTFYaDRWOVViVVRmQV9HV0dSUTNocEpBUzhDQnpyY1UycG9qb0FkeVhnUUxsYllYUVhLN3dhLURHVlROdGh0SWJ1UUt4bHllcmNCZnpOSzR3akhVLUFmaWxsWFZzd2JpNjBIR2JBVmV1dzE2dTVBdUhjMlJMNEZXTThteUZDbGRhVmZmVkk1UVk2Z2c2cg?oc=5\" target=\"_blank\">Rigel Presents Updated Data from the Ongoing Phase 1b Study Evaluating R289 in Patients with Lower-Risk MDS at the 68th ASH Annual Meeting and Exposition – Company Announcement - FT.com</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "Rigel 在第 68 届 ASH 年会暨博览会上展示了正在进行的评估 R289 在低风险 MDS 患者中的 1b 期研究的最新数据 – 公司公告 - FT.com"
+        },
+        {
+          "title": "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting – Company Announcement - FT.com - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHJVVmh6M3NxeUdWTFRxN2FRX1RCMllzWXprRGpLRWw2U1dKWlZoQk95VUFicFlTaU1vMXE3bmF3TkpJWHNObHN0MmhqYU5GTVYtNG5mcnVjdXJBVExYTHA1VlV5emQ0S1g5eWFGQVpZb3FjYXJuS29kYVExTmFsWWhxVVFwUm9leGRRaWx1S3did29rTG5KSQ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHJVVmh6M3NxeUdWTFRxN2FRX1RCMllzWXprRGpLRWw2U1dKWlZoQk95VUFicFlTaU1vMXE3bmF3TkpJWHNObHN0MmhqYU5GTVYtNG5mcnVjdXJBVExYTHA1VlV5emQ0S1g5eWFGQVpZb3FjYXJuS29kYVExTmFsWWhxVVFwUm9leGRRaWx1S3did29rTG5KSQ?oc=5\" target=\"_blank\">Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting – Company Announcement - FT.com</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "礼来公司将在 2026 年 ASH 年会上公布其研究性首创 II 型 JAK2 抑制剂治疗既往治疗过的骨髓纤维化患者的 1 期研究结果 – 公司公告 - FT.com"
+        },
+        {
+          "title": "European Business Schools - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVU8tODFFbEZLYWtld1NnWjFHVkxlbUtkQlZaMlI2TFdBUVBlQkxfNHNxSnFfb2F3NTdiN2YzOTJZTGFIOVRtSzNUWmxuNG1UWUx4WWNNSEpDa0p2Y0VnNFVTdksxM3hOS0dnNXlsN182aUt6WFFzc3pGVGFGSzhaYWw2WmtFZ3EzQU9sWnNpdWFuSEVuY1lTLUhSeE85cmtFZXNjNUtIR3huUEM4N2c?oc=5",
+          "published": "Sat, 12 Dec 2026 19:59:25 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVU8tODFFbEZLYWtld1NnWjFHVkxlbUtkQlZaMlI2TFdBUVBlQkxfNHNxSnFfb2F3NTdiN2YzOTJZTGFIOVRtSzNUWmxuNG1UWUx4WWNNSEpDa0p2Y0VnNFVTdksxM3hOS0dnNXlsN182aUt6WFFzc3pGVGFGSzhaYWw2WmtFZ3EzQU9sWnNpdWFuSEVuY1lTLUhSeE85cmtFZXNjNUtIR3huUEM4N2c?oc=5\" target=\"_blank\">European Business Schools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Financial Times</font>",
+          "title_cn": "欧洲商学院"
+        }
+      ]
+    },
+    "cnbc": {
+      "name": "CNBC",
+      "name_cn": "CNBC",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "Abu Dhabi Insider - From research to real-world technology in Abu Dhabi - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRVZ1emVFMGZ2Q1hqamJFR0hyaWtNUjREN3lvQWhTcjF1R2tIVGpNX3dSeGYxTHlIRXk3bTYxSU1ERHluZE5qVDlXancwSVhNbWUxTU9ncEpLM3ZNTlVlR0JWSE1nalk?oc=5",
+          "published": "Sun, 13 Dec 2026 01:21:09 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRVZ1emVFMGZ2Q1hqamJFR0hyaWtNUjREN3lvQWhTcjF1R2tIVGpNX3dSeGYxTHlIRXk3bTYxSU1ERHluZE5qVDlXancwSVhNbWUxTU9ncEpLM3ZNTlVlR0JWSE1nalk?oc=5\" target=\"_blank\">Abu Dhabi Insider - From research to real-world technology in Abu Dhabi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "阿布扎比内幕 - 阿布扎比从研究到现实技术"
+        },
+        {
+          "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wcE45cFljX04xZ1JuaWxhN1lwMV9UNFFTbndEcTdKMHVxcll3MkM0cmhBWUM4d3JSdHFVcUhCSWFnOXFtV3N2TkdLRGxjR3Y1bjBWS3dxb2VlNHo2MFVrTnFOQTFYWURLYjN4cm52QlHSAXZBVV95cUxOQmExcnBOQTBMV1dZekFpazYtTHBlOU4ybXNyRmxBSmRSS1hZSDlWZ3Z0ZnpqdnBZNjZrdXlXeUpMN2drMWdzSVctMTR1SDNoMUgxVmN5amwzdUxxV1NjdFktOWFhZHRtRVUtRFNuYldZUUJpeTZ3?oc=5",
+          "published": "Sat, 12 Dec 2026 23:34:52 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5wcE45cFljX04xZ1JuaWxhN1lwMV9UNFFTbndEcTdKMHVxcll3MkM0cmhBWUM4d3JSdHFVcUhCSWFnOXFtV3N2TkdLRGxjR3Y1bjBWS3dxb2VlNHo2MFVrTnFOQTFYWURLYjN4cm52QlHSAXZBVV95cUxOQmExcnBOQTBMV1dZekFpazYtTHBlOU4ybXNyRmxBSmRSS1hZSDlWZ3Z0ZnpqdnBZNjZrdXlXeUpMN2drMWdzSVctMTR1SDNoMUgxVmN5amwzdUxxV1NjdFktOWFhZHRtRVUtRFNuYldZUUJpeTZ3?oc=5\" target=\"_blank\">PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "据《华尔街日报》报道，百事公司董事会将考虑接替首席执行官拉瓜塔的候选人"
+        },
+        {
+          "title": "Politics & Policy - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBCcTJ0bk5NR0MxQm1nN1huNDA5SFFUempud3lQckcyeHR1RFhfRVdkZ19jRTBseDJIbHpobzZTRUlFQlM0?oc=5",
+          "published": "Sat, 12 Dec 2026 22:17:38 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTFBCcTJ0bk5NR0MxQm1nN1huNDA5SFFUempud3lQckcyeHR1RFhfRVdkZ19jRTBseDJIbHpobzZTRUlFQlM0?oc=5\" target=\"_blank\">Politics & Policy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "政治与政策"
+        },
+        {
+          "title": "Trump signs funding bill to avoid government shutdown - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5",
+          "published": "Sat, 12 Dec 2026 22:01:53 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5\" target=\"_blank\">Trump signs funding bill to avoid government shutdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "特朗普签署拨款法案以避免政府关门"
+        },
+        {
+          "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VYXdfR25VRzU2WlVPWVdOenhuMHo3R182blJ1RnpXeElOem9FUExsU3QwN2F6anJUZzRwVmdRMnF3U1RETGJCS1NyelZYTHpCZUVOM2djUlAtaUNtZkVMdUw0d3RrVTAwek5wMWxlTGlnUGhrSUHSAXtBVV95cUxPYnlvRFh3OUR6ZHhyZFN3YTFSQ1hEZ0hFb1A5dk1Ib0VKcTJ6RTVrWFVsQUREeFp0a3NDUHJXbzYzSXVsVWhhc05WY3NTS1BabjllTzRxX1owX0wwUU5aRlpidmgzRlJWVlgtbXlpN3N6dTQ2Ui1CY1RiSjg?oc=5",
+          "published": "Sat, 12 Dec 2026 20:49:52 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5VYXdfR25VRzU2WlVPWVdOenhuMHo3R182blJ1RnpXeElOem9FUExsU3QwN2F6anJUZzRwVmdRMnF3U1RETGJCS1NyelZYTHpCZUVOM2djUlAtaUNtZkVMdUw0d3RrVTAwek5wMWxlTGlnUGhrSUHSAXtBVV95cUxPYnlvRFh3OUR6ZHhyZFN3YTFSQ1hEZ0hFb1A5dk1Ib0VKcTJ6RTVrWFVsQUREeFp0a3NDUHJXbzYzSXVsVWhhc05WY3NTS1BabjllTzRxX1owX0wwUU5aRlpidmgzRlJWVlgtbXlpN3N6dTQ2Ui1CY1RiSjg?oc=5\" target=\"_blank\">Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "万斯告诉财富 100 强首席执行官特朗普在移民问题上“赢得了争论”"
+        },
+        {
+          "title": "'Era of globalism is over,' Vance to tell CEOs ahead of G20 - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYThjaVliQ1NKZnFvX2x5UTA0ZFhjZUl1c0pkMVVRZkw1UTI2dVVmOWF3NmdhTFNUMVAyWmR0Yl80THVNOEtkamk0Z1A0amRlZkZBZFBrTkxQM0xLTEFKLVVZX2h3MjhWY2pmOGJFWjBENkw2amZTaGpaNk01Rklzbm8zaXUxRGZCWFNaSWZ0MGN3MUhDMkNjYtIBngFBVV95cUxOQ0stYnBfLURpSDUtTTQxbzhaUjlBLWFtbFp6MThGVVVGeGQ5VVFhZzRGMmhST2JqeWk5SGJzREN2Zmx3cXBfbnNvamZLUlZIZ2JmMmRHM1ZOeV9QNGJWV1RRMjFPaDgxdDhrRkgwbEtBLS1EV003M29hX2NXM2Z0a1IySXhyZVdDMzRpajZHTEdWUE1XYzAtTWtDbThRQQ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:49:52 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPYThjaVliQ1NKZnFvX2x5UTA0ZFhjZUl1c0pkMVVRZkw1UTI2dVVmOWF3NmdhTFNUMVAyWmR0Yl80THVNOEtkamk0Z1A0amRlZkZBZFBrTkxQM0xLTEFKLVVZX2h3MjhWY2pmOGJFWjBENkw2amZTaGpaNk01Rklzbm8zaXUxRGZCWFNaSWZ0MGN3MUhDMkNjYtIBngFBVV95cUxOQ0stYnBfLURpSDUtTTQxbzhaUjlBLWFtbFp6MThGVVVGeGQ5VVFhZzRGMmhST2JqeWk5SGJzREN2Zmx3cXBfbnNvamZLUlZIZ2JmMmRHM1ZOeV9QNGJWV1RRMjFPaDgxdDhrRkgwbEtBLS1EV003M29hX2NXM2Z0a1IySXhyZVdDMzRpajZHTEdWUE1XYzAtTWtDbThRQQ?oc=5\" target=\"_blank\">'Era of globalism is over,' Vance to tell CEOs ahead of G20</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "万斯在 G20 峰会前向首席执行官们表示，“全球化时代已经结束”"
+        },
+        {
+          "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVkwbGdkcUZ1cDdaYTNCbWlGQTFvWkd3eVFOU3k1QkNNand6MzNQY0hWalRHUzZfd1Zhd3QtUnQxeXZXNDRIUmtUNGNLR1JYeVoyYjllREFuVDdUcjBpdDNaQXdwZFNENENKTUNwWHV1ZmNaQlcxMWtucWNnSTQtWnVwSF9DQlpuQ3FzbjJySWZfTzYzdVo1RUwxMDRyZnNQVFdTMtIBqgFBVV95cUxPSURRa294Rl9yM1lYTlp4MXZsUnY2R0FTaXRmeVBYV01XVV96cGpZR0kwc0NDWU13NzVDTVE0anJzTHhGaHFsN2FCQlh6aExDMHd5Q2R0M1I5cFlCQlBZRXZGcmtLT1ZPazVhRFlSQ3Q0bjQxMVJLcnFrZ05CWmxVZDJiWlpEa2hnZkRsZ25XUFY1Q2NKMnJ0cGRlclAyTlNrS0E2dWNDNFhIUQ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:42:19 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVkwbGdkcUZ1cDdaYTNCbWlGQTFvWkd3eVFOU3k1QkNNand6MzNQY0hWalRHUzZfd1Zhd3QtUnQxeXZXNDRIUmtUNGNLR1JYeVoyYjllREFuVDdUcjBpdDNaQXdwZFNENENKTUNwWHV1ZmNaQlcxMWtucWNnSTQtWnVwSF9DQlpuQ3FzbjJySWZfTzYzdVo1RUwxMDRyZnNQVFdTMtIBqgFBVV95cUxPSURRa294Rl9yM1lYTlp4MXZsUnY2R0FTaXRmeVBYV01XVV96cGpZR0kwc0NDWU13NzVDTVE0anJzTHhGaHFsN2FCQlh6aExDMHd5Q2R0M1I5cFlCQlBZRXZGcmtLT1ZPazVhRFlSQ3Q0bjQxMVJLcnFrZ05CWmxVZDJiWlpEa2hnZkRsZ25XUFY1Q2NKMnJ0cGRlclAyTlNrS0E2dWNDNFhIUQ?oc=5\" target=\"_blank\">Social Security Administration cuts off some computer connections from states amid cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "社会保障管理局因网络攻击切断了与各州的部分计算机连接"
+        },
+        {
+          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5",
+          "published": "Sat, 12 Dec 2026 20:28:14 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPV2lvMFNYZVJfMC1laDNBdGFrN1JZYkdlNGZBS3I4eWFHdXQtandOTVA4cUdVc016STFaQkN3SHh2Um5QVXVpTWwwcUxOMFhhWDYzbWRBY2FGSDYzajFLUkM0MlhseHp2WnpNRDFqOUhrSDB1TElBbTVRMGpqNHdLdWxaT0NTaXREZHAtS2Y3MEdKVTVDWm9WcHp6cnc5S2l2NUHSAacBQVVfeXFMTXBJWFdUcFZrdHB4U1l2ZGdmNG1ES2hHc2dyUTNCSGE3TEw3LUVIY0tZVm9FYXlUR0RPcnI5UlcwSzZFTUJUNDJNcWhXbWxNbjdBMXZwV1dodW03enZGT3JWem9oczJQUHFrS1RpeW4yNVlTaGF4QVRLTVdPRDFQOGlsS1JRNXQxOUpwY2lmcEpzQ0tzOFJURU5pYXZrbHlxUU9CMktVd1E?oc=5\" target=\"_blank\">Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "特朗普预计将签署越南贸易协议并在G20峰会上会见中国习近平"
+        },
+        {
+          "title": "Thea Lawson - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96UjQ5STREbEdMSHhqLWRxN0ZYUUM3dVFocUZqNlpqQmlRWDFZOGJQWExQb0VzTDlzbjdGOG1Mdk9jdnpiS19tRg?oc=5",
+          "published": "Sat, 12 Dec 2026 18:00:07 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE96UjQ5STREbEdMSHhqLWRxN0ZYUUM3dVFocUZqNlpqQmlRWDFZOGJQWExQb0VzTDlzbjdGOG1Mdk9jdnpiS19tRg?oc=5\" target=\"_blank\">Thea Lawson</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "西娅·劳森"
+        },
+        {
+          "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXpZRnJKbUZYMjRkM0JmT01pUTZEdVNOTTdpamV2VFBaUFJIRDhQb2tYZ2tXd18yckZtWlA2QVZteHE4R0lKZmNheXJ2S016WU1FQUNtMkptd0h4U2lpWFFrdjlWT1JYeXpFZ2s2UEF6MUtPVzVpZXRYNmhmWU5nazhqd3lTTlVKSG5NNU8yaml4NHphN3ZNcHRKRTZhOVh1M0pJSXpKS23SAa4BQVVfeXFMTlVxS3FjN3RfdG1oaU5seFdwYlQwUXh0X1dLWkhGYS1CUFFLWG1KWWRMNDN2c0tsNmo0c2pBWk9FMFZXXzZicGFERGpGOS1Xa1J4N1YySU1Kb2tZalFCTzc0UFQ4QUtGMG1BZGg0X2gtVXB0OWM3WGRYb2VnNExkc1plWFpTZ09KVWs5V1pCN1AxcU96V2I3TXNscFI5ZDIyQ215RUNCZHIzWm5ON1h3?oc=5",
+          "published": "Sat, 12 Dec 2026 18:00:01 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXpZRnJKbUZYMjRkM0JmT01pUTZEdVNOTTdpamV2VFBaUFJIRDhQb2tYZ2tXd18yckZtWlA2QVZteHE4R0lKZmNheXJ2S016WU1FQUNtMkptd0h4U2lpWFFrdjlWT1JYeXpFZ2s2UEF6MUtPVzVpZXRYNmhmWU5nazhqd3lTTlVKSG5NNU8yaml4NHphN3ZNcHRKRTZhOVh1M0pJSXpKS23SAa4BQVVfeXFMTlVxS3FjN3RfdG1oaU5seFdwYlQwUXh0X1dLWkhGYS1CUFFLWG1KWWRMNDN2c0tsNmo0c2pBWk9FMFZXXzZicGFERGpGOS1Xa1J4N1YySU1Kb2tZalFCTzc0UFQ4QUtGMG1BZGg0X2gtVXB0OWM3WGRYb2VnNExkc1plWFpTZ09KVWs5V1pCN1AxcU96V2I3TXNscFI5ZDIyQ215RUNCZHIzWm5ON1h3?oc=5\" target=\"_blank\">'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "“不要爬到办公桌下”的情况，但随着增长恐慌担忧加剧，骏利亨德森投资者发出牛市警告"
+        },
+        {
+          "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUJGQVlRSTRkdjcxSnJCeFpMRlRzVER5alE3SWxxV2dNMHhhV0hTcG1tUWFmMVFTVWxELXpxak1RVG1QUXhBR0JpQWQxSm12dmpVTC1ld0hpVWxud0VSRnhCYTRPLVpaM3poblliQzFJZHpxR2xTM1R6X2l2blBSUU9Cb3Q3SHE4Z3pia1BxMGctcEpmUUdpRHZUZ2tMTUMwQ0dvbtIBqgFBVV95cUxNTUF5SEt1YXdLWTZNeHhaNmNyOTN3NFYxajZnMFdXYnZnOWpQVDE3Wlc2eFdZRmJIOUlOalpoaUQ1ZTlGb0FyZGk2dXhXWUVHQTBETFJBSUxfb2tMRjZmcWlhLU95dEEzam4xUkJibFZKUEdXcVlMUzl2TEZCemNOQkd2b1dhbEkwblRlU01ZTjlXWlZwSzkxclVXNnFoLTBSTHZsYlR4bEwwZw?oc=5",
+          "published": "Sat, 12 Dec 2026 16:00:01 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUJGQVlRSTRkdjcxSnJCeFpMRlRzVER5alE3SWxxV2dNMHhhV0hTcG1tUWFmMVFTVWxELXpxak1RVG1QUXhBR0JpQWQxSm12dmpVTC1ld0hpVWxud0VSRnhCYTRPLVpaM3poblliQzFJZHpxR2xTM1R6X2l2blBSUU9Cb3Q3SHE4Z3pia1BxMGctcEpmUUdpRHZUZ2tMTUMwQ0dvbtIBqgFBVV95cUxNTUF5SEt1YXdLWTZNeHhaNmNyOTN3NFYxajZnMFdXYnZnOWpQVDE3Wlc2eFdZRmJIOUlOalpoaUQ1ZTlGb0FyZGk2dXhXWUVHQTBETFJBSUxfb2tMRjZmcWlhLU95dEEzam4xUkJibFZKUEdXcVlMUzl2TEZCemNOQkd2b1dhbEkwblRlU01ZTjlXWlZwSzkxclVXNnFoLTBSTHZsYlR4bEwwZw?oc=5\" target=\"_blank\">'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "“不是一个半空的市场”：Pimco 将固定收益 ETF 视为应对波动性的关键工具"
+        },
+        {
+          "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkNkckZhUWsxZUZhaVhWd0RqNG1kQlZFRW9ZTzFvT2R1U2JLRXpFNG8xWktUaUVGMzVQR2xZa1JaV0pNU2xlcXBMR1luQzJhOFZ2T2MyWHZXS0xHaDVvcjJnRk9odDFNdzd5aTlYbmViU0IzLWxNMnNPUlJnOEloY1JVN1NTeWhSaFYxTHlOSkJKdmdjNmVkOEhId1pPaXdZTXhjREg2cVhCa2xKZlhONWRaRWUtNncxQ0RtTEY1X2JGbFNwX1RqUkUyOHpSd2JHWWc?oc=5",
+          "published": "Sat, 12 Dec 2026 15:33:14 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkNkckZhUWsxZUZhaVhWd0RqNG1kQlZFRW9ZTzFvT2R1U2JLRXpFNG8xWktUaUVGMzVQR2xZa1JaV0pNU2xlcXBMR1luQzJhOFZ2T2MyWHZXS0xHaDVvcjJnRk9odDFNdzd5aTlYbmViU0IzLWxNMnNPUlJnOEloY1JVN1NTeWhSaFYxTHlOSkJKdmdjNmVkOEhId1pPaXdZTXhjREg2cVhCa2xKZlhONWRaRWUtNncxQ0RtTEY1X2JGbFNwX1RqUkUyOHpSd2JHWWc?oc=5\" target=\"_blank\">AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "人工智能融资担忧和鹰派美联储重创股市。这是我们购买和出售的东西"
+        },
+        {
+          "title": "Belgium's prime minister resigns after failing to break budget deadlock - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ya3NPa1dkT0R1aUpMXy1GaVRaOTRnVWJjenhwc3ZmV1JRN21qQlR4b2JWMktuZzdSNWNjb0FuMWdWSVZFUmZnQXJtcWdSbnFnOXJUYVY5WkhZdndxdW5Yb1FkRVBZdkJvLVljUmN3MEJNOXNxZUxWN3hHemN3RmvSAYQBQVVfeXFMUFFBVDNycTlsVHZuWTZIaHdkTS1WajlCdHJWX2toN25rOW05WUxqNEdCcmhXOWlZckJZWWVRMGxabFZZWk5VR1BJWnh5eHYtREI1U1BIQ3RiNTdqZGJJOGxJRElVNUt6U1NWQWRSdW5TMEE2THhWVXZ5SXI4Z21Hd1Y5V3li?oc=5",
+          "published": "Sat, 12 Dec 2026 14:54:49 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ya3NPa1dkT0R1aUpMXy1GaVRaOTRnVWJjenhwc3ZmV1JRN21qQlR4b2JWMktuZzdSNWNjb0FuMWdWSVZFUmZnQXJtcWdSbnFnOXJUYVY5WkhZdndxdW5Yb1FkRVBZdkJvLVljUmN3MEJNOXNxZUxWN3hHemN3RmvSAYQBQVVfeXFMUFFBVDNycTlsVHZuWTZIaHdkTS1WajlCdHJWX2toN25rOW05WUxqNEdCcmhXOWlZckJZWWVRMGxabFZZWk5VR1BJWnh5eHYtREI1U1BIQ3RiNTdqZGJJOGxJRElVNUt6U1NWQWRSdW5TMEE2THhWVXZ5SXI4Z21Hd1Y5V3li?oc=5\" target=\"_blank\">Belgium's prime minister resigns after failing to break budget deadlock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "比利时总理因未能打破预算僵局而辞职"
+        },
+        {
+          "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObDlUQzB2dG1iclV4ZDJKeDRodDBUUlpCbmdDYnNJS2d6ajlrTlhtWjJQcDQ1QlVpQVE2ZnljbjdDNURUMW1Yd2U3UHNwNEN3ZUI1c19ublZVX1dCaDNOblZCeGt3Q1ZJbXY5aG9acDZ5bHFET0IyWnEzRTZiZkJpVWdFY3RxUHlPY0o5dWI0bEZwRTRneDZOLXl2WklQeXN6Mk1uZXNEOGQ2RkRM0gGyAUFVX3lxTFB3X3V5OEo0Q2pIaHducUFJUUZRa3E5QjNqSHh4dWw5bWViSm1LV2gzRjFGRk53UjNXeGc1S24yOUx2MkZJd3lNVGxuVTJRZnVINEM3aHNYY0l2Y1ZOZ2ZweExKWG5tSWNFWUVIc2FaREZsSkl1Sk1wdlFDYWxkNS1GYXZxOG9QeU5Tc2NfM1Fla1VOVmktZmdHUC1yRU56SzRGVGI5SHEtUjd6T0ZUWHZ3SVE?oc=5",
+          "published": "Sat, 12 Dec 2026 14:30:01 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxObDlUQzB2dG1iclV4ZDJKeDRodDBUUlpCbmdDYnNJS2d6ajlrTlhtWjJQcDQ1QlVpQVE2ZnljbjdDNURUMW1Yd2U3UHNwNEN3ZUI1c19ublZVX1dCaDNOblZCeGt3Q1ZJbXY5aG9acDZ5bHFET0IyWnEzRTZiZkJpVWdFY3RxUHlPY0o5dWI0bEZwRTRneDZOLXl2WklQeXN6Mk1uZXNEOGQ2RkRM0gGyAUFVX3lxTFB3X3V5OEo0Q2pIaHducUFJUUZRa3E5QjNqSHh4dWw5bWViSm1LV2gzRjFGRk53UjNXeGc1S24yOUx2MkZJd3lNVGxuVTJRZnVINEM3aHNYY0l2Y1ZOZ2ZweExKWG5tSWNFWUVIc2FaREZsSkl1Sk1wdlFDYWxkNS1GYXZxOG9QeU5Tc2NfM1Fla1VOVmktZmdHUC1yRU56SzRGVGI5SHEtUjd6T0ZUWHZ3SVE?oc=5\" target=\"_blank\">New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "新的医疗补助工作规则将于 2027 年出台。以下是受影响的人员以及可能获得豁免的人员"
+        },
+        {
+          "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnduakZUTHZWYzc5aG5fTnhZOTJmWkdhZ1JVN0tkTHloOHhlclJDOEtRNWdCWVdoUHBBOElTSDd0cTdEV1YzMDk5UkhCS3F1UEpPalozUzM4czJIQm1pckRWTWdGYzZoaXh6Qm91US1Sa0tSRW1VRWczRmdpb1kzMm0xNGJMNU1Jbng4czNqT2M4dXBUNFdXbC1FaWw1RHdja0VFVDRn0gGrAUFVX3lxTE9DaXUxTVpCNFhTUWNQR3AtZjltUFFoSFJKUmFkNDNxWmVPWHZEUDY1Q3B2ZTd4UHhtRV9FM3p3Q2c2dkNLcDIzRFpNVGxzN1NXSGo1OXB5cXVTN2dmai01QTI3X2NIdkduc21RdEVCdG51c0psSk1Sam13OTNXRU9KS2NyMkxRSWdwTjAxQUg4SkdUaUgwdG9zNDlMZ3o5c0RpRmF1SFZVVnotZw?oc=5",
+          "published": "Sat, 12 Dec 2026 14:30:01 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPTnduakZUTHZWYzc5aG5fTnhZOTJmWkdhZ1JVN0tkTHloOHhlclJDOEtRNWdCWVdoUHBBOElTSDd0cTdEV1YzMDk5UkhCS3F1UEpPalozUzM4czJIQm1pckRWTWdGYzZoaXh6Qm91US1Sa0tSRW1VRWczRmdpb1kzMm0xNGJMNU1Jbng4czNqT2M4dXBUNFdXbC1FaWw1RHdja0VFVDRn0gGrAUFVX3lxTE9DaXUxTVpCNFhTUWNQR3AtZjltUFFoSFJKUmFkNDNxWmVPWHZEUDY1Q3B2ZTd4UHhtRV9FM3p3Q2c2dkNLcDIzRFpNVGxzN1NXSGo1OXB5cXVTN2dmai01QTI3X2NIdkduc21RdEVCdG51c0psSk1Sam13OTNXRU9KS2NyMkxRSWdwTjAxQUg4SkdUaUgwdG9zNDlMZ3o5c0RpRmF1SFZVVnotZw?oc=5\" target=\"_blank\">Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+          "title_cn": "主要客户：我已经好几天没能看到我的 401(k) 了。已故的诺姆·麦克唐纳如何帮助我理解这一切"
+        }
+      ]
+    },
+    "scmp": {
+      "name": "South China Morning Post",
+      "name_cn": "南华早报",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "Rescue under way for 2 construction workers after 5-metre fall in Sham Shui Po - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOamVvR0ttTHJjaGw2Y1d1WTd4NDVMN2NENERoNEJXX2JHbWU0Z0d4V3BQM1JLa0IzSjdzeGlSX3FzZHZSbGlSQzlVQkVhQV9UTGlVMmNTbVhFZWZUbUU1MnF2RlFNZXl3OVZISHpMMkxwRHRWWXpHMmFLQ2JvY1hrYVRwZzItNzRMQUNfLWk4TTFXbDF0cTZITXBKeFhlUUx6V0h5bmtfSGlkQ3Mzd2N5aGFrTU51ZWg1VXFBTGZYNUdyT3BhdndlcnNB0gHKAUFVX3lxTE1iMHNQZXpOQnRfRjdNb3pEMlA0Zi1NUnlKWUJCaTQyaDljTUxyQU9McElnMTdyMnktSWYtY1dCQkxqdDVhclhlTHNvbENoSzJBN1A1U0RybVdmQ21qZm95WExJa01wenE3RTBCaktEQWY1UnNpUE5UTnZDX0I2eGNibFZESmZSQzVfdTJzS2xCbVdPSWh5WWFEcW5KTXA1LUk4N1pLSU5VYmhhV2RTUVkyOU8tVHlYX1JveV9JQzlPcTVNSzluVUE3b3c?oc=5",
+          "published": "Sun, 13 Dec 2026 03:05:04 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOamVvR0ttTHJjaGw2Y1d1WTd4NDVMN2NENERoNEJXX2JHbWU0Z0d4V3BQM1JLa0IzSjdzeGlSX3FzZHZSbGlSQzlVQkVhQV9UTGlVMmNTbVhFZWZUbUU1MnF2RlFNZXl3OVZISHpMMkxwRHRWWXpHMmFLQ2JvY1hrYVRwZzItNzRMQUNfLWk4TTFXbDF0cTZITXBKeFhlUUx6V0h5bmtfSGlkQ3Mzd2N5aGFrTU51ZWg1VXFBTGZYNUdyT3BhdndlcnNB0gHKAUFVX3lxTE1iMHNQZXpOQnRfRjdNb3pEMlA0Zi1NUnlKWUJCaTQyaDljTUxyQU9McElnMTdyMnktSWYtY1dCQkxqdDVhclhlTHNvbENoSzJBN1A1U0RybVdmQ21qZm95WExJa01wenE3RTBCaktEQWY1UnNpUE5UTnZDX0I2eGNibFZESmZSQzVfdTJzS2xCbVdPSWh5WWFEcW5KTXA1LUk4N1pLSU5VYmhhV2RTUVkyOU8tVHlYX1JveV9JQzlPcTVNSzluVUE3b3c?oc=5\" target=\"_blank\">Rescue under way for 2 construction workers after 5-metre fall in Sham Shui Po</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "深水埗2名建筑工人5米高处坠落 救援正在进行中"
+        },
+        {
+          "title": "How Chinese carmakers steer around price-war scrutiny with aggressive incentives - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYldJal8wME5EWnRlOFpOQ1JvYUE0and5U1d3SklVZFRVSUlrVlcyTlZ4eXJSR3kyVG9jeEZUQmh6aXNKZl83SmV6aEUtU09fOEc2aWRGanVSUmM0djVjcVF5RkNsaE1TOEVvU1VxOVhVV256a0VZMnhPcUtLbXVlQnJ6TTduSVNGdlZjUi1qZnljekUzWWdlcEc4aFV3UzNhQURVb1NqTVAzT2p6MC1aUVJNN1gwWUl4LXFrUXFDUWNYM013ZHdRTkhaQkV5bldLZ3EwS1lMT0ZYeGPSAdsBQVVfeXFMT0NnU0xNTEd4ZlV3SElZNXVsaEdrQ2NKeXl0ZE05RTItTElEUlM3WWJoVlMzX0JmUzJ1WHRwelFCWTVfdmtETlZ5LUw4cXY3SkFYekVER1NHTkRfQk0wc0F0TDlKMUl3UG5nTG5BQ1dfdWI3aEdILWVoQ1FXekh6QjhKTC03NHVNRWtWaGU2ZWw3ODlEX3k1a1hMdnJNRWR5N29NYWQ2UG5TNzZxLTNqWGtpZnNfb3pYQThwOS1haWdNZ0o2UXM1TzN0X183dnVsU3BWbWl1Y0NhWFhZ?oc=5",
+          "published": "Sun, 13 Dec 2026 03:00:09 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYldJal8wME5EWnRlOFpOQ1JvYUE0and5U1d3SklVZFRVSUlrVlcyTlZ4eXJSR3kyVG9jeEZUQmh6aXNKZl83SmV6aEUtU09fOEc2aWRGanVSUmM0djVjcVF5RkNsaE1TOEVvU1VxOVhVV256a0VZMnhPcUtLbXVlQnJ6TTduSVNGdlZjUi1qZnljekUzWWdlcEc4aFV3UzNhQURVb1NqTVAzT2p6MC1aUVJNN1gwWUl4LXFrUXFDUWNYM013ZHdRTkhaQkV5bldLZ3EwS1lMT0ZYeGPSAdsBQVVfeXFMT0NnU0xNTEd4ZlV3SElZNXVsaEdrQ2NKeXl0ZE05RTItTElEUlM3WWJoVlMzX0JmUzJ1WHRwelFCWTVfdmtETlZ5LUw4cXY3SkFYekVER1NHTkRfQk0wc0F0TDlKMUl3UG5nTG5BQ1dfdWI3aEdILWVoQ1FXekh6QjhKTC03NHVNRWtWaGU2ZWw3ODlEX3k1a1hMdnJNRWR5N29NYWQ2UG5TNzZxLTNqWGtpZnNfb3pYQThwOS1haWdNZ0o2UXM1TzN0X183dnVsU3BWbWl1Y0NhWFhZ?oc=5\" target=\"_blank\">How Chinese carmakers steer around price-war scrutiny with aggressive incentives</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "中国汽车制造商如何通过积极的激励措施规避价格战审查"
+        },
+        {
+          "title": "Hong Kong raises second rainstorm signal in 5 days as wet December continues - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMXZIZ2tJc2xjLS1ZZVdzWVM2SDh4SkFCT2ZvYmlMTHF1NHRCMWhSZUFUVzdIMEVGREUzZjdKTEQ2dmQ5ajh3Z09qTXFYbXRxVHN4Ui0xNkRjblhwYlhUOHNycmV6MEtZMXU1ZzB2UVExRGYwazVITDFQQ3BBeHAxSHp0WTRIUTUzQVd6V2NaREs0QVVGYmwwVjh3V0tLNEVRR3BGc0NPZmhQY1RvclFZWFFqMlZsYnY4X0NGTjVXbW1xejloSFdTXzhMYWxvd9IBzgFBVV95cUxPX2g5M2NOcENuNE50QWpTWEZVaVJ5YWF6ZmtINkc5anJoRk1ZTF9xdWFXajhKZkJta0FSazNjXzJyaWMzNURaZU1uR1ZVRmtEcnNPS2I2dUlGeW1mbk1BZDVYUHRkTXJxZXJNazF2dncxQ25VX3Z6NUpCWlhHLVJHT3BUX1NQRzZ1T0dRbFpxb3FJTDdjVVEwVkFsMjUxU0ItbzZhUW10aVFBajBEZnhZX2UxTGFGQzl6bngxb1JuM0NSMzJrYk5kelpKVEgxUQ?oc=5",
+          "published": "Sun, 13 Dec 2026 02:29:45 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQMXZIZ2tJc2xjLS1ZZVdzWVM2SDh4SkFCT2ZvYmlMTHF1NHRCMWhSZUFUVzdIMEVGREUzZjdKTEQ2dmQ5ajh3Z09qTXFYbXRxVHN4Ui0xNkRjblhwYlhUOHNycmV6MEtZMXU1ZzB2UVExRGYwazVITDFQQ3BBeHAxSHp0WTRIUTUzQVd6V2NaREs0QVVGYmwwVjh3V0tLNEVRR3BGc0NPZmhQY1RvclFZWFFqMlZsYnY4X0NGTjVXbW1xejloSFdTXzhMYWxvd9IBzgFBVV95cUxPX2g5M2NOcENuNE50QWpTWEZVaVJ5YWF6ZmtINkc5anJoRk1ZTF9xdWFXajhKZkJta0FSazNjXzJyaWMzNURaZU1uR1ZVRmtEcnNPS2I2dUlGeW1mbk1BZDVYUHRkTXJxZXJNazF2dncxQ25VX3Z6NUpCWlhHLVJHT3BUX1NQRzZ1T0dRbFpxb3FJTDdjVVEwVkFsMjUxU0ItbzZhUW10aVFBajBEZnhZX2UxTGFGQzl6bngxb1JuM0NSMzJrYk5kelpKVEgxUQ?oc=5\" target=\"_blank\">Hong Kong raises second rainstorm signal in 5 days as wet December continues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "十二月持续潮湿，香港五天内第二次发出暴雨信号"
+        },
+        {
+          "title": "‘Marrying herself’: dying Chinese woman, 22, holds own wedding-funeral, moves millions - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVmprY2Vwb2ctTllwcFNMOXFJaThwT2NLRXJSV1YtbGY0YldIb3dhMVNlRzVfRFREOXFoaldlaUxjWmZZV2Utd2lWZU1ESFJsTWlDeWJpUE56c2NaSVBUNDI3YXl5MmJPWFp0TWZhNXZreG5mY1ppSkdkNnZxMFRJRVdnRkFaX241ZndsOGdpckFjZjBXcThFUDJLZGg3ZUFCakZoYkhtLTJ5ZDZiX2dBQUw5TEN6Vlgzem9zMzlBQVh2X3JtVnpfNnNIYWJzN25ma1MxR2NGUDJ4UEFadlFlenN2Rk5RRmViazhaR21pUnbSAfABQVVfeXFMUE5MZjV4eEVaWGt3ZHZMb3VNbkxvVW9oLTFVR2xNUDgxSjk3c04zOVhlVTR2MzVHb0xKZmJIcmFUeHhNQmFyMjZHVjFicFAzNTVoQ3l5aUtLU0V0ajFYYm5jOF9HZGxwLWdSY3liaVVLNTB6ejNwdzZVMnhhd1FIeXpQWU5GTUwyU2pocVhWaDlXTTRoMDZ6ZlFMZHBHWFYtMjE4R0dpQjZid3ctdUlaSVRBNGhMLXBMZG9IeEpFX094ZWhXSDhvSTk4b0piSC1RQkl6bTRpVnU5cS14WGIwcTktcVJiNHhOLXl5ckxLdlRw?oc=5",
+          "published": "Sun, 13 Dec 2026 02:20:06 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVmprY2Vwb2ctTllwcFNMOXFJaThwT2NLRXJSV1YtbGY0YldIb3dhMVNlRzVfRFREOXFoaldlaUxjWmZZV2Utd2lWZU1ESFJsTWlDeWJpUE56c2NaSVBUNDI3YXl5MmJPWFp0TWZhNXZreG5mY1ppSkdkNnZxMFRJRVdnRkFaX241ZndsOGdpckFjZjBXcThFUDJLZGg3ZUFCakZoYkhtLTJ5ZDZiX2dBQUw5TEN6Vlgzem9zMzlBQVh2X3JtVnpfNnNIYWJzN25ma1MxR2NGUDJ4UEFadlFlenN2Rk5RRmViazhaR21pUnbSAfABQVVfeXFMUE5MZjV4eEVaWGt3ZHZMb3VNbkxvVW9oLTFVR2xNUDgxSjk3c04zOVhlVTR2MzVHb0xKZmJIcmFUeHhNQmFyMjZHVjFicFAzNTVoQ3l5aUtLU0V0ajFYYm5jOF9HZGxwLWdSY3liaVVLNTB6ejNwdzZVMnhhd1FIeXpQWU5GTUwyU2pocVhWaDlXTTRoMDZ6ZlFMZHBHWFYtMjE4R0dpQjZid3ctdUlaSVRBNGhMLXBMZG9IeEpFX094ZWhXSDhvSTk4b0piSC1RQkl6bTRpVnU5cS14WGIwcTktcVJiNHhOLXl5ckxLdlRw?oc=5\" target=\"_blank\">‘Marrying herself’: dying Chinese woman, 22, holds own wedding-funeral, moves millions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "“嫁给自己”：22岁中国垂死女子举办自己的婚礼和葬礼，感动数百万人"
+        },
+        {
+          "title": "‘Marrying herself’: dying Chinese woman, 22, holds own wedding-funeral, moves millions - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOU3JMNXdfRnhnT0tYU3I0YWo4dWw4c0l5a0FNMFp0ZVlqTFBYYkJKYWRXTVJubE1FRk5JOWRuQnVtSGVGbW1vc3FyaGhsYjVVd3BqOVRlSEFISlhnQUJ4NWhKWHhPaFVpZkk5RzRHWWdpVXo1QzdiUUt5dEpiWEw1YV9DT1BYLXdCSTk2NjBqSHFmYkdDNXJaWXd5Nk41WWVEa0tlRFI3MEFvZnhIWnl1d1drYi1wNVNyMUh1TVViSFEzN2k2bTFjNUhYc3lZR3N0MlVaeG5HVUdlaXJFOVZvUTJVYXBkeU94WndFNnF3RmtOM0o4a1cwcFZIWVBPVjBa0gHwAUFVX3lxTFBOTGY1eHhFWlhrd2R2TG91TW5Mb1VvaC0xVUdsTVA4MUo5N3NOMzlYZVU0djM1R29MSmZiSHJhVHh4TUJhcjI2R1YxYnBQMzU1aEN5eWlLS1NFdGoxWGJuYzhfR2RscC1nUmN5YmlVSzUwenozcHc2VTJ4YXdRSHl6UFlORk1MMlNqaHFYVmg5V000aDA2emZRTGRwR1hWLTIxOEdHaUI2Ynd3LXVJWklUQTRoTC1wTGRvSHhKRV9PeGVoV0g4b0k5OG9KYkgtUUJJem00aVZ1OXEteFhiMHE5LXFSYjR4Ti15eXJMS3ZUcA?oc=5",
+          "published": "Sun, 13 Dec 2026 02:20:06 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxOU3JMNXdfRnhnT0tYU3I0YWo4dWw4c0l5a0FNMFp0ZVlqTFBYYkJKYWRXTVJubE1FRk5JOWRuQnVtSGVGbW1vc3FyaGhsYjVVd3BqOVRlSEFISlhnQUJ4NWhKWHhPaFVpZkk5RzRHWWdpVXo1QzdiUUt5dEpiWEw1YV9DT1BYLXdCSTk2NjBqSHFmYkdDNXJaWXd5Nk41WWVEa0tlRFI3MEFvZnhIWnl1d1drYi1wNVNyMUh1TVViSFEzN2k2bTFjNUhYc3lZR3N0MlVaeG5HVUdlaXJFOVZvUTJVYXBkeU94WndFNnF3RmtOM0o4a1cwcFZIWVBPVjBa0gHwAUFVX3lxTFBOTGY1eHhFWlhrd2R2TG91TW5Mb1VvaC0xVUdsTVA4MUo5N3NOMzlYZVU0djM1R29MSmZiSHJhVHh4TUJhcjI2R1YxYnBQMzU1aEN5eWlLS1NFdGoxWGJuYzhfR2RscC1nUmN5YmlVSzUwenozcHc2VTJ4YXdRSHl6UFlORk1MMlNqaHFYVmg5V000aDA2emZRTGRwR1hWLTIxOEdHaUI2Ynd3LXVJWklUQTRoTC1wTGRvSHhKRV9PeGVoV0g4b0k5OG9KYkgtUUJJem00aVZ1OXEteFhiMHE5LXFSYjR4Ti15eXJMS3ZUcA?oc=5\" target=\"_blank\">‘Marrying herself’: dying Chinese woman, 22, holds own wedding-funeral, moves millions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "“嫁给自己”：22岁中国垂死女子举办自己的婚礼和葬礼，感动数百万人"
+        },
+        {
+          "title": "When will China’s 19-seat electric plane enter commercial service? - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjVKc2JrQ3dxdGJnWi1TRmtETFRFT1ZCQV9IOExrbC05RjJMRUNjSVN0TjB0cXFLRGdGLTBhYmxBZUcxTFRPYzVHX0NvRzI0aUFJbWJ3TXhOQmNiTThCU3FQNGsyclVsN2hZUUFlalhDaEdTQTgzRVFDUC12R08tWXAzTXVTOFIzWkkzQ3lXaU4xbE1zaU5CZXdiVkdPbzNTc3RoRVFncUxzTFU4T1RId1ZfaTRPcTBFV2pJd1k1ZDUtNFhpR0h1SHcwTlU5d9IBzgFBVV95cUxQSFNEd29QTlVUZ2V3RUREa29IdjA3QmFLOS02S18tcUlSRE9fSU5qVW94TFgtN2ZEaWZ4bkxoMmNmUG9RQlhDTFQwU2Y2NndjT25zZzUtVEVpSEllanlqSW4ySUV2RXJLNElvN1pwcnhGQ0g2bjhJWkV6V2o5TENoRVhGUlVBa1dLQmlXUkZXbENPbnNkV0dQdGk2d1ZMZElpVmg0NmhsVy1Oc1Rxcm5GQmxDM1JPdkl3Z3BrdThCOURZTmhwc20yNmIxM2hoUQ?oc=5",
+          "published": "Sun, 13 Dec 2026 02:00:07 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPTjVKc2JrQ3dxdGJnWi1TRmtETFRFT1ZCQV9IOExrbC05RjJMRUNjSVN0TjB0cXFLRGdGLTBhYmxBZUcxTFRPYzVHX0NvRzI0aUFJbWJ3TXhOQmNiTThCU3FQNGsyclVsN2hZUUFlalhDaEdTQTgzRVFDUC12R08tWXAzTXVTOFIzWkkzQ3lXaU4xbE1zaU5CZXdiVkdPbzNTc3RoRVFncUxzTFU4T1RId1ZfaTRPcTBFV2pJd1k1ZDUtNFhpR0h1SHcwTlU5d9IBzgFBVV95cUxQSFNEd29QTlVUZ2V3RUREa29IdjA3QmFLOS02S18tcUlSRE9fSU5qVW94TFgtN2ZEaWZ4bkxoMmNmUG9RQlhDTFQwU2Y2NndjT25zZzUtVEVpSEllanlqSW4ySUV2RXJLNElvN1pwcnhGQ0g2bjhJWkV6V2o5TENoRVhGUlVBa1dLQmlXUkZXbENPbnNkV0dQdGk2d1ZMZElpVmg0NmhsVy1Oc1Rxcm5GQmxDM1JPdkl3Z3BrdThCOURZTmhwc20yNmIxM2hoUQ?oc=5\" target=\"_blank\">When will China’s 19-seat electric plane enter commercial service?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "中国19座电动飞机何时投入商用？"
+        },
+        {
+          "title": "‘Globalism is over’, US vice-president tells pre-G20 business round table - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTBHZi05V1FiQklrVUpLVmZNMGdlRVpNSTg4aXZFTW5TOHpYSE9nbFhrRHE1NlFrMW1GN3gtRjV1NFNvZ0V0OWZ6SWkzeTU1S0dYeGhRLUl3emlWWVc1THhJWmNHTWc2VldmNGJsVFBKNW5mQ1FYUjF2VThKOFJhMzkyMHpLQl8tUnZlNHhsaHUtUDl2R2lEVnBfdVNBWXY4c1Etd1JMaWxFN2NsRUtndm95Z2NIS1E4TXpXbzJGOGhpZVItREluUTRpeERqMDBxdWxYd1ROc0lGbkZOekd1VkRpSQ?oc=5",
+          "published": "Sun, 13 Dec 2026 01:55:43 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTBHZi05V1FiQklrVUpLVmZNMGdlRVpNSTg4aXZFTW5TOHpYSE9nbFhrRHE1NlFrMW1GN3gtRjV1NFNvZ0V0OWZ6SWkzeTU1S0dYeGhRLUl3emlWWVc1THhJWmNHTWc2VldmNGJsVFBKNW5mQ1FYUjF2VThKOFJhMzkyMHpLQl8tUnZlNHhsaHUtUDl2R2lEVnBfdVNBWXY4c1Etd1JMaWxFN2NsRUtndm95Z2NIS1E4TXpXbzJGOGhpZVItREluUTRpeERqMDBxdWxYd1ROc0lGbkZOekd1VkRpSQ?oc=5\" target=\"_blank\">‘Globalism is over’, US vice-president tells pre-G20 business round table</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "美国副总统在 G20 商业圆桌会议前表示，“全球化已经结束”"
+        },
+        {
+          "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
+          "published": "Sun, 13 Dec 2026 01:53:10 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5\" target=\"_blank\">Canada seals India trade deal after China outreach, as Trump tariff threat looms</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "特朗普关税威胁迫在眉睫，加拿大在与中国接触后与印度达成贸易协议"
+        },
+        {
+          "title": "Being Chinese | Please don’t weaponise Jacky Liang as a symbol for or against anyone - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVJoUmdsRzNBem82QjhNaUdxZDFkSndGT29rb3BJOFk0YmtKeU5EQ1BsTUdMR216OWJPMm91Z1BrT1RkTGZCelc2ZGJ2cy01ZzNKRXB3eDBVZFlJcmZlVmhlRGdOeXVtNjgySU9ISkU1WGFCVFJNOEkzWFp4MXU2TkNDeFRXR1FsaDVnSlR6T2VIV0gyVVoyRms5cGpHODRHS3ZBb3l6dmRmeHE4dXRqSDB1ZGk3Mmdx?oc=5",
+          "published": "Sun, 13 Dec 2026 01:30:08 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVJoUmdsRzNBem82QjhNaUdxZDFkSndGT29rb3BJOFk0YmtKeU5EQ1BsTUdMR216OWJPMm91Z1BrT1RkTGZCelc2ZGJ2cy01ZzNKRXB3eDBVZFlJcmZlVmhlRGdOeXVtNjgySU9ISkU1WGFCVFJNOEkzWFp4MXU2TkNDeFRXR1FsaDVnSlR6T2VIV0gyVVoyRms5cGpHODRHS3ZBb3l6dmRmeHE4dXRqSDB1ZGk3Mmdx?oc=5\" target=\"_blank\">Being Chinese | Please don’t weaponise Jacky Liang as a symbol for or against anyone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "做中国人 |请不要将梁学友当作支持或反对任何人的象征"
+        },
+        {
+          "title": "Trump tells Zelensky to go to Russia and ‘get the deal done’ with Putin - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON25aWVVrOTc0SkVwTERDem1DU2IzOGhGcm9vMVA4TlhhVklFZ1hUNWNCRVhFWlBOZnhCTV9vMGNkbnQ0RXBDcFVEek51Nk43MGctOFJoajgxVkZhbVRmWVNWY2VPalZKa0RWRW8wQUF6WnR4anBOOUpyX2U0d055ZlBMZlo0SXl2eU9uNjJmTUhiaGJVR01vazNuMXJJYnZ4b3lvLWhBZHp2eGJMWFJkdThkaWFTbHY3ekFlVmU1Y05PNEZYa0RwOWxIVlZ3SzJN?oc=5",
+          "published": "Sun, 13 Dec 2026 01:21:56 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxON25aWVVrOTc0SkVwTERDem1DU2IzOGhGcm9vMVA4TlhhVklFZ1hUNWNCRVhFWlBOZnhCTV9vMGNkbnQ0RXBDcFVEek51Nk43MGctOFJoajgxVkZhbVRmWVNWY2VPalZKa0RWRW8wQUF6WnR4anBOOUpyX2U0d055ZlBMZlo0SXl2eU9uNjJmTUhiaGJVR01vazNuMXJJYnZ4b3lvLWhBZHp2eGJMWFJkdThkaWFTbHY3ekFlVmU1Y05PNEZYa0RwOWxIVlZ3SzJN?oc=5\" target=\"_blank\">Trump tells Zelensky to go to Russia and ‘get the deal done’ with Putin</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "特朗普告诉泽连斯基前往俄罗斯并与普京“达成协议”"
+        },
+        {
+          "title": "Exclusive | Rural body hires out building for shows, fan events, raising land grant concerns - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMW94WHZnQjBnRzBQdlFBU25BemtGNDloRlVGVV9VRWNNellZZFFYSmNFM0VRMDdDbk82TDRHdU5CMnhjbmE5c0Q4YWlZN2NKaEI4NU9ta2xRYzBMYkxMdlRxOS1uTWRsLTFzZTU4VU5PejZ6bzZUZ3BWNW55Y2R6TUpOeDBRQWhDWmNJMjQ3a1lCYTRMLTlRNHJSUUt3SjN2N2NWZ2ExNk5ZMThrRG9Tc0VBSm5OODBSQXhEZmlNTWl3aXVCaElnLVJxTDk5WlXSAc8BQVVfeXFMTm9LWTY0b1BfTTZYaC03MElranp2d3RmU0JGLWtNZ1M1UUxISkdJcC0xTnZ1U2lvY2t5cXplT2RCUTIyT2tqa1U2dU0wa0ZKRzFDZUlOeFBKUGxmaGZmVnl5VmFBNThweTBBMnRWaU9pVjJDYTVpeTdDXzExbkpUMFViR3NaVkpHUV9GVnZnRjZsdWFkWkg5Y0g0ai1lSnpvR3c5LTlNVTJVTWlwSFZzcm44VzhsY2lidXhpSFlMNV9yaHRRQ25jelNEeEo0V1Rz?oc=5",
+          "published": "Sun, 13 Dec 2026 01:00:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNMW94WHZnQjBnRzBQdlFBU25BemtGNDloRlVGVV9VRWNNellZZFFYSmNFM0VRMDdDbk82TDRHdU5CMnhjbmE5c0Q4YWlZN2NKaEI4NU9ta2xRYzBMYkxMdlRxOS1uTWRsLTFzZTU4VU5PejZ6bzZUZ3BWNW55Y2R6TUpOeDBRQWhDWmNJMjQ3a1lCYTRMLTlRNHJSUUt3SjN2N2NWZ2ExNk5ZMThrRG9Tc0VBSm5OODBSQXhEZmlNTWl3aXVCaElnLVJxTDk5WlXSAc8BQVVfeXFMTm9LWTY0b1BfTTZYaC03MElranp2d3RmU0JGLWtNZ1M1UUxISkdJcC0xTnZ1U2lvY2t5cXplT2RCUTIyT2tqa1U2dU0wa0ZKRzFDZUlOeFBKUGxmaGZmVnl5VmFBNThweTBBMnRWaU9pVjJDYTVpeTdDXzExbkpUMFViR3NaVkpHUV9GVnZnRjZsdWFkWkg5Y0g0ai1lSnpvR3c5LTlNVTJVTWlwSFZzcm44VzhsY2lidXhpSFlMNV9yaHRRQ25jelNEeEo0V1Rz?oc=5\" target=\"_blank\">Exclusive | Rural body hires out building for shows, fan events, raising land grant concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "独家|农村机构出租建筑物用于演出、粉丝活动，引发土地授予担忧"
+        },
+        {
+          "title": "Goodbye age limits? Signs of a shift in promotion rules for China’s Communist Party - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNckVYLUVUSi0yV01MSGh3Z2Z4NVd4eW8wdVFpYm9xWS1SbHctTG1QNzM4bXphazQyVnh4SDU2akpERTlxc0xYZE8tNzdkekNoc0hSRGs5amFIM3NrMFhKQ0dXRXp1aVNWeThZNXlVQUtVaDd3TjdTekxOYUJMTF9pa2luM2xtQjZPTVpkejhBdHVud2lvZTZYc1ZNRnhXM3pTaU8xRk5MNENvQ0JITFNuTDd0YXZBNkJ4ODdyMEZoZkRhb0960gHEAUFVX3lxTE5UekthV1g2RXBNVWV2UE0ycDU3NllWQUhKTklLOGwycXdmMV81c3FheTZRdU5SVzdvWmEzbk42LUJFZEhxcnV0bVZrNkhBZmRWalBSVnZqTU5QUW9tOHVfcW1nemU3MFNtRmNXbHhybUd2U3kxWi04MF9UWWlvVE9QbGhMUlZPOG5rS1huYnp4Ny1kMmVaVlcyVXFFSERYUEhfVnFrZXJxcm5EeWVtRElBWGU1MzRRYi11S2tVMWJqbzhLLWg?oc=5",
+          "published": "Sun, 13 Dec 2026 01:00:08 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNckVYLUVUSi0yV01MSGh3Z2Z4NVd4eW8wdVFpYm9xWS1SbHctTG1QNzM4bXphazQyVnh4SDU2akpERTlxc0xYZE8tNzdkekNoc0hSRGs5amFIM3NrMFhKQ0dXRXp1aVNWeThZNXlVQUtVaDd3TjdTekxOYUJMTF9pa2luM2xtQjZPTVpkejhBdHVud2lvZTZYc1ZNRnhXM3pTaU8xRk5MNENvQ0JITFNuTDd0YXZBNkJ4ODdyMEZoZkRhb0960gHEAUFVX3lxTE5UekthV1g2RXBNVWV2UE0ycDU3NllWQUhKTklLOGwycXdmMV81c3FheTZRdU5SVzdvWmEzbk42LUJFZEhxcnV0bVZrNkhBZmRWalBSVnZqTU5QUW9tOHVfcW1nemU3MFNtRmNXbHhybUd2U3kxWi04MF9UWWlvVE9QbGhMUlZPOG5rS1huYnp4Ny1kMmVaVlcyVXFFSERYUEhfVnFrZXJxcm5EeWVtRElBWGU1MzRRYi11S2tVMWJqbzhLLWg?oc=5\" target=\"_blank\">Goodbye age limits? Signs of a shift in promotion rules for China’s Communist Party</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "告别年龄限制？中国共产党晋升规则发生转变的迹象"
+        },
+        {
+          "title": "Sun sets on Japan’s ‘cat island’ as its last felines grow old - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5ySnV2N0V0WmFJR24yRkY5dl9KdHVnTzM2NmFCb2VFZFFTS1hOZ1MtOUNEV3l3X2oycEYxMUVTR1JRT2lka1c3VHdELUdLdFZ2NjNFZ0p1QUUyODBXYzFCXzQ2ckg0QVlFSndGRTM4RG9WZG9QX2dvMW1mTkN6VXdubFdQM2tBdGhzMlliX1l4UGdsZldnZTZ4NE9yODJaMGlsRENtY3ppazJQeUpKdWIwZUV1c1JoLVZ5bkJDRE03bU8w?oc=5",
+          "published": "Sun, 13 Dec 2026 01:00:07 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5ySnV2N0V0WmFJR24yRkY5dl9KdHVnTzM2NmFCb2VFZFFTS1hOZ1MtOUNEV3l3X2oycEYxMUVTR1JRT2lka1c3VHdELUdLdFZ2NjNFZ0p1QUUyODBXYzFCXzQ2ckg0QVlFSndGRTM4RG9WZG9QX2dvMW1mTkN6VXdubFdQM2tBdGhzMlliX1l4UGdsZldnZTZ4NE9yODJaMGlsRENtY3ppazJQeUpKdWIwZUV1c1JoLVZ5bkJDRE03bU8w?oc=5\" target=\"_blank\">Sun sets on Japan’s ‘cat island’ as its last felines grow old</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "太阳落山，日本“猫岛”最后一批猫科动物逐渐变老"
+        },
+        {
+          "title": "Global rallies honour Chinese chef Jacky Liang killed in New York subway attack - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1I4WTROVDFWOFVkZ0xmR20wcGRRR3kxdy1sOEQyUVhxZFhuZGpHZXRuS2xGMGlKV1o3OEk0ckNGd3NwYl93MjNkLVQtUVFMNmhoYkw1ZDlhS0ZYeTFtc1o2Y1ZtVHppZU9NZmdzWnpxQlpsNXo2M0Z5aXMybnVGUG53Sl8tTHBqaTZNOVBkazFYT0VGdERfRTczMk5nMktPanJETlBhMUpWNk1PWkhycHJ6Uy1obTNNVmh6ZlBB0gG-AUFVX3lxTE9rdVh1Vl8zazN1N003Qks4UlY4dDJoUnZtWjR2VzdRaTd3UUlQUkYtNmJpWUtwQ0xGYUtKbXJyT1dDdnJDZ0s3V2Y2R0FlV2FicTJsWGk1SkJmWXl0dk9heXo5c2txTWlKX2RLNEw0YWJKc0w4M2RaYjdIY1N0MFEyOXZ5SG5aX2VJNndCZGJyX1drZzRQQV93QlJjVlcxbGZLWWF5d19wRW9zSUZlTGZ3QzRicG92eWZ1d3ZsWVE?oc=5",
+          "published": "Sun, 13 Dec 2026 00:54:36 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1I4WTROVDFWOFVkZ0xmR20wcGRRR3kxdy1sOEQyUVhxZFhuZGpHZXRuS2xGMGlKV1o3OEk0ckNGd3NwYl93MjNkLVQtUVFMNmhoYkw1ZDlhS0ZYeTFtc1o2Y1ZtVHppZU9NZmdzWnpxQlpsNXo2M0Z5aXMybnVGUG53Sl8tTHBqaTZNOVBkazFYT0VGdERfRTczMk5nMktPanJETlBhMUpWNk1PWkhycHJ6Uy1obTNNVmh6ZlBB0gG-AUFVX3lxTE9rdVh1Vl8zazN1N003Qks4UlY4dDJoUnZtWjR2VzdRaTd3UUlQUkYtNmJpWUtwQ0xGYUtKbXJyT1dDdnJDZ0s3V2Y2R0FlV2FicTJsWGk1SkJmWXl0dk9heXo5c2txTWlKX2RLNEw0YWJKc0w4M2RaYjdIY1N0MFEyOXZ5SG5aX2VJNndCZGJyX1drZzRQQV93QlJjVlcxbGZLWWF5d19wRW9zSUZlTGZ3QzRicG92eWZ1d3ZsWVE?oc=5\" target=\"_blank\">Global rallies honour Chinese chef Jacky Liang killed in New York subway attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "全球集会纪念在纽约地铁袭击中丧生的中国厨师梁杰"
+        },
+        {
+          "title": "Playtime’s over: adult money fuels Singapore’s Pokemon boom - South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckM2X3BWYWVqbzNFNm1GaHNubTBhUzZ2WVU3RVlsNEFGM0VmT21BcW1DNEYwUTBFRUx2STlzVGpBOG5uR2JXZ1Fpd2Itb2xOYWJtRk53dzVWOTdKS0dJWkc3ZVl2MW5aSnhGd05LVGlDb0JnR19faWtGQ0xfVFBQd0k4ZGxkeGxQZEMyTmNVdWMzQjN6M2xyakQxekxVamt5YmQ4d1UtcExvZW5IcTBFUzhxVdIBswFBVV95cUxQd056d3Q5U0lTOTRGYlZpT004YXV5NlpkdU44R1FuVTAwa05JUHBIcWQwcGtLaWIyYW9QTWNXY1ZZb1drOWx3TnFOUzNVUUV3THVaejJqb1E1S2J5YXhSODIxV0VjSEpOTERzQXJJQTU3VV9Xc0Q4QTI1N0lwaGRoSl9qc3QzdTdzNGt1alVLczIyNUJ2bmlYejgtTGVnSnhfdFpGcGlMVGxPRmNHeVRtYURTcw?oc=5",
+          "published": "Sun, 13 Dec 2026 00:00:15 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOckM2X3BWYWVqbzNFNm1GaHNubTBhUzZ2WVU3RVlsNEFGM0VmT21BcW1DNEYwUTBFRUx2STlzVGpBOG5uR2JXZ1Fpd2Itb2xOYWJtRk53dzVWOTdKS0dJWkc3ZVl2MW5aSnhGd05LVGlDb0JnR19faWtGQ0xfVFBQd0k4ZGxkeGxQZEMyTmNVdWMzQjN6M2xyakQxekxVamt5YmQ4d1UtcExvZW5IcTBFUzhxVdIBswFBVV95cUxQd056d3Q5U0lTOTRGYlZpT004YXV5NlpkdU44R1FuVTAwa05JUHBIcWQwcGtLaWIyYW9QTWNXY1ZZb1drOWx3TnFOUzNVUUV3THVaejJqb1E1S2J5YXhSODIxV0VjSEpOTERzQXJJQTU3VV9Xc0Q4QTI1N0lwaGRoSl9qc3QzdTdzNGt1alVLczIyNUJ2bmlYejgtTGVnSnhfdFpGcGlMVGxPRmNHeVRtYURTcw?oc=5\" target=\"_blank\">Playtime’s over: adult money fuels Singapore’s Pokemon boom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">South China Morning Post</font>",
+          "title_cn": "游戏时间结束：成人金钱推动新加坡口袋妖怪热潮"
+        }
+      ]
+    },
+    "marketwatch": {
+      "name": "MarketWatch",
+      "name_cn": "MarketWatch",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "MarketWatch: Stock Market News - Financial News - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5",
+          "published": "Sat, 12 Dec 2026 23:39:06 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1BdVhUUlFwZmxHeFhzWGdpZHFTOGFReXUxTUVWR2JYd3d6ZjZBM2FuSWt6eUFSRUUwcTdkRHVrLVB3UQ?oc=5\" target=\"_blank\">MarketWatch: Stock Market News - Financial News</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "MarketWatch：股市新闻 - 财经新闻"
+        },
+        {
+          "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMFN0aDkyTTVkZmkzbnZyeXdXOTAxYW9aUXoyQmpHdFRZN19qT2ZPcXVaUXh5dUt2bFB6ZzVkU2F5S0NxMlQzNUlNbFoxa0RHb3BncFp5S3J3X19KM1JaQk9DNUwteENISGd0QURkbjdPV29qZHNwbGdQWWdSNzlxN3JrQk5WVEdpeEhnc0pYTlhoV0ZTYjhCMUVmdl9NbzVTNHRkUFpYMHFwQ3lyS1JVc0dKdENtZ0RTQXZialBHMW5Ud1g0M1k4WkszbUl4WXhVZ3JN?oc=5",
+          "published": "Sat, 12 Dec 2026 22:45:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMFN0aDkyTTVkZmkzbnZyeXdXOTAxYW9aUXoyQmpHdFRZN19qT2ZPcXVaUXh5dUt2bFB6ZzVkU2F5S0NxMlQzNUlNbFoxa0RHb3BncFp5S3J3X19KM1JaQk9DNUwteENISGd0QURkbjdPV29qZHNwbGdQWWdSNzlxN3JrQk5WVEdpeEhnc0pYTlhoV0ZTYjhCMUVmdl9NbzVTNHRkUFpYMHFwQ3lyS1JVc0dKdENtZ0RTQXZialBHMW5Ud1g0M1k4WkszbUl4WXhVZ3JN?oc=5\" target=\"_blank\">I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "我今年 55 岁，继承了 850,000 美元的 IRA，并以 5.5% 的利率欠下 300,000 美元的房屋贷款。我应该还清抵押贷款吗？"
+        },
+        {
+          "title": "MAXQ Stock Price | Maritime Launch Services Inc. Stock Quote (Canada: Toronto) - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCRjVHcFJpVGJDNEtvWDdfZXFvZzlfY1lER1BMS29wbVlhMjVaamxRTm16V3VMTE5GU1RJbWVWbWxVYnNMd2FGdGl5Qk9ySTNYb3dLVGVKamhCZmJLOHdBNk5yRXpHMHU1NU80LURBRnU?oc=5",
+          "published": "Sat, 12 Dec 2026 22:42:14 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBCRjVHcFJpVGJDNEtvWDdfZXFvZzlfY1lER1BMS29wbVlhMjVaamxRTm16V3VMTE5GU1RJbWVWbWxVYnNMd2FGdGl5Qk9ySTNYb3dLVGVKamhCZmJLOHdBNk5yRXpHMHU1NU80LURBRnU?oc=5\" target=\"_blank\">MAXQ Stock Price | Maritime Launch Services Inc. Stock Quote (Canada: Toronto)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "MAXQ 股票价格 | Maritime Launch Services Inc. 股票行情（加拿大：多伦多）"
+        },
+        {
+          "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise? - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3ViVGpKUWowcXNfX1BiWXpTd2JkVGNmRVprYmhxbGRCZ09wTF8tNmQ5OW9nUzhGMnJCb3ozaHpNMDhacEF4MThFYVhrakRKaTBTUmpzYWlxUWlfcEk5bG9NbFZuRV8zNzZwUDNFMEoxX05WYWxuZElsVEh6QnZzLWdVYzBNX2Jad3d1TUdrbERDV216eDYwUXlmSzBVLUUwTkc0TzlsbnF2RWMxNnJaZXFjcnoyQ0l0aVNQVkstYmZrMHdpRm9hcjJn?oc=5",
+          "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3ViVGpKUWowcXNfX1BiWXpTd2JkVGNmRVprYmhxbGRCZ09wTF8tNmQ5OW9nUzhGMnJCb3ozaHpNMDhacEF4MThFYVhrakRKaTBTUmpzYWlxUWlfcEk5bG9NbFZuRV8zNzZwUDNFMEoxX05WYWxuZElsVEh6QnZzLWdVYzBNX2Jad3d1TUdrbERDV216eDYwUXlmSzBVLUUwTkc0TzlsbnF2RWMxNnJaZXFjcnoyQ0l0aVNQVkstYmZrMHdpRm9hcjJn?oc=5\" target=\"_blank\">I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "当我的孙子们年满 25 岁时，我会给他们钱，剩下的则在我去世时给他们。这明智吗？"
+        },
+        {
+          "title": "TSLA Stock Price | Tesla Inc. Stock Quote (U.S.: Nasdaq) - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fRXhkZ3o5VlJKOHBTNVY5RU5yRnNnRU96elFtcFlOOURld284d2s1aElVN3dscHVYWDBIczJjQU1paC1JbE9lMTQ2ODZYak14bzViX1IxbDhxOElO?oc=5",
+          "published": "Sat, 12 Dec 2026 20:58:20 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fRXhkZ3o5VlJKOHBTNVY5RU5yRnNnRU96elFtcFlOOURld284d2s1aElVN3dscHVYWDBIczJjQU1paC1JbE9lMTQ2ODZYak14bzViX1IxbDhxOElO?oc=5\" target=\"_blank\">TSLA Stock Price | Tesla Inc. Stock Quote (U.S.: Nasdaq)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "特斯拉股票价格|特斯拉公司股票行情（美国：纳斯达克）"
+        },
+        {
+          "title": "Opinion: Over 65? You have 2 years left to convert to a Roth with this tax break. - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNczdfODVhS2tZSlE5dFZKQUtPVW05SktCTU1tTGx4emhZY2wzOHRMUkJlRnZYZHFIQnZ5VVA5NjFKZEFEQVl4RkxIS29taFlmX1Nsa1BtNDYwRWdaaHV6ZG9wQ0xEbTFpZlg4Y1JaY0c1VFNLWldWekNzeDItbmhaU0xTY01JZFUxZUVDUS1mYXNNbHpvdklSM3R5TnNLOW4zT2tkenA3UEkyLWptLUoyd25Haw?oc=5",
+          "published": "Sat, 12 Dec 2026 19:16:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNczdfODVhS2tZSlE5dFZKQUtPVW05SktCTU1tTGx4emhZY2wzOHRMUkJlRnZYZHFIQnZ5VVA5NjFKZEFEQVl4RkxIS29taFlmX1Nsa1BtNDYwRWdaaHV6ZG9wQ0xEbTFpZlg4Y1JaY0c1VFNLWldWekNzeDItbmhaU0xTY01JZFUxZUVDUS1mYXNNbHpvdklSM3R5TnNLOW4zT2tkenA3UEkyLWptLUoyd25Haw?oc=5\" target=\"_blank\">Opinion: Over 65? You have 2 years left to convert to a Roth with this tax break.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "意见：65岁以上？通过这项税收减免，您还有 2 年的时间可以转换为 Roth。"
+        },
+        {
+          "title": "These investors didn’t blink when their retirement accounts fell 30% - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5",
+          "published": "Sat, 12 Dec 2026 18:41:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5\" target=\"_blank\">These investors didn’t blink when their retirement accounts fell 30%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "当这些投资者的退休账户下降 30% 时，他们并没有眨眼"
+        },
+        {
+          "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONm50cy02bmQ2T1ZEaC1PZVNhVjJXU3pSZS1acmdLTkJmVFZvZzZ1WHN2bkU2WDZKT2ZMNDdmdk5jMHExZFNMaGt4RThFdTgwZDdqX3VzS3k0OWFQV3dNTWROdjZwMXk2UDNqYTBrRkN2SWZYeG16NnptR3BXd0ZGZXB5a3ZNZTE5dTdEZlRZOEtQMDRSSU9TSmlsM0RmVGVoZ1BvUUk2U3V4VmhXOFhlMVlxZDNoNEpmUFo4ZXh1emY?oc=5",
+          "published": "Sat, 12 Dec 2026 18:28:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxONm50cy02bmQ2T1ZEaC1PZVNhVjJXU3pSZS1acmdLTkJmVFZvZzZ1WHN2bkU2WDZKT2ZMNDdmdk5jMHExZFNMaGt4RThFdTgwZDdqX3VzS3k0OWFQV3dNTWROdjZwMXk2UDNqYTBrRkN2SWZYeG16NnptR3BXd0ZGZXB5a3ZNZTE5dTdEZlRZOEtQMDRSSU9TSmlsM0RmVGVoZ1BvUUk2U3V4VmhXOFhlMVlxZDNoNEpmUFo4ZXh1emY?oc=5\" target=\"_blank\">Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "医疗补助工作规则“宽限期”允许数百万人暂时保留健康保险"
+        },
+        {
+          "title": "GM Stock Price | General Motors Co. Stock Quote (U.S.: Nasdaq) - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rTC1NaGpKd29ERkE4ZnliNzRpb0JJcTNQYkRNdjlhVXQxX3phYzRfV1RzcjF0dFRtN3V2akQ5SDd6VFEwWDNlNk1kMDBOcGEwOTlpSGZBaDRQZw?oc=5",
+          "published": "Sat, 12 Dec 2026 18:28:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rTC1NaGpKd29ERkE4ZnliNzRpb0JJcTNQYkRNdjlhVXQxX3phYzRfV1RzcjF0dFRtN3V2akQ5SDd6VFEwWDNlNk1kMDBOcGEwOTlpSGZBaDRQZw?oc=5\" target=\"_blank\">GM Stock Price | General Motors Co. Stock Quote (U.S.: Nasdaq)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "通用汽车股票价格|通用汽车公司股票行情（美国：纳斯达克）"
+        },
+        {
+          "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it? - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnVMN2RQTGRjNUg2Sm1ZQXlmVjc3dzB4bFI4alRfWUVjeTZEV1Frb3ZlSElHcFV0V3E4cjUyTTRaRGxDZUF0amQ1TmdaUTFmS2NKM3d0M0x1VWVyaVZ5Rkp1V1Q4TzZtckpReWVXQzd0Y0lTaWpvLTU0aFBZMHYxVVl2dU0tZXVVdE9ZMjlUT0JHYXppZmp6WW5KUDhCbnNzUERoTlRFWlNjZ1VXLTNIbGdFb19aaEJRTkhBU1J2UERKR08tUHpiU3JB?oc=5",
+          "published": "Sat, 12 Dec 2026 17:57:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnVMN2RQTGRjNUg2Sm1ZQXlmVjc3dzB4bFI4alRfWUVjeTZEV1Frb3ZlSElHcFV0V3E4cjUyTTRaRGxDZUF0amQ1TmdaUTFmS2NKM3d0M0x1VWVyaVZ5Rkp1V1Q4TzZtckpReWVXQzd0Y0lTaWpvLTU0aFBZMHYxVVl2dU0tZXVVdE9ZMjlUT0JHYXppZmp6WW5KUDhCbnNzUERoTlRFWlNjZ1VXLTNIbGdFb19aaEJRTkhBU1J2UERKR08tUHpiU3JB?oc=5\" target=\"_blank\">I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "五年前我继承了我父亲的罗斯个人退休账户。我什么时候开始清空它？"
+        },
+        {
+          "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYU1qOEc3OXViaGx1MXdjVHprb1huOGZKdjdyZXRPTjFZdUY3clhwVWwwSnQwa1IzSnlUYk9MRmpNWlFxQ3gtSlRySnR3aElTNlJFWG0wUnU0WEUxVzJwTWtYOEt5cUZ5MjZ1NjR4RDBaZFFneFNrRFh6RnJPQi1jSG1BWG9hbTBsX05EeHVraXBNNmdCcmwwZEdRYXVwWWViT0ZyUFZhRnhldHp2XzFQWF9YMXRBVEhKRkM5cnMwamZkcjRwVW1FZA?oc=5",
+          "published": "Sat, 12 Dec 2026 17:45:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYU1qOEc3OXViaGx1MXdjVHprb1huOGZKdjdyZXRPTjFZdUY3clhwVWwwSnQwa1IzSnlUYk9MRmpNWlFxQ3gtSlRySnR3aElTNlJFWG0wUnU0WEUxVzJwTWtYOEt5cUZ5MjZ1NjR4RDBaZFFneFNrRFh6RnJPQi1jSG1BWG9hbTBsX05EeHVraXBNNmdCcmwwZEdRYXVwWWViT0ZyUFZhRnhldHp2XzFQWF9YMXRBVEhKRkM5cnMwamZkcjRwVW1FZA?oc=5\" target=\"_blank\">My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "15 年前，我和妻子在奥兰治县买了一栋海滨别墅。这就是我后悔的原因。"
+        },
+        {
+          "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbVl5akpoTW1oLTNDeEhfamlTRHFkWmJVdEMyeDNvdmcxRWt5VUpmLUtMZ1VRR0FsOUk3dWtKdXkwbkJYenVQclJIakxwcktGT1AtNlJuZ1dzMjFyZW5qMEFnMlV6ZnlGR2xEcWdvZnM1N3lUZy1MLTdMYWxXQTRQUlRqNm12YWlZLW5pTGc2NXktOXphSFp1V0Y3cXZvQTIzbjZIUUVvRkVWNlZuZ185MWRBTWx3RjFPM0tVaEJmUmRVcE9iOF96VUprdHJaNDJRQmJBc0U0b1BzZFVJcGpF?oc=5",
+          "published": "Sat, 12 Dec 2026 17:27:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbVl5akpoTW1oLTNDeEhfamlTRHFkWmJVdEMyeDNvdmcxRWt5VUpmLUtMZ1VRR0FsOUk3dWtKdXkwbkJYenVQclJIakxwcktGT1AtNlJuZ1dzMjFyZW5qMEFnMlV6ZnlGR2xEcWdvZnM1N3lUZy1MLTdMYWxXQTRQUlRqNm12YWlZLW5pTGc2NXktOXphSFp1V0Y3cXZvQTIzbjZIUUVvRkVWNlZuZ185MWRBTWx3RjFPM0tVaEJmUmRVcE9iOF96VUprdHJaNDJRQmJBc0U0b1BzZFVJcGpF?oc=5\" target=\"_blank\">Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "金融影响者泰勒·加德纳 (Tyler Gardner) 分享重新平衡投资组合的关键 - 只需 60 秒"
+        },
+        {
+          "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense. - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzdpOWxDb1N0dzIzd2Jab2FCYWtoTzAzYno3X0NpSTdSd01qRHFfX2VVWXFic2pWenU4cjhPN1EtblNlRXl6REtpWDAyWkpBS29vQkpNZHVkOVI3ZTIxTk9nN0k4U1dEbWdvVWVJOFhFRk9QWWN4dFptQUZjeVBoTVoxWWh3RUh3VTBRTmZ6ZW5VS3ZpQ21TM0FidzZtZ2tuQU1ac2RRaWthcHFWZHFrUmI1Nmo5MUFBX016VENoUHpsOHFD?oc=5",
+          "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzdpOWxDb1N0dzIzd2Jab2FCYWtoTzAzYno3X0NpSTdSd01qRHFfX2VVWXFic2pWenU4cjhPN1EtblNlRXl6REtpWDAyWkpBS29vQkpNZHVkOVI3ZTIxTk9nN0k4U1dEbWdvVWVJOFhFRk9QWWN4dFptQUZjeVBoTVoxWWh3RUh3VTBRTmZ6ZW5VS3ZpQ21TM0FidzZtZ2tuQU1ac2RRaWthcHFWZHFrUmI1Nmo5MUFBX016VENoUHpsOHFD?oc=5\" target=\"_blank\">Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "随着市场下跌，税收损失是否值得？现在正是这种税收策略发挥作用的时候。"
+        },
+        {
+          "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027 - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd1JQV3dqdUJHc19tZjhwRDR5Zm9aMXJHYm5SZFlKYkdRRzBhT0ZaWUs0NzRCWWZScnBZeVBTTUJtQlg5Uko5em5fdWlsUFp6Ml94Q0JBa1hyLWxhc2lDT0ZhM3N5VXhBUWdMTVB2VnYwM2l6bkVJUFJLUkE1NVdQSVYzdGl2ZmVydElXWlRrQmlUYXRUVVNNd1p2aVgzTG9pZm9wS2c0aTZjTm1iWkFnY0RJWS0yN2t4aWt3d2hxMEdhbjQ4eC1QRw?oc=5",
+          "published": "Sat, 12 Dec 2026 16:35:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd1JQV3dqdUJHc19tZjhwRDR5Zm9aMXJHYm5SZFlKYkdRRzBhT0ZaWUs0NzRCWWZScnBZeVBTTUJtQlg5Uko5em5fdWlsUFp6Ml94Q0JBa1hyLWxhc2lDT0ZhM3N5VXhBUWdMTVB2VnYwM2l6bkVJUFJLUkE1NVdQSVYzdGl2ZmVydElXWlRrQmlUYXRUVVNNd1p2aVgzTG9pZm9wS2c0aTZjTm1iWkFnY0RJWS0yN2t4aWt3d2hxMEdhbjQ4eC1QRw?oc=5\" target=\"_blank\">This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "罗斯的这种“巨型后门”策略让高收入者在 2027 年将 75,000 美元存入 401(k) 计划中"
+        },
+        {
+          "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts. - MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcGZscm5aRFJHRnd5VTF1M24wUkdtRnV3ZkVrRjBQZ2YtcGo5Mm85U190SUVNNEI0SXFUMGhid2NYOW5wUXR0am1JMmxuc3hUZ3BHTFNXa3hITDZaenVoS3ZTS21rT0EwbHRMd3BJU2dpZDJiUFdoMmJwVnBxWkxuOWkzV296bVNTU3JYV1FqVVNmWHRVMGxmMHQ4SmJWeGxfNkVTMzVPbFJKMWd3V01yblRsUVNUbmFXcl9Wdk1Pd0d5dy03R0xGQ3FBOFMwc29WWGxmQkswY3BtcDM1V01NS3h3TF9zZ3VlNEE?oc=5",
+          "published": "Sat, 12 Dec 2026 16:06:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcGZscm5aRFJHRnd5VTF1M24wUkdtRnV3ZkVrRjBQZ2YtcGo5Mm85U190SUVNNEI0SXFUMGhid2NYOW5wUXR0am1JMmxuc3hUZ3BHTFNXa3hITDZaenVoS3ZTS21rT0EwbHRMd3BJU2dpZDJiUFdoMmJwVnBxWkxuOWkzV296bVNTU3JYV1FqVVNmWHRVMGxmMHQ4SmJWeGxfNkVTMzVPbFJKMWd3V01yblRsUVNUbmFXcl9Wdk1Pd0d5dy03R0xGQ3FBOFMwc29WWGxmQkswY3BtcDM1V01NS3h3TF9zZ3VlNEE?oc=5\" target=\"_blank\">Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+          "title_cn": "我 401(k) 中的钱安全吗？须知 信安金融将人们锁定在退休账户之外。"
+        }
+      ]
+    },
+    "yahoofinance": {
+      "name": "Yahoo Finance",
+      "name_cn": "雅虎财经",
+      "status": "ok",
+      "error": null,
+      "last_successful": "2026-12-13T03:40:53.503562+00:00",
+      "count": 15,
+      "articles": [
+        {
+          "title": "5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUY0SmF0elVtWEx4aVdkYXVMN1NycC1MNE81NXpaOFc1b2prSHNpZnZhUThwdTJEU3dfUmJZdlJyTThjX3k1TFlWc2VIZmRUblJpaWlYN0VoVmVSU3pjeWVLT2N3QVhkODEwdXhPZ2F6WndRaEFnVzNGVC1WOVFmS2pTNlRmTlV4YUp0dmRGQy1ieWRNaWFWOUlR?oc=5",
+          "published": "Sun, 13 Dec 2026 03:15:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUY0SmF0elVtWEx4aVdkYXVMN1NycC1MNE81NXpaOFc1b2prSHNpZnZhUThwdTJEU3dfUmJZdlJyTThjX3k1TFlWc2VIZmRUblJpaWlYN0VoVmVSU3pjeWVLT2N3QVhkODEwdXhPZ2F6WndRaEFnVzNGVC1WOVFmS2pTNlRmTlV4YUp0dmRGQy1ieWRNaWFWOUlR?oc=5\" target=\"_blank\">5 Stocks With Heavy Insider Buying Found Using a Simple SEC Filing Trick</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "使用简单的 SEC 备案技巧即可发现 5 只存在大量内幕买入的股票"
+        },
+        {
+          "title": "Stock splits calendar for: - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fUUZjcnJBUUlzZ0NfN3Z1UWxLNmVRMUpKSnhFVkxockdEMlFIUUhJU1JUay1vNUNOeGxNV1pBZUhEQU1KZDg0SThKcXVHYjVrTXNuM1R0YTBaT1I4YlphcGZNeWV4S09XMjVz?oc=5",
+          "published": "Sun, 13 Dec 2026 00:22:21 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5fUUZjcnJBUUlzZ0NfN3Z1UWxLNmVRMUpKSnhFVkxockdEMlFIUUhJU1JUay1vNUNOeGxNV1pBZUhEQU1KZDg0SThKcXVHYjVrTXNuM1R0YTBaT1I4YlphcGZNeWV4S09XMjVz?oc=5\" target=\"_blank\">Stock splits calendar for:</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+          "title_cn": "股票分割日历： - 雅虎财经英国"
+        },
+        {
+          "title": "Economic events calendar for: - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNamZuRWRKNWpUT3lrX0g1Q3Jld0R6Tm9MUkN5WHN6bkVUUlFHVTZlN2FGOC1vQmhoS0EwZzQ4cHlhN3J1ak1HVTdUUEw4dTNoZU9lZnAwXzBXY0Jsd1RvVVYtOWh3TVR2UDZFMEtn?oc=5",
+          "published": "Sun, 13 Dec 2026 00:19:37 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBNamZuRWRKNWpUT3lrX0g1Q3Jld0R6Tm9MUkN5WHN6bkVUUlFHVTZlN2FGOC1vQmhoS0EwZzQ4cHlhN3J1ak1HVTdUUEw4dTNoZU9lZnAwXzBXY0Jsd1RvVVYtOWh3TVR2UDZFMEtn?oc=5\" target=\"_blank\">Economic events calendar for:</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+          "title_cn": "经济事件日历： - 雅虎财经英国"
+        },
+        {
+          "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV1VQUmk3QnR2M1BHT0k4N0pwdnpYbU4zWkVpellBX0pSY3lOb090Y0VfdjUzMS1kY3lXV1RUTng4SlBoOXdacnA0WnVtRlVEY3V6aWpseFR6OUI3RHpKUWpwMDNaSDBnQ216ZUg5ZTVUUDJINmZPUVFuN1JnSFExXw?oc=5",
+          "published": "Sun, 13 Dec 2026 00:00:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPV1VQUmk3QnR2M1BHT0k4N0pwdnpYbU4zWkVpellBX0pSY3lOb090Y0VfdjUzMS1kY3lXV1RUTng4SlBoOXdacnA0WnVtRlVEY3V6aWpseFR6OUI3RHpKUWpwMDNaSDBnQ216ZUg5ZTVUUDJINmZPUVFuN1JnSFExXw?oc=5\" target=\"_blank\">AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "AI Boom 最大的杠杆 ETF 押注以崩溃和清算结束"
+        },
+        {
+          "title": "Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2ZYOHhCQ3lsQjNkd3JMY1JxUTZyVDc4bXFlVFF6R2M4d0xsS2hpU2lteE1mbDQxRl9ZVjFUcXNGSFNBSkw2cDNtckljaW5rT2k5N0MwMEoxVHZGZnRmLUVFbjVvUXVtRDhfN1Zyd0JKb2JGb0hRWWRQYnk0ZXlQVEU0cVB2WjhnMVNENG84V1ctUHM?oc=5",
+          "published": "Sat, 12 Dec 2026 22:51:20 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNV2ZYOHhCQ3lsQjNkd3JMY1JxUTZyVDc4bXFlVFF6R2M4d0xsS2hpU2lteE1mbDQxRl9ZVjFUcXNGSFNBSkw2cDNtckljaW5rT2k5N0MwMEoxVHZGZnRmLUVFbjVvUXVtRDhfN1Zyd0JKb2JGb0hRWWRQYnk0ZXlQVEU0cVB2WjhnMVNENG84V1ctUHM?oc=5\" target=\"_blank\">Nvidia Went From $9.75 Billion in Profits Four Years Ago to About $120 Billion. Can Its Margins Hold?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "Nvidia 的利润从四年前的 97.5 亿美元增至约 1200 亿美元。其利润率能否维持？"
+        },
+        {
+          "title": "Huhtamäki Oyj (HOYFF) Seasonal Returns Chart - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43SFFJdnBraFBDTkNJYjFVdDFJSVBUUzBNblFyQktDWENhU2FMTTA4RjJuT0JidG96dG9zWWxWUlAta1hNTGVialIwOHNFQkM4MnY3YTdUN2R4TnJmaTg4?oc=5",
+          "published": "Sat, 12 Dec 2026 22:48:26 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE43SFFJdnBraFBDTkNJYjFVdDFJSVBUUzBNblFyQktDWENhU2FMTTA4RjJuT0JidG96dG9zWWxWUlAta1hNTGVialIwOHNFQkM4MnY3YTdUN2R4TnJmaTg4?oc=5\" target=\"_blank\">Huhtamäki Oyj (HOYFF) Seasonal Returns Chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "Huhtamäki Oyj (HOYFF) 季节性回报图表"
+        },
+        {
+          "title": "Everli Global Holdings, Inc. (EVRLW) Seasonal returns chart - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sVUo3T3dIVElkWHlYeXJyRnlmcFZ1VVBKNXhhVzN1OEdaRmZDZjZBQW5sMjY0T1R3c3c1Z1JjZVBiTTRYWFpsV3B3RTFwbUhOOFdtbGtsTU5FaEo5bU1OV01hbw?oc=5",
+          "published": "Sat, 12 Dec 2026 22:27:49 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sVUo3T3dIVElkWHlYeXJyRnlmcFZ1VVBKNXhhVzN1OEdaRmZDZjZBQW5sMjY0T1R3c3c1Z1JjZVBiTTRYWFpsV3B3RTFwbUhOOFdtbGtsTU5FaEo5bU1OV01hbw?oc=5\" target=\"_blank\">Everli Global Holdings, Inc. (EVRLW) Seasonal returns chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>",
+          "title_cn": "Everli Global Holdings, Inc. (EVRLW) 季节性回报图表 - 雅虎财经"
+        },
+        {
+          "title": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmljTDlnc0ZsVDFqcXhTWEhXNlFjNkR4dy1Bd3ltbnpaSW85UGtkY012czd5ejhDbTZNam9wOVpfT2xVV3MyOVZHM2ZZZVd6SzhLUnkwOVZ0U1A3elAzOEF0VF9tdGdJWjVMaElKc19vZDluUDlwM1Q3cDEtNTYyQWZJRnhxWUZlRk5Lb2FHRzFPTE1sUkxrWXJhVHZpZkxMQm9INnZUbw?oc=5",
+          "published": "Sat, 12 Dec 2026 21:43:43 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmljTDlnc0ZsVDFqcXhTWEhXNlFjNkR4dy1Bd3ltbnpaSW85UGtkY012czd5ejhDbTZNam9wOVpfT2xVV3MyOVZHM2ZZZVd6SzhLUnkwOVZ0U1A3elAzOEF0VF9tdGdJWjVMaElKc19vZDluUDlwM1Q3cDEtNTYyQWZJRnhxWUZlRk5Lb2FHRzFPTE1sUkxrWXJhVHZpZkxMQm9INnZUbw?oc=5\" target=\"_blank\">PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "百事公司将首席执行官继任和战略改革视为股票、美国销售滞后 - 华尔街日报"
+        },
+        {
+          "title": "Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMExWZGZZbm45SFVRZEJXbWxNOEVuT013RmowRDZzSExsczBzOWthVFk1bGtjSFkxTW1hbk5JRzNUUjdwTTVqODhSTjlPR1VlUHd1SXpoUDlLcFRLOS1OdVl5bVZuNzVvVnQwZ0cyeTQ3STNXMW1IbGU3MVFDS25rSnZSMkh6bG05YUFTLThBdEVWUU96SUtwTGNaNm5wcW1aYndmRUVDUS1vR3c4N2VZ?oc=5",
+          "published": "Sat, 12 Dec 2026 21:33:11 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOMExWZGZZbm45SFVRZEJXbWxNOEVuT013RmowRDZzSExsczBzOWthVFk1bGtjSFkxTW1hbk5JRzNUUjdwTTVqODhSTjlPR1VlUHd1SXpoUDlLcFRLOS1OdVl5bVZuNzVvVnQwZ0cyeTQ3STNXMW1IbGU3MVFDS25rSnZSMkh6bG05YUFTLThBdEVWUU96SUtwTGNaNm5wcW1aYndmRUVDUS1vR3c4N2VZ?oc=5\" target=\"_blank\">Billionaire Abigail Johnson’s Fidelity Reported a $2.3 Trillion 13F Portfolio, and Nvidia Alone Is 9.2% of It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "亿万富翁阿比盖尔·约翰逊 (Abigail Johnson) 的富达 (Fidelity) 公布了价值 2.3 万亿美元的 13F 投资组合，仅 Nvidia 就占其中的 9.2%"
+        },
+        {
+          "title": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmt0d1JtcG9KUFlNQ0VhWHdfcC1zai1ZNUR2bVN0T2NzRVdVQmpUWFhuS0h2ZjFzX05McHRKWEFZR21TWXhheEgxT3dHOXAwVS1XSVBkLVpORTNxS2x3ano4OFFsSV9ydGxvYlFoYnNHaXI3OHFKNVplZHl0eVl1Y2c1cDY3LUFtYzdiMzE4cFd2WjBfY2NRTUs5TzRLQQ?oc=5",
+          "published": "Sat, 12 Dec 2026 20:54:02 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxORmt0d1JtcG9KUFlNQ0VhWHdfcC1zai1ZNUR2bVN0T2NzRVdVQmpUWFhuS0h2ZjFzX05McHRKWEFZR21TWXhheEgxT3dHOXAwVS1XSVBkLVpORTNxS2x3ano4OFFsSV9ydGxvYlFoYnNHaXI3OHFKNVplZHl0eVl1Y2c1cDY3LUFtYzdiMzE4cFd2WjBfY2NRTUs5TzRLQQ?oc=5\" target=\"_blank\">Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "Strategy 的 853,000 比特币价值比购买时低了 37%"
+        },
+        {
+          "title": "VLN Dec 2026 5.000 call (VLN261218C00005000) Seasonal returns chart - Yahoo Finance Australia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nLS1FS3Rrbkc4SkQ2UXdudnpWQnJYNm1qbDNwZGgySHJGVVRNMC04ZERWMkZqWXh3SmZucFphOXZST3d5WXFPeUNGZHRvcnhfeUhCR1ZiM2FRY3BiZWM3bmtDYnlMZEtCalFRZThkb1pHZjZs?oc=5",
+          "published": "Sat, 12 Dec 2026 20:26:56 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9nLS1FS3Rrbkc4SkQ2UXdudnpWQnJYNm1qbDNwZGgySHJGVVRNMC04ZERWMkZqWXh3SmZucFphOXZST3d5WXFPeUNGZHRvcnhfeUhCR1ZiM2FRY3BiZWM3bmtDYnlMZEtCalFRZThkb1pHZjZs?oc=5\" target=\"_blank\">VLN Dec 2026 5.000 call (VLN261218C00005000) Seasonal returns chart</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance Australia</font>",
+          "title_cn": "VLN 2026 年 12 月 5.000 看涨期权 (VLN261218C00005000) 季节性回报图表 - 雅虎财经"
+        },
+        {
+          "title": "Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True. - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVZSM2ItMnhWYmxub012SGVzeVpCT2lFYlY2MTVsSkZzblBVbnhidldkbFpjNnZSbzJSTDB1ZjJwZmFYaWdOSGxhNDRvakxyUFk4V1g5WFJ6bW1kV012dXlya0dLMFdWRTNWUFl1Z09wVUFNUEhNOWxMNU9yVEZQQ3J3UkM2VUktOHBHb28yUE1HZXBQeUs4?oc=5",
+          "published": "Sat, 12 Dec 2026 20:20:02 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOMVZSM2ItMnhWYmxub012SGVzeVpCT2lFYlY2MTVsSkZzblBVbnhidldkbFpjNnZSbzJSTDB1ZjJwZmFYaWdOSGxhNDRvakxyUFk4V1g5WFJ6bW1kV012dXlya0dLMFdWRTNWUFl1Z09wVUFNUEhNOWxMNU9yVEZQQ3J3UkM2VUktOHBHb28yUE1HZXBQeUs4?oc=5\" target=\"_blank\">Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "Dan Ives 预计 SpaceX 与特斯拉合并的可能性为 80% 到 90%。这就是为什么他的预测仍然可能成真。"
+        },
+        {
+          "title": "Lundin Mining Corporation (LUN.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjZXdGTURtSDJNUF96blp3WmZ3Y1hTU1MzSTQ5M0hWZzg4MmEwWUQzWmpqU1g3THRxYVpRSm9LWGY2V29JZ0RFUmRXTHhqT1ZTb1hZQg?oc=5",
+          "published": "Sat, 12 Dec 2026 20:18:34 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjZXdGTURtSDJNUF96blp3WmZ3Y1hTU1MzSTQ5M0hWZzg4MmEwWUQzWmpqU1g3THRxYVpRSm9LWGY2V29JZ0RFUmRXTHhqT1ZTb1hZQg?oc=5\" target=\"_blank\">Lundin Mining Corporation (LUN.TO) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
+          "title_cn": "伦丁矿业公司 (LUN.TO) 股票价格、新闻、报价和历史 - 雅虎！加拿大金融"
+        },
+        {
+          "title": "Moderna Presents Updated Phase 1/2 Data for Investigational Multiplexed T-Cell Engager Therapy, mRNA-2808, at 2026 American Society of Hematology Annual Meeting - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0xGZkF0a0ZhNmJOT0Q1WENndzN0Z2xlQjJ1UjlXRnphMlVZNVlzdS1FYWdSaXV0RG1WVnh2akppSHZCajNscUVDM2N6alVUa0NPeDFZRWl6QzdrVlhkY3VMVFBLSUFwMjlyNk5DT2FMcWkwZVN1czU2VXUwMG03djZBNFZoMTJnQ1dmbDB2ZlROWm1WTlR1Rw?oc=5",
+          "published": "Sat, 12 Dec 2026 20:15:00 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0xGZkF0a0ZhNmJOT0Q1WENndzN0Z2xlQjJ1UjlXRnphMlVZNVlzdS1FYWdSaXV0RG1WVnh2akppSHZCajNscUVDM2N6alVUa0NPeDFZRWl6QzdrVlhkY3VMVFBLSUFwMjlyNk5DT2FMcWkwZVN1czU2VXUwMG03djZBNFZoMTJnQ1dmbDB2ZlROWm1WTlR1Rw?oc=5\" target=\"_blank\">Moderna Presents Updated Phase 1/2 Data for Investigational Multiplexed T-Cell Engager Therapy, mRNA-2808, at 2026 American Society of Hematology Annual Meeting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "Moderna 在 2026 年美国血液学会年会上展示了研究性多重 T 细胞接合疗法 mRNA-2808 的最新 1/2 期数据"
+        },
+        {
+          "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSjRLc2VzbWRIRXJ3a2IxSWtiWXRkM3Z3azVTVDNBMjEzUHIyRUNkb250aTBTVTZ0UkZQbE5vaWNTekNZVVJDSVRVMWZ1cF9LV0lRRF8xc0FXT01EMDlBdXhVZjdDTlRyMXRvbzV5U29GcGpLNWJ5OEx2NXVtMXh6dWJVX045Ylh1Uy1xaEZlSDBONHpVT3VnbHZISXNEakx6WHZSVEJ6MVRPT2RmUVIyVm1mbFJTM3hEaV93N2NUTF83WDVvMjdkaDQ2MG01OVcwdWwzWTZBTVFEbDg3NGloM0dyWEI?oc=5",
+          "published": "Sat, 12 Dec 2026 20:05:43 GMT",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSjRLc2VzbWRIRXJ3a2IxSWtiWXRkM3Z3azVTVDNBMjEzUHIyRUNkb250aTBTVTZ0UkZQbE5vaWNTekNZVVJDSVRVMWZ1cF9LV0lRRF8xc0FXT01EMDlBdXhVZjdDTlRyMXRvbzV5U29GcGpLNWJ5OEx2NXVtMXh6dWJVX045Ylh1Uy1xaEZlSDBONHpVT3VnbHZISXNEakx6WHZSVEJ6MVRPT2RmUVIyVm1mbFJTM3hEaV93N2NUTF83WDVvMjdkaDQ2MG01OVcwdWwzWTZBTVFEbDg3NGloM0dyWEI?oc=5\" target=\"_blank\">MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+          "title_cn": "MATCH法案被纳入国防法案，令担心美国越界的外国政府感到不安"
+        }
+      ]
+    }
+  },
+  "first_updated": "2026-12-13T03:40:53.503562+00:00",
+  "translation": {
+    "provider": "Google Translate",
+    "language": "zh-CN",
+    "translated": 120,
+    "total": 120,
+    "failed": 0
+  }
+}
