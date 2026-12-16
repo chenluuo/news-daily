@@ -9068,6 +9068,571 @@
       "original": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
       "translated": "国会今年不可能通过年度国防法案 芯片限制和其他商业规定都束手无策",
       "provider": "Argos OPUS-MT"
+    },
+    "fe2c1f3aae3aa29e3082fbed33c083ccf41ab7d8dec0ee6be0b66c839846aca5": {
+      "original": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+      "translated": "印尼央行意外加息以捍卫“太便宜”的卢比",
+      "provider": "Google Translate"
+    },
+    "868b7e50baedf421a332f91d8b57b4efd1b575446396a721dd0d4c7c298fb7cf": {
+      "original": "US stocks jump, powered by tech shares",
+      "translated": "科技股推动美股上涨",
+      "provider": "Google Translate"
+    },
+    "6e56fa3e4a7a772027d3a1d51c9e64876b9dbcced6647ffe4b89d2e427f987ad": {
+      "original": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+      "translated": "消息人士称，Anthropic 正在洽谈 170 亿美元融资以购买 Nvidia 芯片",
+      "provider": "Google Translate"
+    },
+    "ed91969d514257eb3047c01951d9639be4efd8e3956302e984d9a92e5f33b902": {
+      "original": "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela",
+      "translated": "印度信实集团与雷普索尔、ONGC共同参与委内瑞拉重油项目",
+      "provider": "Google Translate"
+    },
+    "dee384c88281331b9eea7a4408e82a0b4305cd9dda65941dcc43c5e337435e8e": {
+      "original": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say",
+      "translated": "独家报道：消息人士称，OpenAI 在寻求额外信贷方面面临银行的阻力",
+      "provider": "Google Translate"
+    },
+    "f62571bc3d865044467b945e28881e4403d6a8e08215cbaa90a61e5efb6947a8": {
+      "original": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+      "translated": "消息人士称，两艘油轮在伊拉克巴士拉港附近遭到无人机袭击，第三艘油轮的目标是离岸更远的地方",
+      "provider": "Google Translate"
+    },
+    "23a92619b52dfdbc4cebc5852f60a67f8712d2e6a03f23c28370e97e94807d79": {
+      "original": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "translated": "独家：谷歌支付 10 亿美元，让学校在 FTC 和解中选择退出人工智能模式",
+      "provider": "Google Translate"
+    },
+    "411ce6df28b0dd74e39de87f4889968630236143dfd15514c331bf6234fe5d3d": {
+      "original": "New York AG probes Nvidia board's knowledge of Huang affairs, source says",
+      "translated": "消息人士称，纽约总检察长正在调查英伟达董事会对黄事件的了解",
+      "provider": "Google Translate"
+    },
+    "e674e717bce9d0122b8b2a4b69382433e57078dedff9d3600732aab70667d425": {
+      "original": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+      "translated": "美国四个州起诉美国、中国人工智能巨头，要求独立安全监管",
+      "provider": "Google Translate"
+    },
+    "ca6b15d3ccee1811cea18a20daea6ef4db9dec30fb2a1835f4171c46233bf75a": {
+      "original": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
+      "translated": "即将上任的众议院议长杰弗里斯支持强制性人工智能安全测试",
+      "provider": "Google Translate"
+    },
+    "89a46a3f454e0f8f6efbd3453b77b680fb99998b88b791f09db7bd18a2add51e": {
+      "original": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says",
+      "translated": "联合国表示，以色列袭击叙利亚联合国设施，造成两名尼泊尔维和人员死亡",
+      "provider": "Google Translate"
+    },
+    "518eb800b868ddb6d55a02349606324463ed8548c37e2e63b0ff80684bb07091": {
+      "original": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
+      "translated": "奥驰亚、日本烟草在两次拒绝后将帝国烟草公司的报价提高至 364 亿美元",
+      "provider": "Google Translate"
+    },
+    "c4c0f99ccabc4dcd061c7503f622c5923fd98a7fe6fcfbea037eaae671c82361": {
+      "original": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner",
+      "translated": "乌克兰和俄罗斯在维特科夫和库什纳的注视下交换了另外 1,000 名囚犯",
+      "provider": "Google Translate"
+    },
+    "f6c9b5336f83967bc395c8a495ce241be12be4c2374cff2bf02c5173fe1ca758": {
+      "original": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight",
+      "translated": "美国最高法院驳回阿拉巴马州共和党投票地图之争的裁决",
+      "provider": "Google Translate"
+    },
+    "14a1e9e019f75e792622fbf32db703b3239a182b95c230a6b42e88d0b9c373a7": {
+      "original": "US Stock Futures Climb as Anthropic Rally Energizes AI Trade",
+      "translated": "随着人类反弹激发人工智能贸易，美国股指期货上涨",
+      "provider": "Google Translate"
+    },
+    "a4a38c7adae085c69187534bee455af3c35b2d2aedc842b722a64ac56d957422": {
+      "original": "Google to Let Schools Opt Out of AI in Search Under FTC Deal",
+      "translated": "根据联邦贸易委员会协议，谷歌将允许学校选择退出人工智能搜索",
+      "provider": "Google Translate"
+    },
+    "66cee9a23eb6aabdb807a71f39f2fceaacb3b681439503d2e175b6f2b5a3bb6f": {
+      "original": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+      "translated": "德克萨斯州批准雪佛龙发电厂用于微软数据中心",
+      "provider": "Google Translate"
+    },
+    "be0e5a59941c5b716d29d656f51c951a2d59ec0255889503491e7e9357c87189": {
+      "original": "EU Leaders Will Commit to ‘Substantially Reduce’ Russian Visas",
+      "translated": "欧盟领导人将承诺“大幅减少”俄罗斯签证",
+      "provider": "Google Translate"
+    },
+    "6c82c9960976fcccb9d5e3615b016701cab86428d747a08b649603c1c40df982": {
+      "original": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
+      "translated": "美元距离消除 2025 年特朗普关税造成的损失又近了一步",
+      "provider": "Google Translate"
+    },
+    "a469ffefaa47b4f97bdb2c96ff6bcec3c4723ea9d251d5ad996b7dc4ac1e875a": {
+      "original": "Supreme Court to Hear Appeal on Carroll Verdict Against Trump",
+      "translated": "最高法院将听取卡罗尔对特朗普判决的上诉",
+      "provider": "Google Translate"
+    },
+    "9a6797198c7e3731715f2ecc670518ede9661d32f0babfef6d739cac50b3bae7": {
+      "original": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future",
+      "translated": "苹果缩减 Vision Pro 销量，引发对耳机未来的怀疑",
+      "provider": "Google Translate"
+    },
+    "4c45917b9befbba696344f2b38fe5937b5e360699f3bc59c82e1173f171d7968": {
+      "original": "Soldier’s $400,000 Maduro Bet Profit Dwarfed Others’, US Says",
+      "translated": "美国称士兵赌马杜罗 40 万美元的利润让其他人相形见绌",
+      "provider": "Google Translate"
+    },
+    "0cd13cd2e19ecb24bc2d0c2f4354c586c9e72b0c33754094254e3154febb6857": {
+      "original": "‘Give Back the Gold!’ Milei Under Pressure After Argentina Sends Bars to UK",
+      "translated": "阿根廷向英国运送金条后，米莱面临压力：“归还黄金！”",
+      "provider": "Google Translate"
+    },
+    "3194b389af5c86d15d394f088b7bec48b1a802c341a283d766d5183e16be57c1": {
+      "original": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+      "translated": "伊朗扩大油轮袭击但石油流量保持强劲",
+      "provider": "Google Translate"
+    },
+    "78569c8d0f1cf6e7debfad3dd5ce889bfe16c167451834084ff9fb43c00b13e5": {
+      "original": "L’Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani",
+      "translated": "欧莱雅和 EssilorLuxottica 同意购买阿玛尼少数股权",
+      "provider": "Google Translate"
+    },
+    "2637a67714ac6d84fc591f22e1a1662e7dad90d00f8758a78f6722d371711ece": {
+      "original": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+      "translated": "高盛和阿波罗为 Anthropic 考虑 170 亿美元的芯片债务交易",
+      "provider": "Google Translate"
+    },
+    "f6a3e396c5ccddaa401190a81ce9d90dcd33d2abd9aa2de1b73ed17401aa08e5": {
+      "original": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
+      "translated": "卡塔尔寻求较旧的液化天然气船以增加霍尔木兹海峡的流量",
+      "provider": "Google Translate"
+    },
+    "00513af8d6c4fb97232992210cb71acd10f1c8568b6204f01cd7ec53d6fd7542": {
+      "original": "Tesla Seeks California’s Blessing to Test Driverless Vehicles",
+      "translated": "特斯拉寻求加州的祝福来测试无人驾驶汽车",
+      "provider": "Google Translate"
+    },
+    "efbd4a93c0ac1ee6a0e1536600c7f3c06db4bbf6506b6e1e051fbcda20f67983": {
+      "original": "Oil Bosses Worried Over Democratic Midterm Wins, Survey Says",
+      "translated": "调查显示石油老板担心民主党中期选举获胜",
+      "provider": "Google Translate"
+    },
+    "c83f05a75dfc92165ef3bb32377c9ad4e0fd7ba298fcad6e17c9ea294bc2697c": {
+      "original": "U.S. Stocks Rise as Tech Bounces Back",
+      "translated": "随着科技股反弹，美国股市上涨",
+      "provider": "Google Translate"
+    },
+    "0a8d1a944b6052347812be4f159c69d755f54d63612d96cdab8dcf2199d22a52": {
+      "original": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+      "translated": "随着美元上涨、收益率上升，黄金期货下跌",
+      "provider": "Google Translate"
+    },
+    "3ab938841a73cb400a7ec338bcb19ba6ff45a0653d0fd628986025e748431794": {
+      "original": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+      "translated": "马姆达尼的亚马逊法案对美国最大的公司及其客户意味着什么",
+      "provider": "Google Translate"
+    },
+    "c6244b557bc22e25f8e051d461f6c6121ffc25fb0194c3ead81b3f066c38916c": {
+      "original": "Opinion | The Man Who Saved Canada",
+      "translated": "意见 |拯救加拿大的人",
+      "provider": "Google Translate"
+    },
+    "43ac03e8532fba2ad2285b4640ad84ac450c39c95f857d5e487bde25a12d16f7": {
+      "original": "AliExpress Gets EU Nod on Plan to Adapt to Online Content Rulebook",
+      "translated": "全球速卖通适应在线内容规则手册的计划获得欧盟认可",
+      "provider": "Google Translate"
+    },
+    "bc93f49c08e2368e1476bf1a05ddd043aa0ce6262140f5715468eba4468550fd": {
+      "original": "Oil Rebounds After Tuesday’s Losses Amid Gulf Shipping Threats",
+      "translated": "周二因海湾航运威胁而下跌后油价反弹",
+      "provider": "Google Translate"
+    },
+    "fea9d48cacc43ac2571a07ff63a46acea9ee2883445bde72e2d44db7f7f2acd3": {
+      "original": "Apple Delays Two AI Features for Watches Designed to Listen In on Conversations",
+      "translated": "苹果推迟了两项旨在监听对话的手表人工智能功能",
+      "provider": "Google Translate"
+    },
+    "a2b25bf94b16183d5472a13257d5a3fd7d9eef739b02039f82fecb079589aea9": {
+      "original": "Samsung Raises U.S. Semiconductor Investment Plans to $133 Billion",
+      "translated": "三星将美国半导体投资计划提高至 1330 亿美元",
+      "provider": "Google Translate"
+    },
+    "c98544eab51dfb3da4dadb02232559f1ad6359ea786204164133d7b4ae31ed49": {
+      "original": "EU, India Sign ‘Mother of All Deals’ to Boost Trade",
+      "translated": "欧盟与印度签署“一切协议之母”以促进贸易",
+      "provider": "Google Translate"
+    },
+    "3ee491750e02f0e49113254a5f9c4e391ab0bcd745644df1fcebdc49fda73a9b": {
+      "original": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands",
+      "translated": "万宝路制造商奥驰亚和日本烟草斥资 370 亿美元收购英国帝国品牌",
+      "provider": "Google Translate"
+    },
+    "bdd35dd753c05c2bfcac7c0fe2f05f66aec4ae3f0c26c05381a3ea49888126c5": {
+      "original": "Exclusive | Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+      "translated": "独家|马克·沃尔特 (Mark Walter) 与 TWG Global 正在商谈解决刑事调查问题",
+      "provider": "Google Translate"
+    },
+    "003f0962a8640b9c7b3edff3531871333f04d176ce97b38caf6398ad55d189fc": {
+      "original": "U.S. Crude Oil Stockpiles Post Weekly Decline",
+      "translated": "美国原油库存周度下降",
+      "provider": "Google Translate"
+    },
+    "ec4339e07f5147dea582ec389212ab5c0e8f1b31eaa2f968aa8bd0dd58ff952b": {
+      "original": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+      "translated": "谷歌同意允许学校关闭人工智能功能 10 亿美元和解协议",
+      "provider": "Google Translate"
+    },
+    "05e04e0b7d4d7952d036e529340e2ed88309d86312ec46a66aab458713554b08": {
+      "original": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+      "translated": "Nvidia 即将在华尔街融资交易中向 Anthropic 出售价值 170 亿美元的芯片",
+      "provider": "Google Translate"
+    },
+    "95491e989caca7e9202c1c6fbf768b8eb2ce664dd7642b2176f922c897032085": {
+      "original": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+      "translated": "OpenAI 的 Skydive 被誉为消费者人工智能的新突破",
+      "provider": "Google Translate"
+    },
+    "8d28e41e7b2a0a2664f79b6811a078e548203fb9cddb36fd04e46261e6b53810": {
+      "original": "Vecima Announces Results of AGM",
+      "translated": "Vecima 公布年度股东大会结果",
+      "provider": "Google Translate"
+    },
+    "121f1bfd639639a612cf1cd5d6c42549cc7bd1cb8a8dbcdba0a29ea58f7656da": {
+      "original": "Xcel Energy Inc. Board Declares Dividend on Common Stock – Company Announcement",
+      "translated": "Xcel Energy Inc. 董事会宣布普通股股息 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "c8562bcb999fbe49abdd649e53b65cbb9a9e6548cd5016fa9ff9de186eafe719": {
+      "original": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+      "translated": "中国研究人员使用 OpenAI 的新模型寻找加密漏洞",
+      "provider": "Google Translate"
+    },
+    "365337b27cf760f9c597cfa495b38307927606b20fef1203870d74c1053a18f8": {
+      "original": "Donald Trump’s tawdry G20 summit",
+      "translated": "唐纳德·特朗普 (Donald Trump) 庸俗的 G20 峰会",
+      "provider": "Google Translate"
+    },
+    "b1888a25b6aebe56d7bb07341e6dd66bee3ce5285e73eeb51bfe1d50afcc4c31": {
+      "original": "Transaction in Own Shares – Company Announcement",
+      "translated": "自有股份交易 – 公司公告",
+      "provider": "Google Translate"
+    },
+    "b19294ecbacbd34ae262cd8a263ba2d9bd1ee4129c36ebf041d503be23f8a63b": {
+      "original": "Holding(s) in Company",
+      "translated": "公司持股",
+      "provider": "Google Translate"
+    },
+    "6bcd0dad29a8daf83566fe5fe39f4bb64aca584cf7897f6973d1e54251c4d816": {
+      "original": "Nvidia executive takes on duties of employee Huang had affair with",
+      "translated": "英伟达高管接手与黄有染的员工的职责",
+      "provider": "Google Translate"
+    },
+    "e18ce35ed83fe560c8b4ab4ced57133543320b5aaef0b69e987955e49fd297cf": {
+      "original": "Lancashire Holdings Limited - Director/PDMR Shareholding – Company Announcement",
+      "translated": "Lancashire Holdings Limited - 董事/PDMR 持股 - 公司公告",
+      "provider": "Google Translate"
+    },
+    "295c43b70e2883fbd7c6600f7304b7af15a52444cc976f1240c9252e874afea8": {
+      "original": "In Italy, football fans are cheering for Mussolini",
+      "translated": "在意大利，球迷们为墨索里尼欢呼",
+      "provider": "Google Translate"
+    },
+    "933cd813cfcbd11ba90fef151b307f1a4421ec95ca66c2ed046c70e82507cb02": {
+      "original": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+      "translated": "伊朗加大对霍尔木兹海峡附近油轮的攻击力度，以挤压石油贸易",
+      "provider": "Google Translate"
+    },
+    "7f381b06aba619013b1c2bd3a2ef72dcad59735ea3a5c72efc873243efded67b": {
+      "original": "Top Fed official warns of threat to financial stability from AI boom",
+      "translated": "美联储高级官员警告人工智能繁荣对金融稳定构成威胁",
+      "provider": "Google Translate"
+    },
+    "19dabafbd49fec52c3f46f17f6eec0a58c74970f6098717e5d2b142efdd51899": {
+      "original": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+      "translated": "美光科技与苹果公司的内存大交易是一系列胜利中的最新一项。现在大考验来了",
+      "provider": "Google Translate"
+    },
+    "527143e58810d98a4fba9905051b1a73e32dc8c33f3ded728a66b4579adc5555": {
+      "original": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+      "translated": "凯瑟琳·明修：黄仁勋不是美国企业界的问题，他只是一个症状",
+      "provider": "Google Translate"
+    },
+    "2644d26b4c52fe7c4ba603a28db3d45571cd2d37f159a534117bc8578f894f85": {
+      "original": "Principal CEO: We're going to work to fulfill our obligations and make it right with customers",
+      "translated": "首席首席执行官：我们将努力履行我们的义务并与客户保持良好关系",
+      "provider": "Google Translate"
+    },
+    "06d1040df3cd0a88d1bb367b7737cdab0a0b0da2eaf53c1f2e9dcc953e464064": {
+      "original": "UBS loves SpaceX and these other top picks for 2027",
+      "translated": "瑞银青睐 SpaceX 和其他 2027 年首选公司",
+      "provider": "Google Translate"
+    },
+    "2b22da2490a98bd046f0d38e28fb41b355d4ae3d1215151626193bd880e83162": {
+      "original": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "translated": "首席首席执行官：有迹象表明“人工智能参与”网络攻击",
+      "provider": "Google Translate"
+    },
+    "113c92830bc8afc5f30af3e54e9f7aeb7ff2c432e0c9ee7d5d8e72ffb13ecfa6": {
+      "original": "A massive trade just happened in Anthropic. Watch Options Action live",
+      "translated": "Anthropic 刚刚发生了一场大规模贸易。观看选项行动直播",
+      "provider": "Google Translate"
+    },
+    "ae7350285d539f8b82d917e375e1b994589ef51c8a7b0e3869cb9f02dbfe4419": {
+      "original": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "translated": "皮罗猛烈抨击摩根大通和第一资本银行削减特朗普银行业务，但表示没有违反任何法律",
+      "provider": "Google Translate"
+    },
+    "d25cbc2d5a7910173d94cbcce06c8e30ae7c5adbd91695045bd996f4e90428d3": {
+      "original": "Options Action: Anthropic bears creep in",
+      "translated": "选项行动：人类熊悄然入侵",
+      "provider": "Google Translate"
+    },
+    "f72baac64d594b31b87af2c28d8dd036406df2706048514727eed54506b416e7": {
+      "original": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
+      "translated": "“圣诞老人”集会看起来令人怀疑。这是对冲的方法",
+      "provider": "Google Translate"
+    },
+    "6d90bdcbf8547079e0c9206aa873ee15b844fb229ba7625d92f34a67b76e015c": {
+      "original": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+      "translated": "哈佛训练有素的心理学家说，在假期期间用 5 个短语来应对家庭的“内疚陷阱”，而不会引起争吵",
+      "provider": "Google Translate"
+    },
+    "ab9470cbc3a40310c9d78794f1adc49e701eb086fe8730cac5b986eb099fbf9e": {
+      "original": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+      "translated": "谷歌支付 10 亿美元，让学校在 FTC 和解中选择退出 AI 模式",
+      "provider": "Google Translate"
+    },
+    "5a26d13333a365c97ccfcd71ebf6305cc0fdcfb615f8be14aedbf130550bd29d": {
+      "original": "Why U.S. home sales could stay weak even if mortgage rates fall",
+      "translated": "为什么即使抵押贷款利率下降，美国房屋销售也可能保持疲软",
+      "provider": "Google Translate"
+    },
+    "bde74598b3f5d8494ffb8eeae5e5d0bbed9630602cbf302b83e05e22dd8685b1": {
+      "original": "We're buying more of this high-quality stock as its sell-off continues",
+      "translated": "随着这种优质股票的抛售继续，我们正在购买更多股票",
+      "provider": "Google Translate"
+    },
+    "0992d85c1c4bd952786015ccdea2d094fbece42738d782d381e741b2c3a6f13a": {
+      "original": "The AI honeymoon is over. How to invest in tech for 2027",
+      "translated": "人工智能的蜜月已经结束。 2027 年如何投资科技",
+      "provider": "Google Translate"
+    },
+    "fdfd07d1c0efb46c61fe2dae6660d8649fda418cb986d18cbb8c48df354eeba7": {
+      "original": "Trump administration extends ACA enrollment deadline by a week, to Dec. 22",
+      "translated": "特朗普政府将 ACA 注册截止日期延长一周至 12 月 22 日",
+      "provider": "Google Translate"
+    },
+    "003f1015d81988c17e52b18fe69410e995cee927bc57d9e349d3524d5ee57b3a": {
+      "original": "‘I love your country’: Meloni’s K-pop-loving daughter writes to Lee in Korean",
+      "translated": "“我爱你的国家”：米洛尼热爱韩国流行音乐的女儿用韩语给李写信",
+      "provider": "Google Translate"
+    },
+    "034ba6a2f8375a04e244aa92003894457eb983a2e7a915a30cdbf6a359c16b63": {
+      "original": "No selfies with the mob: Sicily’s Corleone cracks down on mafia grave tourism",
+      "translated": "禁止与暴徒合影：西西里岛柯里昂严厉打击黑手党坟墓旅游",
+      "provider": "Google Translate"
+    },
+    "eea2a971d0b4ecf37157fbe7a27a0a0fd235a46a8e5e6647988a610ffd822ac3": {
+      "original": "Israeli artillery hits a UN facility in Syria, killing 2 Nepalese peacekeepers",
+      "translated": "以色列炮击叙利亚联合国设施，造成2名尼泊尔维和人员死亡",
+      "provider": "Google Translate"
+    },
+    "bf243221ab1ddad58413668c0e3b16eece3e0e9edcf491bc9afcffac7cecb85a": {
+      "original": "5 die in Kenya after eating anthrax-infected hippo meat",
+      "translated": "肯尼亚5人因食用感染炭疽病的河马肉而死亡",
+      "provider": "Google Translate"
+    },
+    "c6e56552c818f3143879974f0bedb5b64907163402ab81f746d124660d66f92f": {
+      "original": "2 killed after Israeli artillery shell inadvertently hits UN facility in Syria",
+      "translated": "以色列炮弹无意中击中叙利亚联合国设施 造成2人死亡",
+      "provider": "Google Translate"
+    },
+    "7b2aa30148714fb2ee1553a229d8ecb52f7470bae12312a4b78b71bcf3db1236": {
+      "original": "Vaudine England",
+      "translated": "沃丁 英格兰",
+      "provider": "Google Translate"
+    },
+    "bee251662da212738dbcd3d2f195fe6458d9e248ad84c7099b482a243ab635a1": {
+      "original": "Hong Kong firms must report data breaches within 48 hours or face hefty fines",
+      "translated": "香港公司必须在 48 小时内报告数据泄露，否则将面临巨额罚款",
+      "provider": "Google Translate"
+    },
+    "54682a0682a4ce489f28ed9324364c938089f6574a01c14df5becb8ac3cb70fb": {
+      "original": "Xi Jinping leaves for China from Miami as G20 summit concludes",
+      "translated": "二十国集团领导人峰会结束习近平从迈阿密启程回国",
+      "provider": "Google Translate"
+    },
+    "409c431f8893e6a80ecaf88fb97079c594f3877e2dacb5c5ad1250a98e49cac9": {
+      "original": "Hollie Doyle rides first Happy Valley winners of latest Hong Kong stint",
+      "translated": "霍莉·多伊尔 (Hollie Doyle) 夺得最新香港赛段首个跑马地冠军",
+      "provider": "Google Translate"
+    },
+    "7cfe7e92f41268d25541e4b905bdbbdf547c5ae5833b434f744895a3dae559c2": {
+      "original": "Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict",
+      "translated": "最高法院将审理特朗普对 E. Jean Carroll 8300 万美元判决的上诉",
+      "provider": "Google Translate"
+    },
+    "aa844bbe97935f2fca93101726d4dbca9fb9bbc37ebbbe9848831f045b104a1f": {
+      "original": "China’s ‘common destiny’ or Trump’s ‘America first’? A lesson in evolution",
+      "translated": "中国的“共同命运”还是特朗普的“美国优先”？进化论的一课",
+      "provider": "Google Translate"
+    },
+    "5d97e85f931918f7702b39a481cc01176e58c149b1b1260aa39142efad41ade1": {
+      "original": "‘I don’t drink iced milk tea’: Alice Mak debunks AI images of her dining alone",
+      "translated": "“我不喝冰奶茶”：麦丽娟揭穿她独自用餐的人工智能图像",
+      "provider": "Google Translate"
+    },
+    "bf8ca097956197845ff0c9beae793c25dbb1cd02a5dce3da4e3a39adfb973124": {
+      "original": "David Sutton",
+      "translated": "大卫·萨顿",
+      "provider": "Google Translate"
+    },
+    "cc5a9bfa95540e1ac03d27686fa62429654a1f1c3c556c43eb8f665ca2a72a42": {
+      "original": "Will Trump’s olive branches on chips and Taiwan survive the new Congress?",
+      "translated": "特朗普向芯片和台湾抛出的橄榄枝能在新国会中幸存吗？",
+      "provider": "Google Translate"
+    },
+    "50e62d533b84bf05c1434b5fbd236aff9ec66c068c36d3d10ea594854090dd25": {
+      "original": "Greg Torode: Latest Articles, Opinions and Editorials",
+      "translated": "格雷格·托罗德：最新文章、观点和社论",
+      "provider": "Google Translate"
+    },
+    "50b78c8480bbf4897aadeb000ac04d70ed4aea27d60eebf8c38c511a4019805f": {
+      "original": "Motorola's D-Fend Gets Up to $200M Drone Defense Contract",
+      "translated": "摩托罗拉 D-Fend 获得高达 2 亿美元的无人机防御合同",
+      "provider": "Google Translate"
+    },
+    "aecbfc88af410351d730e85dc796913c7cf8689a6ea7052e189a793e5c06cf81": {
+      "original": "Correction to Academy Sports & Outdoors FY Sales Outlook Headline on Dec. 8",
+      "translated": "12 月 8 日对 Academy Sports & Outdoor 财年销售展望标题进行修正",
+      "provider": "Google Translate"
+    },
+    "a020d72626d590d1335418443f11685036af7e1a1d47cd54202d5f0184bc22d7": {
+      "original": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+      "translated": "错过 RMD 每年给美国人造成超过 10 亿美元的损失。这是一个简单的修复方法。",
+      "provider": "Google Translate"
+    },
+    "9ea66143f213cf7393ee436ad2438cbbd1b4742413a86a36651a275b77be5e59": {
+      "original": "Here’s how to get your spark back at work",
+      "translated": "以下是如何让你在工作中重获活力",
+      "provider": "Google Translate"
+    },
+    "7fc97b8de13c8b6237c84107bf01a81926c443e15128c4c00914e00649c5afcc": {
+      "original": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
+      "translated": "不要责怪你的医生精疲力竭和分心。请采取以下步骤来确保您的意见得到倾听。",
+      "provider": "Google Translate"
+    },
+    "e57741d17da81379b869c293d1cc3b89394117061e8eeac5068419a52e0d7d7b": {
+      "original": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+      "translated": "参议院将于明天就 Nvidia 问题对霍华德·卢特尼克 (Howard Lutnick) 进行猛烈抨击。这是市场可能面临的危险。",
+      "provider": "Google Translate"
+    },
+    "3a5497a659991a0e16129ee14fa97a6ff1a83e47bac029b33f402130762cd9ea": {
+      "original": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+      "translated": "我最好的朋友多年来一直没有偿还她 61,000 美元的学生贷款。专家建议她应该这样做。",
+      "provider": "Google Translate"
+    },
+    "f841b41aa6920d4f1cfa2ec9641598fb4c085c790647ff65f494775800379e88": {
+      "original": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+      "translated": "软件股明年可能卷土重来——这 6 只股票刚刚被评为首选",
+      "provider": "Google Translate"
+    },
+    "94870729a9b628d8e6fa66ffa4290e7a66447ce3fc3267974b617c3a5f71ae7d": {
+      "original": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+      "translated": "英伟达股价小幅走高，但该公司面临的挑战越来越大",
+      "provider": "Google Translate"
+    },
+    "a1fd430e983057b77afb0e7c5217e1632c70d6e2b9db79541bf9032c2fbde9a2": {
+      "original": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "translated": "“我们永远不会缺钱”：我和丈夫退休时拥有 300 万美元。为什么我对我们的好运气感到内疚？",
+      "provider": "Google Translate"
+    },
+    "3085d17cdf4133a71d95ddfd37083276591e9c2a1b94088ea2e51c3922d53b91": {
+      "original": "‘We want to avoid costly mistakes’: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "translated": "“我们希望避免代价高昂的错误”：我的儿子将获得 30 万美元的和解金。他如何保护它免受国税局的侵害？",
+      "provider": "Google Translate"
+    },
+    "dcd09a132201fc1f3798faab5cba2f90bd7f349a5b9ecbb08e9c0d9576e42e04": {
+      "original": "Google Rolls Out New Gemini Cybersecurity Model to Select Cyber Partners",
+      "translated": "谷歌推出新的 Gemini 网络安全模型来选择网络合作伙伴",
+      "provider": "Google Translate"
+    },
+    "12075bcfe7d7713d31b8cdac5250e5c886cb281517869b7b402e3e6d97449f58": {
+      "original": "GE Stock Price | GE Aerospace Stock Quote (U.S.: NYSE)",
+      "translated": "通用电气股票价格| GE航空航天股票行情（美国：纽约证券交易所）",
+      "provider": "Google Translate"
+    },
+    "7a73959f76ebfbd8fdb8252714459642a439cc2ecfb744502155e21cb5b97315": {
+      "original": "Google unveils new AI cybersecurity model that it says is so powerful you aren’t allowed to use it",
+      "translated": "谷歌推出新的人工智能网络安全模型，称其功能非常强大，以至于你无法使用它",
+      "provider": "Google Translate"
+    },
+    "2d43494dcc16415aa3e74ffcae09464f3fd7a7e496c575bea5960ab38ce36c43": {
+      "original": "Cybersecurity experts say don't panic about recent AI announcements",
+      "translated": "网络安全专家表示不要对最近的人工智能公告感到恐慌",
+      "provider": "Google Translate"
+    },
+    "7e86d53b29262e79db4a139cd09ad9921f8c978327e43fcf5dbbf6885365cf87": {
+      "original": "Nvidia stock is down 42%: Can it stage a comeback?",
+      "translated": "英伟达股价下跌42%：能否卷土重来？",
+      "provider": "Google Translate"
+    },
+    "05ea039259af30c546976c32ecbf0608a0bbd1974380cb1bd1a6ee0211c229e9": {
+      "original": "Micron Stock Soars After Apple Deal Promises Billions in Memory Chip Orders",
+      "translated": "苹果交易承诺数十亿美元的存储芯片订单后，美光股价飙升",
+      "provider": "Google Translate"
+    },
+    "a54904193dacaffb78be6fd2560ec9c84c4a17b0808b1578ce19e4c95ff9a435": {
+      "original": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+      "translated": "在备受期待的盈利公布之前，美光科技股价因与苹果扩大交易而飙升",
+      "provider": "Google Translate"
+    },
+    "785030b2dd4b665e60fd6a275938933716923e97ce3c375f07be2a1821c90c82": {
+      "original": "SK Hynix Yields “a 39% FCF Yield” on 2027 Estimates, Sandisk 35%, Micron 23%. Micron Isn’t the Cheapest",
+      "translated": "SK 海力士预计 2027 年的 FCF 收益率为“39%”，闪迪为 35%，美光为 23%。美光并不是最便宜的",
+      "provider": "Google Translate"
+    },
+    "01b28c943695173f01ea288a00b99659a937e985cb31e7efacd3813cd98db792": {
+      "original": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes",
+      "translated": "特朗普与习近平的会谈提升了中国芯片的希望，英伟达和 AMD 股价上涨",
+      "provider": "Google Translate"
+    },
+    "62279a2d1b9e3b1e5f024c9927b6f1b453a945bb83e5962fdfa5852ab0c3ff6c": {
+      "original": "STMicroelectronics Stock Jumps on New Multibillion-Dollar AWS Deal",
+      "translated": "意法半导体股价因新的数十亿美元 AWS 交易而上涨",
+      "provider": "Google Translate"
+    },
+    "c810e4fc1eb888e594fde10de29875321f0a07773a7d0a292dbd42d653ff094b": {
+      "original": "What the latest VIX spike may be trying to tell investors",
+      "translated": "VIX 最新飙升可能试图告诉投资者什么",
+      "provider": "Google Translate"
+    },
+    "32611f8cc0ca68b4fafcb499c7f917f0995a46212338f8f4a7d040d1f11263af": {
+      "original": "Half of all AI companies could fail in the next 5 years, former Cisco CEO warns",
+      "translated": "思科前首席执行官警告称，未来 5 年内，一半的人工智能公司可能会倒闭",
+      "provider": "Google Translate"
+    },
+    "d7c62e1a150a953c49ad0b8c736de801f3ebdd73bb141daba9226efbefe7473b": {
+      "original": "New York attorney general investigating Nvidia over affairs, Megaspeed relationship",
+      "translated": "纽约总检察长正在调查 Nvidia 事务、Megaspeed 关系",
+      "provider": "Google Translate"
+    },
+    "d7741ac2b7e8ede4ab98bed87be135a9f9f408c81e903832efd7fb59732c99e9": {
+      "original": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
+      "translated": "12 月 16 日午盘：市场低迷，美光科技上涨 6%",
+      "provider": "Google Translate"
+    },
+    "146fda3795eddbf5f6db1e55a14b1b9184297823a340ef640548cb699005c8df": {
+      "original": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
+      "translated": "苹果 85 亿美元的美光交易对苹果股票来说是个好消息的 3 个原因",
+      "provider": "Google Translate"
+    },
+    "b915c804089608c4a4bcc9156da803e5a3b71518a774a748f07fd8dc9fd7a39f": {
+      "original": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
+      "translated": "由于人工智能反弹摇摆不定，美联储加息押注挥之不去，华尔街在震荡交易中小幅上涨",
+      "provider": "Google Translate"
+    },
+    "7f833e770342924412856aebceefd7f845161ba3b1d8c4c45cbd21f0c724a9cc": {
+      "original": "Micron Stock Rises as Apple Commits $8.5 Billion to US Memory",
+      "translated": "苹果向美国内存投资 85 亿美元 美光股价上涨",
+      "provider": "Google Translate"
     }
   }
 }
