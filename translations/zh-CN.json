@@ -11813,6 +11813,536 @@
       "original": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "translated": "NVIDIA公司(NVDA) 股票价格,新闻,引文和历史 - Yahoo! Financial Canada",
       "provider": "Argos OPUS-MT"
+    },
+    "0227a42287324a8ba33f10d646e7af4d273541a61369af67f2535878b55e96c8": {
+      "original": "Anthropic expands Claude safeguards, to block pretraining research",
+      "translated": "Anthropic扩大Claude的保障措施 阻止预训研究",
+      "provider": "Argos OPUS-MT"
+    },
+    "45e4a98ff8a2eb279b33674ba83481039dcd8be5aaf0c189c74a5921794151eb": {
+      "original": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override",
+      "translated": "由共和党领导的州在特朗普否决后,",
+      "provider": "Argos OPUS-MT"
+    },
+    "1dba2d10da9d95dc90aeff2b90a958c18a7c715b390aa1ce913145d5df525808": {
+      "original": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "translated": "路易吉·曼吉奥内因杀害健康保险首席执行官被判处35年徒刑",
+      "provider": "Argos OPUS-MT"
+    },
+    "c8e9047b19d4881f68d16ad314ff6ccb82a47a937041d61430ce931a6cf35eab": {
+      "original": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+      "translated": "美军士兵被判犯有 Polymarket在Maduro的 ocus上下注的线上诈骗罪",
+      "provider": "Argos OPUS-MT"
+    },
+    "6904a4f6410d8fb57e2e966fdf634a6912e5a7b415747a59d5141a0d47086b79": {
+      "original": "Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+      "translated": "越南的越戰機在2周內接送14架新的空中客车,波音飞机",
+      "provider": "Argos OPUS-MT"
+    },
+    "ae5eee514c2814a8d65bd0bcd87b1ce3dd89b14205d858917f8123bc84e1a9ba": {
+      "original": "DOJ lawyer who defended Trump policies wins Senate confirmation for judgeship",
+      "translated": "捍卫川普政策的DOJ律师赢得参议院对法官资格的确认",
+      "provider": "Argos OPUS-MT"
+    },
+    "fad9da33e63024d739062029354ed50a0252a14002ea845f92fca025f7e7547c": {
+      "original": "Stocks close higher for third day but Micron weighs on chip rally",
+      "translated": "第三天股票接近,但微量重在芯片集合上",
+      "provider": "Argos OPUS-MT"
+    },
+    "75577b29782aaa5415dc998fa7dd15e8dd76092d4a0b748561f7a47b3e0937f0": {
+      "original": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+      "translated": "美国参议院通过农场法案,将两党立法送到特朗普的办公桌.",
+      "provider": "Argos OPUS-MT"
+    },
+    "ca872f8e50be6dc306efdce38b0c334f322261ecc1dcdf7eda78a73bd5623e41": {
+      "original": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+      "translated": "外交家说,",
+      "provider": "Argos OPUS-MT"
+    },
+    "4853af78ecb39a4601556a6e7a611c3926b8a8e92a5ecb0bf2d49c84a81cbd18": {
+      "original": "Nvidia board consulted US national security officials before Huang's return",
+      "translated": "Nvidia董事会在黄先生回来前 咨询了美国国家安全官员",
+      "provider": "Argos OPUS-MT"
+    },
+    "19585b65347ca6432497e6676200a7e9f96e8aaeb09cea5cc1b9983dbfcf6596": {
+      "original": "US agrees to extend Trump tariff refunds for smaller importers",
+      "translated": "美国同意延长特朗普对小进口商的关税退税.",
+      "provider": "Argos OPUS-MT"
+    },
+    "880e02193750d66f34dfac60f8b8993c25f5f6bfe20b4c61cebbd5ed7616b79d": {
+      "original": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+      "translated": "川普威胁要从韩国撤出军队 除非首尔多付点钱",
+      "provider": "Argos OPUS-MT"
+    },
+    "669af03fe55fca3623816d35a0e4949995a75683c7430bd1b75f8fef6e39d9ea": {
+      "original": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+      "translated": "特朗普说,他想要美联储的厨师出来, 因为哈塞特准备报告",
+      "provider": "Argos OPUS-MT"
+    },
+    "51fc90f8fcb102baf28eaa8e25ad2291e73bd75699921791f6ef804157b8e9fe": {
+      "original": "Trump says a meeting with North Korean leader will be arranged next year",
+      "translated": "特朗普说明年会安排会见朝鲜领导人",
+      "provider": "Argos OPUS-MT"
+    },
+    "f05cfc717afd90d0f83783404a8d2ce56fd507cad28f3eea5962a7af5ea8f912": {
+      "original": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "translated": "华尔街监管者 股票交易规则",
+      "provider": "Argos OPUS-MT"
+    },
+    "c659b7a93cf3a4696ac2afbb4ee5f2de204e233af1b28fcbaf73e7719643c2cf": {
+      "original": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+      "translated": "亚马逊计划支持宾夕法尼亚州的维斯特拉核项目",
+      "provider": "Argos OPUS-MT"
+    },
+    "35a432dc6544495a5684fbea43cef735f5fca8ce31a1f3d42b37a2a017a851b7": {
+      "original": "Nike to Freeze Hiring, Cut Back on Travel in Effort to Offset Weak Sales",
+      "translated": "耐克以冻结雇用, 削减旅行 努力到偏移弱销售",
+      "provider": "Argos OPUS-MT"
+    },
+    "d872c245773dafd25bc53715e85e6945ead5ce95c0f574e6dd428d43181bf0d1": {
+      "original": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+      "translated": "一本记录背后的神秘律所 630亿海斯特在宾南斯",
+      "provider": "Argos OPUS-MT"
+    },
+    "ca5639d34339874ac49c280e47a7894bba71b844683121211a6ece6474b08999": {
+      "original": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+      "translated": "Nvidia的麦迪逊黄帝 转动魅力重建父亲的地位",
+      "provider": "Argos OPUS-MT"
+    },
+    "1150851b65cfcfb18de2afc82b34a5ac5b4698ee9c555ae5370e49fab6832ddf": {
+      "original": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
+      "translated": "特朗普重新燃起Fire Feder的Lisa Cook With Report Summary的希望,",
+      "provider": "Argos OPUS-MT"
+    },
+    "5e44e3b16b3112d131a2cab997fcf7af5fefa3e8ea53121fec290c547a7543b7": {
+      "original": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+      "translated": "Mangione因杀害保健主管而入狱35年",
+      "provider": "Argos OPUS-MT"
+    },
+    "f8eadd501ac7212b4dc3c75f6826fd3339a354bbd4a690e76bf95fb9acbef436": {
+      "original": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+      "translated": "Oracle- OpenAI 数据中心天然气管道延迟3个月",
+      "provider": "Argos OPUS-MT"
+    },
+    "2684c6b7fb89082c49dae7bfbf3d03612de1192de9e07b192fcdceeb3d3bea04": {
+      "original": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+      "translated": "加拿大,美国,《关税协议》,Carney告诉CBC",
+      "provider": "Argos OPUS-MT"
+    },
+    "a54f7496d8e5a709d1f736eae4ff4eeb0375bd335d2e3039b9487c5cfeea0db7": {
+      "original": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+      "translated": "特朗普威胁要从朝鲜撤出军队 以克服贸易赤字",
+      "provider": "Argos OPUS-MT"
+    },
+    "b6e220f1f270d67f9d55d6cddfa52ab1b19e8fcd2c4c35012919549980f0667f": {
+      "original": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
+      "translated": "特朗普指中国在台湾的\"尖端芯片制造者\"",
+      "provider": "Argos OPUS-MT"
+    },
+    "111c9f912d679b9a67d5f0ded8ba799290486d1f33f46764104945372b4bacbf": {
+      "original": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
+      "translated": "举报人联盟FAAAI工具危及飞行安全",
+      "provider": "Argos OPUS-MT"
+    },
+    "a96709ecb7646830a1cbf70c7351357d4e5b4a20f66631d828243447490e4af0": {
+      "original": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+      "translated": "Bessent向Nvidia安全委员会发言 公司告诉参议员",
+      "provider": "Argos OPUS-MT"
+    },
+    "4de725a2567eb673bff385228a9b1feaf79c0bfdbd18c163b79c9d94357d0abf": {
+      "original": "US Stocks Surge for Third Day as Confidence in AI Trade Returns",
+      "translated": "美国股票热腾腾第三天作为对AI贸易收益的信心",
+      "provider": "Argos OPUS-MT"
+    },
+    "870f1c8c1e697ecc2ae5339c9a4da47313fb5b9b0c1254fb0d69f17d11f82ab9": {
+      "original": "U.K. Inflation Holds Steady as BOE Officials Decide on Key Rate",
+      "translated": "英国的通胀率稳定,由英国统计局官员决定关键利率",
+      "provider": "Argos OPUS-MT"
+    },
+    "8ef177bd979f069d3cec47e5c2d0c089dcebc49860fc09123c31bdf46b3948d7": {
+      "original": "U.S. Sending Marines to Guantánamo as Trump Hangs Military Threat Over Havana",
+      "translated": "美国派遣海军陆战队前往关塔那摩 作为特朗普杭斯军事威胁飞越哈瓦那",
+      "provider": "Argos OPUS-MT"
+    },
+    "75f6d29dd083f5175ab7a020598489d964dc0f5e04c592e7e3c9d000d9d66480": {
+      "original": "Soldier Who Bet on Maduro Capture Convicted of Wire Fraud",
+      "translated": "赌马杜罗抓捕犯电线诈骗罪的士兵",
+      "provider": "Argos OPUS-MT"
+    },
+    "444a6c9ea9b894b4d3aed0c5a211ca7ef306489a2e37d724c4974b6dd4c394b4": {
+      "original": "Opinion | JD Vance’s Warning to American Business",
+      "translated": "JD Vance对美国企业的警告",
+      "provider": "Argos OPUS-MT"
+    },
+    "164a8842561dd94fcc633c8b80af3e860fbfa602cca0b2b6da36f0e4ffeca7ec": {
+      "original": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+      "translated": "好莱坞最难的魔术诡计:20亿的电视重制版“哈利波特”",
+      "provider": "Argos OPUS-MT"
+    },
+    "b8e81a9c8b86ba84db209031c770224a80c2d58a8f46ab98dead19c71ccb49ba": {
+      "original": "BOJ Poised to Deliver Third Rate Hike of Year as Focus Turns to 2027 Path",
+      "translated": "当焦点转向2027年道路时,日本统计局希望实现三年一来的目标",
+      "provider": "Argos OPUS-MT"
+    },
+    "fcbd4f29366bccdf9df445e77152eec56d9eb5fc4af993263aea3b323c5869da": {
+      "original": "Exclusive | Kroger Hires Former Walmart Executive to Pick Products and Set Prices",
+      "translated": "Kroger Hirres 前任沃尔玛公司负责采摘产品和设定价格的行政主管",
+      "provider": "Argos OPUS-MT"
+    },
+    "a49ff35762c4c2af0312ab2e686fa055dd4bf1352a0da7a48d3e0c6cab4b93b4": {
+      "original": "Workers with Bodycams Are Training AI to Do Their Jobs",
+      "translated": "有人体摄像头的工人正在培训大赦国际以从事其工作。",
+      "provider": "Argos OPUS-MT"
+    },
+    "e7195adb9de26aefa2ed1ed17d046125d6119d293fb29d19627fe5024fd22553": {
+      "original": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode",
+      "translated": "最新隐私噩梦:AI可以读破碎的文件和您的手机密码",
+      "provider": "Argos OPUS-MT"
+    },
+    "d14216274a7e9046881cd5ec9ca755eb2623bc8a07384f88e2c1b7b046d851f3": {
+      "original": "Basic Materials Roundup: Market Talk",
+      "translated": "基本材料综述:市场谈话",
+      "provider": "Argos OPUS-MT"
+    },
+    "35f9bc9967a7a66646c82ef4156ad6327b33c2ba6cd6a6cf8a62917154ef6dc9": {
+      "original": "Exclusive | Perella Weinberg’s Restructuring Partners Sign Noncompete Pacts After Departures",
+      "translated": "Perella Weinberg的重组伙伴在离开后签下无资格契约",
+      "provider": "Argos OPUS-MT"
+    },
+    "c9635f6dc511543f0a061c97ffb90dcd1bdc8a1cd01d586562bd4a094cf45a90": {
+      "original": "Chattanooga’s Signature Mountains Are Drawing Million-Dollar Home Buyers",
+      "translated": "查塔努加的签名山正在吸引百万-多拉尔家庭买家",
+      "provider": "Argos OPUS-MT"
+    },
+    "1ee53af42f2b5ded82975f835074336933abe19d359678a0baff2d8e7378415d": {
+      "original": "Donald Trump holds meeting with feuding cabinet members Howard Lutnick and Scott Bessent",
+      "translated": "唐纳德·特朗普(英语:Donald Trump)与仇家内阁成员霍华德·吕特尼克(英语:Howard Lutnick)和斯科特·贝森特(英语:Scott Bessent)举行会谈.",
+      "provider": "Argos OPUS-MT"
+    },
+    "4b14ed339fa3ad1937a5447d00590613d0471d723ae7ec1cf2825e56a6b8bcae": {
+      "original": "US soldier who bet on capture of Nicolás Maduro convicted in Polymarket trading case",
+      "translated": "在Polymarket交易案中被判有罪的Nicolás Maduro被抓获的美国士兵",
+      "provider": "Argos OPUS-MT"
+    },
+    "478336173b40a8f779ffa59d06f4083b8ac20f398118cd263e870259c0fdd12d": {
+      "original": "Cambridge university chancellor investigated over sexual misconduct allegations",
+      "translated": "剑桥大学校长调查性不当行为指控",
+      "provider": "Argos OPUS-MT"
+    },
+    "8ad0619fd50ba195a284d29b320301f8799ef5fda9aef30f572e0120a684dd62": {
+      "original": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+      "translated": "路易吉·曼吉奥内因杀害联合保健主任被判处35年徒刑",
+      "provider": "Argos OPUS-MT"
+    },
+    "e5519f317df56f062c622a80b2b54fa388f85d6502e0f9536d4c8ba0802a9ff7": {
+      "original": "Perella Weinberg shares plunge as rainmakers set to depart for rival",
+      "translated": "佩雷拉·温伯格的股份在降雨员准备离开时跌落至竞争对手的地步",
+      "provider": "Argos OPUS-MT"
+    },
+    "4516cb04f0ca1ca1005494ca048a05bd1bcb58d60846d1e6d5b3d466532dd240": {
+      "original": "How the cyber hackers stole Australian Christmas",
+      "translated": "网络黑客是如何窃取澳大利亚圣诞节的",
+      "provider": "Argos OPUS-MT"
+    },
+    "bddd45b674a6deab80445d6e189ce063eadaeb0ce1f86340713d09f44ae936d7": {
+      "original": "L3Harris Breaks Ground on $1 Billion Virginia Expansion – Company Announcement",
+      "translated": "L3 Harris 突破了 10 亿美元弗吉尼亚州扩张 – 公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "02b87be49faa8a1553d74d11d9e0ffcc7c647298a0cbf1c7c11504fd3d037924": {
+      "original": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+      "translated": "Kevin Warsh反对通货膨胀的战斗,",
+      "provider": "Argos OPUS-MT"
+    },
+    "8aca540b3b3a2afdfeff1616af8aab0930381389b637624c8ce9c6940aa30b13": {
+      "original": "Canadian Investment Regulatory Organization Trading Halt - S – Company Announcement",
+      "translated": "加拿大投资监管组织贸易停止 -- -- S -- -- 公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "50f1a1e42bdc1e6a3acb09837de356dbf832d4f4b1e161a1289e2dd57024f783": {
+      "original": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
+      "translated": "美国称,工作人员以花旗骗取受制裁银行拥有的客户",
+      "provider": "Argos OPUS-MT"
+    },
+    "72aceaac409b6217f1eb20356946d9a9b2f1614116072484c08788d3f3622536": {
+      "original": "Former Ukraine army chief resigns from role as ambassador to UK",
+      "translated": "前乌克兰陆军总长辞去驻联合王国大使职务",
+      "provider": "Argos OPUS-MT"
+    },
+    "b76da67d1a96b50d64507e22b75dcc230736a16a3fd07b9f3dc7f7dee0ed1988": {
+      "original": "Robinhood users trading with Grok AI can opt out of human controls",
+      "translated": "与Grok AI交易的Robinhood用户可以选择退出人类控制.",
+      "provider": "Argos OPUS-MT"
+    },
+    "37d5b181b6645e8076073f1e6e26781b9f711175299d56b12e206a53e4f850d4": {
+      "original": "Check out Trading Central Quant Global 50 Equity UCITS ETF USD Accumulating's stock price (TCQW) in real time",
+      "translated": "实时检查贸易中心Quant全球50股股(UCITS) ETF USD 累积股价(TCQW)",
+      "provider": "Argos OPUS-MT"
+    },
+    "76ba433f519e82ef5c3b6283789bb598e72ee1c2eb40c4fcec95e7056a00317c": {
+      "original": "Jim Cramer answers questions from Investing Club members",
+      "translated": "Jim Cramer回答投资俱乐部成员的问题",
+      "provider": "Argos OPUS-MT"
+    },
+    "4b865b740db37cceddadd3f0d8ca0a9e2d28c733b843833b9ba5755b688d474d": {
+      "original": "Jim Cramer says mounting lawsuits in a company means sell",
+      "translated": "Jim Cramer说公司不断起诉意味着要卖",
+      "provider": "Argos OPUS-MT"
+    },
+    "852592fefe1407e2a21cc7df5b8c6b0bf63ff20d9fcfe9b504962e94f53e42f5": {
+      "original": "Every time you make a mistake in investing, you can learn something, says Jim Cramer",
+      "translated": "你每次投资出错 都能学到一些东西 吉姆·克拉默说",
+      "provider": "Argos OPUS-MT"
+    },
+    "c9b0cff3f82c7745e2da466be164a764a662e1997cbf009c043e34b3177ded0b": {
+      "original": "Jim Cramer’s guide to investing: Why anger is one of an investor’s worst enemies",
+      "translated": "Jim Cramer投资指南:为什么愤怒是投资者最坏的敌人之一?",
+      "provider": "Argos OPUS-MT"
+    },
+    "9e8ca46fe7bc2c7502d1273b759f4a706a4a9a44d73556805a741acbbbf74835": {
+      "original": "Jim Cramer’s guide to investing: Don't ignore these two corporate red flags",
+      "translated": "Jim Cramer投资指南:不要忽视这两面公司红旗",
+      "provider": "Argos OPUS-MT"
+    },
+    "4bfc157c62b23918bb97d427d6523c31cb9e1cb09518af6c336c4d4153d0f09f": {
+      "original": "Final Trade: AMZN, EEM, XLE, CMC",
+      "translated": "最后贸易:AMZN、EEM、XLE、CMC",
+      "provider": "Argos OPUS-MT"
+    },
+    "9b53ccd98aba8786a4526e13681f88b0ecc4c7517ce188fce3c771ec6ab415fa": {
+      "original": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "translated": "美国士兵在Polymarket赌注案中因马杜罗突袭被判犯有电线诈骗罪",
+      "provider": "Argos OPUS-MT"
+    },
+    "ae1a5b2775e6b09989d80426c7d16e44c88316bac9e9c83961c43f67304cb00a": {
+      "original": "Jim Cramer’s guide to investing: when to cut your losses and walk away",
+      "translated": "Jim Cramer投资指南:何时减少损失,",
+      "provider": "Argos OPUS-MT"
+    },
+    "074a1c549eabc85597a14b81b50bde9eed66a018cd56b91ef15453dd6a677653": {
+      "original": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "translated": "Jim Cramer的投资指南:每个投资者应该学到两个教训",
+      "provider": "Argos OPUS-MT"
+    },
+    "6f8ce86145dcf4ad83111cbadd3eb531e91d466c8e317fa0be01d6faab0cace3": {
+      "original": "This estate planning checklist can help you get your affairs in order",
+      "translated": "这份地产规划清单可以帮助您处理好您的事务",
+      "provider": "Argos OPUS-MT"
+    },
+    "77f63ef1120f59815dea97eb26fe4ca856cec30ca858c7505c716650819e3ce8": {
+      "original": "'Fast Money' traders on if they 'believe' in the market bounce",
+      "translated": "\"快钱\"交易商,如果他们 '相信'在市场上反弹",
+      "provider": "Argos OPUS-MT"
+    },
+    "687b2dd348dfd5d3b6c5908f6d99478c7c54200b8b457e063b05135d2b0cca77": {
+      "original": "Chart Master: Rebound on deck for bank stocks?",
+      "translated": "图表主机:重新装入甲板,用于银行股票?",
+      "provider": "Argos OPUS-MT"
+    },
+    "22cfc45c7d92e576645d69dd48aa24a89129143106f64192845547ed501da0a0": {
+      "original": "Morgan Stanley's David Roman: Medtech is beaten down but there's still buying opportunities",
+      "translated": "Morgan Stanley's David Roman: Medtech被打倒了 但还是有买机会的",
+      "provider": "Argos OPUS-MT"
+    },
+    "493146af2cc8a0bd81ab06d9413a833d643074926fbbe904bd26543ea4de50bc": {
+      "original": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "translated": "Anthropic 12% 首次超过2万亿美元市场上限",
+      "provider": "Argos OPUS-MT"
+    },
+    "99f08c0e7769491999a217b664bc6a426bfdc3ac5625359ab678a980cdb2784a": {
+      "original": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector",
+      "translated": "从Evergrande到Agile,PAG在陷入困境的地产部门深挖黄金",
+      "provider": "Argos OPUS-MT"
+    },
+    "21d6d461148ca72f058648ed3ffc5385a70c1533a9d78712f32aad01581467b4": {
+      "original": "Chinese boy spends hours writing poem in calligraphy on home window partly on knees",
+      "translated": "中国男孩花几个小时在家中的窗户上用书法写诗,有的跪着",
+      "provider": "Argos OPUS-MT"
+    },
+    "ad35bee93da1b8f46868e38ed414e76af44dccefcee8d1e752b0b7fd4e50799b": {
+      "original": "From missile subs to the Pacific: what Japan’s military overhaul means for China",
+      "translated": "从导弹潜艇到太平洋:日本军事整顿对中国的意义",
+      "provider": "Argos OPUS-MT"
+    },
+    "cf6c9acd85b92c28e2154b1419b71bdd5cc099e0f1d8c8532c80eaa2108a5a56": {
+      "original": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+      "translated": "中国研究人员在被禁前使用OpenAI破解加密数学",
+      "provider": "Argos OPUS-MT"
+    },
+    "fb920ed70dd34c31459380bcfcbe9aba4213caf905ca0d3350e8778032908bdc": {
+      "original": "France deploys 70,000 police to prevent repeat of October riots",
+      "translated": "法国部署了70 000名警察,以防止10月的暴乱重演",
+      "provider": "Argos OPUS-MT"
+    },
+    "db1fcfedf78d3bc55e9fd107ac02e81665efbe356b8310c80f41fce04466ea52": {
+      "original": "With sky-high airfares, where are Hongkongers headed this Christmas?",
+      "translated": "高空的机票 洪肯格斯今年圣诞节要去哪儿?",
+      "provider": "Argos OPUS-MT"
+    },
+    "0413799635b60823d91fdeb1f3c978f5239f2e020d22fe77589ec1b4d05de6a9": {
+      "original": "In Sri Lanka, humans and elephants are locked in a deadly stand-off",
+      "translated": "在斯里兰卡,人类和大象被锁在致命的对峙中",
+      "provider": "Argos OPUS-MT"
+    },
+    "7a73f9ca3f3dc4309d128d40ec2e1aba1710825828c5d2744bbf9469c0381fd9": {
+      "original": "China’s C919 jet expands network outside mainland China with Macau flights",
+      "translated": "中国C919喷气机与澳门航班在中国大陆外扩展网络",
+      "provider": "Argos OPUS-MT"
+    },
+    "ac5fc075cdb9b7cc793725b66ece9ec517681737fbd78d28d5e63811cf2e3ea2": {
+      "original": "Southeast Asia’s haze isn’t inevitable. So why won’t it end?",
+      "translated": "东南亚的雾霾并不是不可避免的。 那么为什么它不会结束呢?",
+      "provider": "Argos OPUS-MT"
+    },
+    "626f3f3569372226d389346f986bfe0e0cc6ddd6613a75f57d8069508b150044": {
+      "original": "German chess enthusiast to cap off 10,000km cycling trip with event in Hong Kong",
+      "translated": "德国国际象棋爱好者在香港举办赛事,",
+      "provider": "Argos OPUS-MT"
+    },
+    "0cb05607c48e56688308db777033a2ebab0ad8b0331b87c3320cd6a9f24a089b": {
+      "original": "How new philanthropy is blending profit and purpose",
+      "translated": "新的慈善事业是如何混合利润和目的的",
+      "provider": "Argos OPUS-MT"
+    },
+    "c12efc4920f5a441edf078694dcb8aebf06ed0e6e963338b9eb03ef9532ac070": {
+      "original": "Olivia Kim Quinn’s killer called emergency only after shooting, police now say",
+      "translated": "Olivia Kim Quinn的凶手在枪击后才报警 现在警方说",
+      "provider": "Argos OPUS-MT"
+    },
+    "2e89b3e775e5e2e1af211f9d39a3da40417dd8116af05b39857871ac92c9426c": {
+      "original": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+      "translated": "美国国防法案在伊朗战争上搁浅,使中国芯片受到破坏",
+      "provider": "Argos OPUS-MT"
+    },
+    "201b2211aca2fad4775e7af4b32b9bf47a002442cfc67a0f2caabf25e0737b94": {
+      "original": "Editorial | Hong Kong must get its act together on data security",
+      "translated": "香港编辑部必须把数据安全行动集中起来",
+      "provider": "Argos OPUS-MT"
+    },
+    "ffca3939b88a73dd79e0cffd2ae8a3f9ea91afb3da8fa7838d9d5855bbcc0064": {
+      "original": "SNDK Stock Price | Sandisk Corp. Stock Quote (U.S.: Nasdaq)",
+      "translated": "SNDK Stock Price QQ Sandisk公司 股票引文(美国:纳斯达克)",
+      "provider": "Argos OPUS-MT"
+    },
+    "23bf0bd5ae3c9d487259b5cf10defabf6f0bfebd723a8e28665bf3f0248cc7e7": {
+      "original": "AMD Stock Price | Advanced Micro Devices Inc. Stock Quote (U.S.: Nasdaq)",
+      "translated": "AMD Stock Price QQ 高级微设备股份有限公司 股票引文(美国:Nasdaq)",
+      "provider": "Argos OPUS-MT"
+    },
+    "1dc58e8fe203ab0349f453753e37000973533413512449c253555ecbf6e66896": {
+      "original": "‘I can afford it’: My brother asked me for $2,000 to buy his children Christmas gifts. Do I say yes?",
+      "translated": "“我买得起”:我哥哥要给我两千元来买孩子的圣诞礼物,我答应了吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "ed1d88defdb39014683fddb8591d2b6e93d6abed39379c951d39a6eadd3a6879": {
+      "original": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "translated": "‘这让我在晚上清醒起来':无赖的AI特工能清空我的银行账户和生活储蓄吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "5b51411996faa8f02d135789bf50c0faaab5fea7c834cb3fa8307fa024bd0d20": {
+      "original": "Stocks to Watch: Vistagen, Jupiter, FibroBiologics",
+      "translated": "要观察的存货:维斯塔恩、木星、纤维生物",
+      "provider": "Argos OPUS-MT"
+    },
+    "0348ef28d4e41f0de71ad67baae621ec675318b2f2ef4b8662d67fd323c45a7a": {
+      "original": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "translated": "由于库存激增,安特罗皮克现在处于稀有空气中,使估值超过2万亿美元。",
+      "provider": "Argos OPUS-MT"
+    },
+    "3ad06bbf64ed28d314b915624437413da20e94dbdd11438e0b50b20d46e4b764": {
+      "original": "Google Awarded $395.9M Modification to Army Contract",
+      "translated": "Google获得395.9M美元修改陆军合同",
+      "provider": "Argos OPUS-MT"
+    },
+    "e8a8b6d8f041b4d49c0eefb9d743eff8749038066bdfffd59e92c3a318cb48b9": {
+      "original": "Boeing Gets $255M Modification to Army Contract for Apache Helicopters",
+      "translated": "波音公司获得255M美元修改Apache直升机的陆军合同",
+      "provider": "Argos OPUS-MT"
+    },
+    "2f684657bc0ab1d8e39a1df3b2011d25361f8e649332412d1b57a241657ca1cb": {
+      "original": "Workhorse Group Inc. stock underperforms Friday when compared to competitors despite daily gains",
+      "translated": "与竞争者相比,尽管每天都有收益,但星期五的股票业绩不佳",
+      "provider": "Argos OPUS-MT"
+    },
+    "ebdf929d1fba3757c1432c2cedf9beff67eb2deeb50c19eaa9a990d0e6cfa466": {
+      "original": "Peloton Interactive Inc. stock outperforms competitors on strong trading day",
+      "translated": "Peloton Interactive Inc. 股票在强大的交易日中胜过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "1e6cad15178914b3db3faa2779bcc043c5982df2f5be1f833d2e49cfa36a4bd6": {
+      "original": "Eastman Kodak Co. stock outperforms competitors on strong trading day",
+      "translated": "Eastman Kodak Co. 股票在强劲的交易日上胜过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "2d383cb11901e6d6f1173b38090e67d49dfdedeba87d873ace7992e0ac63d817": {
+      "original": "LKQ Corp. stock outperforms competitors on strong trading day",
+      "translated": "LKQ公司在有力的交易日的股票业绩优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "9cc3cd018cd2557b9be41737fcfb79feb93e8b0f0469eff9c4794a05bc201909": {
+      "original": "ALLO S-8 & SEC Filings",
+      "translated": "Allo S-8 & SEC 存档",
+      "provider": "Argos OPUS-MT"
+    },
+    "3e4b80297a8a657290327b4892fc9ea449ffb5b34de2e1a0bd420211a22fa64e": {
+      "original": "(GOOG261224C00262500) Stock Price, News, Quote & History",
+      "translated": "(GOOG261224C00262500) 股价,新闻,引文与历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "3e2ee07e42fb0e2d38c87414b83487244421a5755b695dfa208cecd1386d1609": {
+      "original": "(LRCX261224P00167500) Stock Price, News, Quote & History",
+      "translated": "(LRCX261224P00167500) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "644c53a58cc6536112303da4eaf874aedd640b3be67b9a4857045b5a764da294": {
+      "original": "MU S-3ASR & SEC Filings",
+      "translated": "MU S-3ASR和证监会档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "72dccfa09a77c5e28b6a5602718961a624ef3db8c9e1637dfee80528929436dd": {
+      "original": "(SPXW261221P06740000) Stock Price, News, Quote & History",
+      "translated": "(SPXW261221P067400) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "0da558114b1592c8f9f4673ff3cc5a2249e3d3d5ad210854dddae3f2db21a060": {
+      "original": "(TXN261224P00330000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "(TXN261224P003300) 股价,新闻,引文与历史 - Yahoo! Finance Canada.",
+      "provider": "Argos OPUS-MT"
+    },
+    "f0a9150f3daef2a8aea70c292ae267718a0b437d5ae4ed15be759425a955bb3b": {
+      "original": "(TXN261224C00292500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "(TXN261224C00292500) 股价,新闻,引文与历史 - 雅虎!加拿大金融.",
+      "provider": "Argos OPUS-MT"
+    },
+    "ed39d59fd0754895d95c6921396923c303a96e403bf51bc6add93b3b23518833": {
+      "original": "(SPXW261221P06690000) Stock Price, News, Quote & History",
+      "translated": "(SPXW261221P0669000) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "1cd0007a5bfaa418f738d25cff33040f053c410199dca386ae819854c3ab2a7c": {
+      "original": "(XSP261221P00774000) Stock Price, News, Quote & History",
+      "translated": "(XSP261221P00774000) 股价,新闻,引文与历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "9290e7d56a8c493088ee593c3ccc7bafc692e87a464ab40bb3cb5afce9b39c96": {
+      "original": "MU 10-Q & SEC Filings",
+      "translated": "MU 10-Q & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "cd033a3661ef5e521e3ab8c9b13e3193a7e12f5013a882e5ecc9108b20b59eff": {
+      "original": "(TXN261224C00272500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "(TXN261224C00272500) 股价,新闻,引文与历史 - 雅虎!加拿大金融.",
+      "provider": "Argos OPUS-MT"
+    },
+    "747351ea246eec2a20364bf6bc79eb00c8b3cfec31ee364b5215f5036b950e28": {
+      "original": "QQQ 485BPOS & SEC Filings",
+      "translated": "485BPOS和证监会档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "a9df51b9c0913597896bbc5c05b3b19e37f5dfa08ee73f34c1a4d72292e3475d": {
+      "original": "(MSFT261221P00402500) Stock Price, News, Quote & History",
+      "translated": "(MSFT261221P00402500) 股价,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
     }
   }
 }
