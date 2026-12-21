@@ -1,5 +1,5 @@
 # 📰 每日财经新闻
-**更新时间：2026-12-21 00:37（北京时间）**
+**更新时间：2026-12-21 11:28（北京时间）**
 
 > 仅显示发布于最近 24 小时的新闻，按发布时间倒序排列。
 > 来源：路透社 · 彭博社 · 华尔街日报 · 金融时报 · CNBC · 南华早报 · MarketWatch · 雅虎财经
@@ -10,264 +10,264 @@
 
 ## 路透社 (Reuters)
 
-1. [曼彻斯特·乌特德在水晶宫后 阿森纳冲突前撞到岩底](https://news.google.com/rss/articles/CBMixAFBVV95cUxOR0dmeVdrcGZmc0hKQko2bW54Rl9velhUcnE0Q2JqNFFVbnMtUTdqaG9mOXhVR01TbkpIREhSY0pDUmpyRF9nTGhSSE5tR3NOUi1Ha1NjVU1pNkl3ems4Y2lvMGo2VHN1LTF5eWc3bWxXaEgwX21kcXlFNFd6dHQ4S2lDcF9DMjlKNzF4OVM2MWc0Nm5HOXM0RDRaNk12X0wwVGJjVTdsV05hbjlWV0dCQVJuQms2eFJPVTNiOU9kUFRKS25z?oc=5) — 12-21 00:24
-   <br>英文原题：Manchester Utd hit rock bottom ahead of Arsenal clash after Crystal Palace draw
-2. [以色列新领导人Eisenkot谴责暴力抗议活动,](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1OWMyLXgyV2ZmWGhhYWtzd1Y4SVhaeU10WmZZUE5RcUpJZXNVQWkzdHVpM0hwOHJ4WU16TUttYl9vQnZCeFJERmU2Q3JZa1JoR1BzdEx3ckhUY091RXlBODlhX2l4cXc?oc=5) — 12-21 00:07
-   <br>英文原题：'A red line': Israel's new leader Eisenkot condemns violent protests
-3. [特拉维夫抗议活动再次演变为暴力，内塔尼亚胡呼吁推翻艾森科特政府](https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5) — 12-21 00:06
-   <br>英文原题：Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent
-4. [真主党在贝鲁特举行最大规模的反政府集会,](https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5) — 12-20 23:28
-   <br>英文原题：Two killed after Hezbollah stages largest anti-government rally yet in Beirut
-5. [两艘油轮在伊拉克巴士拉港口遭到无人驾驶飞机袭击,](https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5) — 12-20 23:02
-   <br>英文原题：Two oil tankers struck by drone at Iraq's Basra ports, say sources
-6. [美国参议院未能投票决定特朗普的EEOC选择](https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmxkNXg0UlZfMzEycWNiUUZsVXFybmR4THRTVjhReWR5bTR6TlBreTliX2JDWHMyQnJya0J2Tzl2R3Fqeno1aGdlMjd6bmFnMHdEMmRKN094YkJ2RFRwQnI5dTVqLVptNlgxemVZSHZnYVhKT1VRc2FidGU0TGlrR2MzWHpONmZRRG1JNTNwTk9faDlu?oc=5) — 12-20 22:54
-   <br>英文原题：US Senate fails to vote on Trump's EEOC pick
-7. [基辅说,乌克兰新罢工完全停止了穿越克里米亚桥的运输。](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5) — 12-20 22:30
-   <br>英文原题：New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says
-8. [美国参议院禁止成员与工作人员之间的性关系](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5) — 12-20 22:25
+1. [报道：老鹰四分卫乔·米尔顿三世（脚踝）可能缺席本赛季剩余比赛](https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzNSdE1QdWxXVFNCNm9YX1dDbklTTGF6eFgwRzVrLXlnMk41cGZxdFV3VTdYWU9PX09GcVlxVzNaN0w2c21XTGQxUzYyR1VqanFmczhOVEhaM1NHekZzRXZ6TUYtMFVVSktyN1I2alVSMUI2WnczTXlBUkdEQ0R5UGJfUm1VQlJxbC1DZzJNRXNCejJHbVhMYnVPam9RNEhqd2pxRE9PdjVRLUsyS2c?oc=5) — 12-21 10:59
+   <br>英文原题：Reports: Eagles QB Joe Milton III (ankle) could miss rest of season
+2. [报道：维克森林 OC、DC 预计将在 CFP 后加入密歇根工作人员](https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXM3dWxQMkJnNlJjcVQ4eGpTZi1LNkpKTmRwMW41SWRMSnpCcXRrMER0R0ZnTUluSmpNSDc0QVd0N3pLeTdGM3hKdDdPUnJsNXRVUms1amI0SFNSOXRsQmhUcE1BUVB3RkgxUGV4RWtYMy12M21CMmtnNW1ZeWRySkU2Tm9fT2s5WFZva0NYWTNBZFlYajhsRlF0WHNlS1BFT2ZNM21vMEJlbDIxYWEyWEFn?oc=5) — 12-21 10:54
+   <br>英文原题：Reports: Wake Forest OC, DC expected to join Michigan staff after CFP
+3. [据英国《金融时报》报道，OpenAI 面临贷款机构更严格的要求](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5) — 12-21 10:42
+   <br>英文原题：OpenAI faces harsher demands from lenders, FT reports
+4. [马来西亚国阵联盟撤回对总理的支持，部长们辞职](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5) — 12-21 10:36
+   <br>英文原题：Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign
+5. [随着即将离任的共和党人加入民主党，美国参议院拒绝了特朗普的联邦贸易委员会人选](https://news.google.com/rss/articles/CBMisAFBVV95cUxNOFctd2NqWUh5Ry0tQlZvNTJoVHhEVW5DUVYxRi02QWlpYURGZTltd01tSFpyWl9DRU1vMGNMY01sMXlzUWlhWU9MR0JTWVF4cDI1RHB2eXdtUHlUc0xKc05HRlRUVUx0YTJ3ZnJEY1hNWU45ek9xSGd3ZEFPYURLYlhDdnU0ZnljXzl3b25jOVU4NGgwcDNIdzBGNXE4dE1Rc20xbGhLZ0RqbkZZU2Nvcw?oc=5) — 12-21 10:32
+   <br>英文原题：US Senate rejects Trump's FTC pick as departing Republicans join Democrats
+6. [卢比可能因石油风险回归而走弱，交易活动将减少](https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5) — 12-21 10:11
+   <br>英文原题：Rupee likely to weaken on return of oil risks, trading activity set to thin
+7. [美国参议院禁止成员与工作人员之间的性关系](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeS1RX2NEUGt2Z3dMaU84ZS1yNHNoY2pjUWM1a0FOcFhUMXFPdE5FNzQzS1B5SnFyYk5IdC0ya1VGRWlPVXJ5RURyb0k0RDhWTGJGbHNzTl9lUlVjUzJhSlhzY19VekZxVFRpdlo0eDh6LWlJdHBJMURGci1KOFBXRXFzRXRVM1pURDJHazJCVWM5aDNpWHNJRVdzejJ6Q0EteFNyRHg2bzltQQ?oc=5) — 12-21 09:57
    <br>英文原题：US Senate bans sexual relations between members and staff
-9. [Picklum赢得了背对背的冲浪世界称号, Medina声称他的第四名](https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTdfQU0ydHNjVE5yMUJLZDFRTTdCM3NXS0RPSTJ0WER1c1BRTnFJQ2VTMHB2N3daa055ZGFwR3ZTaFAtS1BES2hISEdrSXNzOTBTY2hiOEw4aUF0Wm5DOVFxRkxiNUZBSzRtLU9pYldOa3VyeUxKVWsyelZtaDlxTTlJem5ncXVCNGNtMno4djNlT2VsVFRpb05TLVEwb3c?oc=5) — 12-20 22:20
-   <br>英文原题：Picklum wins back-to-back surfing world titles, Medina claims his fourth
-10. [美国参议院给特朗普送大学体育大修](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5) — 12-20 22:18
-   <br>英文原题：US Senate sends college sports overhaul to Trump
-11. [尽管欧洲销量达1000亿美元,但Alphabet在爱尔兰境外缴纳欧盟税收3.62亿美元.](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5) — 12-20 22:15
-   <br>英文原题：Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales
-12. [对于一些年轻的保守主义者来说,特朗普的移民镇压还远远不够.](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWhjdHRmTVkzc3VZY3R2d0FHS2h6ZDQxbjJEaEQ2QjJpcnZjYUVvVUMzd083LTZBMzIyM093SnVLQ0RxZEJXNEJoQjduNUkybEhVUkhNS1hnNVY3dFlDdzhFUmxzdUdwTXhQZVlMOFdvZEpiYmZJLXhXUlY5T1hfWG12Qk1NNDFYcXhmelpyZ3dBMXQyZTM4MGtKMXAzWlVWVm9meHl1MFo3YUIzX3NuMWdEZU1TTVRKYTRodWtNQkVabExFTmRn?oc=5) — 12-20 21:53
-   <br>英文原题：For some young conservatives, Trump's immigration crackdown hasn't gone far enough
-13. [得克萨斯州民主党人继承了川普的驱逐机,他们能控制它吗?](https://news.google.com/rss/articles/CBMivAFBVV95cUxNRkJwaUJjNmpmQVVfU3FweXlYcFlyS25RLUEzYkZ3Ml9NTUZxUDBhOGxRZ2tIYlBBQ05JMTZhWTFzTkJiZDVwQ3RYTFMydVZXelBlVU9zYkp6UXJ5VktTLV9HT29uUWYxUVJfdUtvMGdKVF9jMUdkWFVnZUJDN2NQLTBGMXFidUlDZ0hEaWZjbTZ0Y21JRzRYay0ybkxaVU5hSkhzS1psOF9LQXM4RDNqczBhZkU4M1hjcWljRQ?oc=5) — 12-20 21:46
-   <br>英文原题：Texas Democrats inherit Trump's deportation machine. Can they rein it in?
-14. [家里都是因为堂兄弟在雷电哈克斯的比赛中发生冲突](https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVg2ZTRIRTh2TmFmN3R6aklja1BKN1BvNGpReWs0QmJ6OW1JSXpzWHZvSVRrNV80YndJWnFpX2xDMkRWZUx3UG5FdFplUXVZSFMxOWdnWjJ6OHI1alVvU3ZONU1VZTZwSENhcU1nTnBBdW4zOEdnbWdualhBV0cyQ0x5UUpMcEFiZVItZTlHbFlPb0N2M2lacXRWYXhib3RnNVB6UVJtQjFXY2FNWVE?oc=5) — 12-20 21:39
-   <br>英文原题：It's all in the family as cousins clash in Thunder-Hawks matchup
-15. [俄罗斯国家支持的封锁者颂扬被普京赞颂的征服战争的沙皇](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5) — 12-20 21:03
-   <br>英文原题：Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest
+8. [《黄昏》电影大战创下好莱坞纪录](https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5) — 12-21 09:56
+   <br>英文原题：'Dunesday' movie battle sets Hollywood record
+9. [美国参议院因英伟达担忧而通过出口管制立法](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5) — 12-21 09:55
+   <br>英文原题：US Senate passes export-control legislation amid Nvidia concerns
+10. [在智能体开始追求自己的目标后，OpenAI 停止了人工智能实验](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5) — 12-21 09:54
+   <br>英文原题：OpenAI halts AI experiment after agents begin pursuing own goals
+11. [中国12月连续第19个月维持贷款基准](https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnBMeGNoMV9vMTNUYXNqWU1TQjZNSk5xYlZ5Ym1Pc3I1Z0pHTk94UldjSU1EYjAtMHAtTGw5OVY4N1FsWjBRMFJ6bW9scTNKendIclB6TXJOTGh1NVZLZ2lBUUIzMGhEUkdxVWxCNXFYaU16dzMzVFRjLUQ4V0w4cUpfdVlRMTU2azFkdjM5ZVZnVE45RmMtaXpsLTlSNXR0bjBvSXY0emstWmhmY2dF?oc=5) — 12-21 09:52
+   <br>英文原题：China holds lending benchmarks in December for 19th successive month
+12. [印度航空向警方投诉员工盗窃安全关键的飞机部件](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5) — 12-21 09:52
+   <br>英文原题：Air India files police complaint against staff over theft of safety-critical plane parts
+13. [中东袭击引发供应担忧，油价上涨](https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5) — 12-21 09:31
+   <br>英文原题：Oil prices rise on supply worries stoked by Middle East attacks
+14. [喷气机队击败红雀队拿下首27分](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVjNsS1NfbkROY243UU84RVBBRTgySl83dWNpQjlnUktXU00zNGNOUGN6bDNEcFpqMUpuVFpCRjVZMkFuOXRKRmFhLWFTZ2hQUWVJdXJrQkhwZlhfVkZPSzVTVHh3MHAzeHpzZDdLNXlfX0M0TU5OdGdDbHg1ZHpBMTA4WWpOLXp1d3k5cFZldHhHOHdfVzlzcHBkak1sa191Y2hYMmJR?oc=5) — 12-21 09:19
+   <br>英文原题：Jets score first 27 points while pounding Cardinals
+15. [米哈尔·波斯塔瓦 (Michal Postava) 继续强势入网，红翼队 (Red Wings) 击败闪电队 (Lightning)](https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnpzdjVIMzJBMHZhLVdNMENzdGJieDZQTm0zb2ZVYlRGMktpUmFGbzNqZlY0Vnh2YjQ5SGNRZlYtUG5UYjQtVV9jM2p6SGNpa2FkbWRKTHg0N0NyYVFFeExadm90cDBJQmhjVlNhMFV2SzJXSV9RQ3pVemFEZ2dnOG5URTBkU2dRVG9JbE5JdUVTVkV0TGFOZVJvMzRuOG9JTjd0RDVQZzZrc3RXcWNtWnAxRUZsNFBVWkE?oc=5) — 12-21 09:13
+   <br>英文原题：Michal Postava continues strong start in net as Red Wings beat Lightning
 
 ## 彭博社 (Bloomberg)
 
-1. [观察PIMCO 2027年对债券的强烈展望](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSDZPSGJGZ0VWWGpnZExiRUYzTW5RNXZwcWc1NUg5Mldmczc4ZnRGSTZOVlVETXZYcFVzS2ZJT2ZGOVpUQUFwWFdfclR4YkN4em1Gajh2M3FMcktVODZHWmtGdUVXZHhZTUlqcVllWDR5NFNMZjBwRXBKVTBsQ2NBY25VLVVpSmRFZF80VXU3MlYzZ3FKbFN0ZzU3Q0JZVnc?oc=5) — 12-20 23:53
-   <br>英文原题：Watch PIMCO Sees Strong Outlook for Bonds in 2027
-2. [芯片出口管制通过参议院,演讲期间万斯助推](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3JGM3hsX1RaNmR1WWR2LVNxZ3pyalNRMmdJWDFxZmNDb0FTNFlVWF9SX3Z6dy00NjNUMW0zYkFPN0RxMHJCY0ZqOHB5LXFENmk4MFNmSHpPYW14Vk54VV9GVWhKUE12MlZtOVF3aTdDWllwaXJFaWY3U2lfMmpweDR3R015LVZJUklUSGphVTBaazZhdzB2QmNjNFRwNHZrVUZjYUJmZFVTdw?oc=5) — 12-20 23:34
-   <br>英文原题：Chip Export Controls Pass Senate, Vance Booed During Speech
-3. [奇普斯 出口管制 通过参议院 投票领袖](https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5) — 12-20 22:43
-   <br>英文原题：Chips Export Controls Pass Senate, Head to House for Votes
-4. [美国参议院确认新华尔街管理者,CFPB主任](https://news.google.com/rss/articles/CBMirwFBVV95cUxPbm1OeWh5eV9IY0Fhb1pJSHRzd2JSYXlyak1NYVdEbGdXa3FHMHR2Wlo5QzZFdVFoN3RiUER5RHcyY0tFWUQxeHZ4M3JadS11eGxCVk9PM2FpNEtnQWk4VE5tTk5kLThaQkJKcHJ0UmZRSUlYYkNIREplMnpWRjljc3JYZzA2dEhvM3RGMEx5aXdpTDFSUE5wdFpQSGZkVDNabnBHakZIYWt2ZHJyT0o4?oc=5) — 12-20 22:33
-   <br>英文原题：US Senate Confirms New Wall Street Regulators, CFPB Director
-5. [Arthur Benson, Door &amp; 硬件安装公司:简介和传记](https://news.google.com/rss/articles/CBMiXkFVX3lxTE50VGZyRFdJTkM1RDV0RFlDS3FJaFlRdktZbkc5bVNSU2gzM180SWtwakpDRHo1eUwzb0dfMjI4empqd3FBZXJLOTlSdUx1QzJPSXhPdGY4aWhBZDJiTlE?oc=5) — 12-20 22:14
-   <br>英文原题：Arthur Benson, Door &amp; Hardware Installer's Inc: Profile and Biography
-6. [2027年被征服的股权观察者看到洛基通往最终收益之路](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjRGNWxOUDNIOXoyUTEtazZoajlUajBlekp4dGNUYndiUlVsWmhIU09jTDdfS2JlTi1DQ1hYVjV5Ynpoa2FnWEUySXJROFM3U2dVREw3UjRZeWM2OEstUW05NG04aXBOVG9CTTRwczJiZ1hqWkZPUTN4cGtraUdWbE1icHRVZnRMOWUtUGtWVTczcTVBRnFOeE43em03RUdSeUtfSjVORjRVbmMySk03Z0NfUTJxWHRF?oc=5) — 12-20 22:00
-   <br>英文原题：Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027
-7. [参议院通过芯片出口管制、体育法案、万斯·赫克莱德](https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmV1YXo5aUEzOGY4cFZMQl9CaUZ6MDF1SDB0ZWtrdzFFY25wU1BINlBVZW5mZHVYNmF1LW9QU29GUEVnRlgxYVRqMlVYbXdOWFVlZDNfcE90cF9Ib1pjN2hnenV2SlFrYUs5SjI5dGdPR0Rfa082alZoSHcyMHFsVW1PVXhwRGJzdEdVcVJ5M1JUeVhHY0pEakZDb2U2SXZkSmJZNHpXWjQwVGl1?oc=5) — 12-20 21:58
-   <br>英文原题：Senate Passes Chip Export Controls, Sports Bill, Vance Heckled
-8. [乌克兰部队对克里米亚桥的第二次攻击](https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1RDR3F6Y0lBSzV4U3B6TDV4X0NaeFc4TDluMGMyODN6WlRjZW1PeVlQM2UyQU9wX25WbHVXTVR6dVp0U01HT0lxeW5sdzJuQ2NWWWNSMHVKOG1qNjZ3OGJuWWlpNVg5czRzWEZpXzRSY0Z5OWlJOURKa3BJSGdxdndFZDViYWxyTW9SdFFfVkRWUzBXR3V5M2VfU1VCOVQzRzd2cW1tb0hFSWtmVXR6bUVyRm0?oc=5) — 12-20 21:43
-   <br>英文原题：Ukraine Forces Attack Crimea Bridge for the Second Time in Days
-9. [芯片出口管制 通过美国参议院 投票领袖](https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXdIZHZYZHBCd0VtV2tmejJlcXdyaFRONnp2TE1zQi1HNWFrSTJFdU5RSURsVFlicDlPaVp1dHplMDFiSUl0bFZqQjhSUU94Z2NXNFdzM3hEOUpoczU5SUNzZzJTUkRWWE9GTFhSQmhXOENtM0twWkhQZi15WXg3RWZhaDZNWTItTU1qOXFZWWRhUk54V1V5ZGxIdlpMbGpRdk0wZ3RoZ1ZiOFJGYnhuVEJqWk82T0w0ZDFEd0ZhZ3lsN0x0NkFFeHNScw?oc=5) — 12-20 21:31
-   <br>英文原题：Chips Export Controls Pass US Senate, Head to House for Votes
-10. [从Pimco到BlackRock,2027年顶级新兴市场贸易](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5) — 12-20 21:30
-   <br>英文原题：From Pimco to BlackRock, the Top Emerging-Market Trades for 2027
-11. [WNY山谷水务公司](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RQ2pwTFZPS2JRRjk2ZFJVU3FWY3IwVzMxRk1xREFLU0M3S1lTUV9YU0E1dE9wZldPWEN2bW05OEJnQzFQQlJ2LUd4LUgtdDJYdU43LXJiZE1aWnpHTWV3NXhOTQ?oc=5) — 12-20 21:09
-   <br>英文原题：Mountain Valley Water Co of WNY Inc
-12. [萨克拉门托乡村日校](https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzTWI3amtCNFctWkU1dFRWQkZnR1pqV3Jlc0ZkaDhYcTRKeEVEYS1EWkNCNHNaVDh2bm1wc095OTd0RmpGOHlKX05TUEprNWluQUdWMVJMdDZNdG96akZONGNB?oc=5) — 12-20 20:18
-   <br>英文原题：Sacramento Country Day School
-13. [特朗普进入2027年 以Lame Duck With His Onn Party pushing back 的Lame Dake 身份加入 2027年,他以自己的政党"推后退"的身份进入了2027年.](https://news.google.com/rss/articles/CBMitgFBVV95cUxNN0U1VW12OEkwNldOWjYyRzRMOUlta3FIbVMxc1NRck1xU0x2cnhTM21ET3VqYktEWEt1UHFpZHJDWjM3ZFNyNHIzU1NaSFJaMDBVb1VTaU55SXBxQ1Z4ZktmLWprdjJ5MVR2UFl4LTdhTTVQY3BicFVrXzlqa29Ic1lvMWNGV2hHQjFERG1RNkZBckp3QWlVRk9DZ3dNSzYyRDF2dVh2dDhEXzhLbVBZYXVwT2VOdw?oc=5) — 12-20 20:00
-   <br>英文原题：Trump Enters 2027 as a Lame Duck With His Own Party Pushing Back
-14. [沃尔玛海瑞斯说出她对人类的恐惧](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTVaMlpDT2x5ZGpIXzUzOV8yN0drUzA0VFZUcXRESWZaNjJuVjJxbU4zYVk0aXZuQ09EZERKSjVPUjdVZEpiMmVTNWtzenFJRE5GckJBdFJTOVJWUUNheTJvSDgtdjVtV0tyMWR2cEVGdnNKdHlTMWJPVEpRal91ODBwSUF5Rlp0c29nZGJNb3RYM2ppc3RqeEZKdDZ5bS1VTHhhNDRoSUlyQQ?oc=5) — 12-20 20:00
-   <br>英文原题：Walmart Heiress Speaks Out About Her Fears for Humanity
-15. [中国批准逮捕病态猪肉检测,报告说](https://news.google.com/rss/articles/CBMirAFBVV95cUxNYnlfV0VsRTFhRXFGYnVwVEtRMUdnNjgxSDVFMndidWRBamxPZXl6U0lidklHRkxKZTB2SXo3UjZ6TEJWbTFFV1k4SWgyRHNuYVhqQll6TV9TTkR0ckdmdkRkT2VienpMSWI3VTdXcUdnRm5jaEtZWERJVElsX01wNGxTN1duTUU0ajFmdml4dWluNFBGbW5BSDNhamdKT2NPTWJyLXVVVXF3TWsw?oc=5) — 12-20 19:31
-   <br>英文原题：China Approves Arrests in Sick-Pig Meat Probe, Report Says
+1. [芯片限制参议院通过，OpenAI 停止人工智能实验等等](https://news.google.com/rss/articles/CBMirAFBVV95cUxPQnBEdjVaUnZrd1lLUXhXTlVYcnlFZXlwU1FvMXVHNGg4eVlHLVNYMW12amVwV2Jpc25TNmNJLUJUdjBqUEFxUUU5ZlAwdVNYS0ljd3UtNUdHdG9lWF9EMWRjQ0UwRmhsMEVtZ1VQVnhBZkotOUJfbmVPdDk5eEl3bUVLaUZ4RXQ1d3pZOVVqX2UzR1dUanllMUJ5akhMMnZOTEJpWTdzT3c1X0ZB?oc=5) — 12-21 10:49
+   <br>英文原题：Chip Curbs Clear Senate, OpenAI Shuts Down AI Experiment, More
+2. [由于担心美国出口限制，日本芯片设备股票下跌](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk1VZ3dlejJ2NlVIOFkybm5RU0g3QXpNTnRiQ05qMkdGWHFvd1pJMUt1bWhmanpTZkFsT014Tmhjc2FXa0xwSU9VMmlJY3BmTDNGNUp5VC1yZWVCcHZkTVkzS1l4ZHFMWndpY0pfbENOQ3M4WEc0MlRyY1h3cS1kUjk2NGN1ZFhvMXR1SGQ1MGZfOHlweFcxdnFPbVpYVlVJc3E0Zlp2QWU3ZldEQW42M3hRNA?oc=5) — 12-21 10:36
+   <br>英文原题：Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs
+3. [铜价因美元疲软和供应中断而延续反弹](https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5) — 12-21 10:35
+   <br>英文原题：Copper Extends Rebound on Weaker Dollar and Supply Disruptions
+4. [交易员在关键数据公布前追踪美元走高，金价稳定](https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5) — 12-21 10:20
+   <br>英文原题：Gold Steadies as Traders Track Higher Dollar Ahead of Key Data
+5. [随着伊朗加强中东油轮袭击，石油价格上涨](https://news.google.com/rss/articles/CBMingFBVV95cUxNZFI1WWpPRFdlck92bE1ZUktoMEZjY2s4ckNEMmZsR1JLRFBVbVpRVlNGTFlsYm44ZGhoVTFLSTZzcWI4NVg2Q0swdTdVb2xKNWNZZzhscldPbXRNTllJcEFuaG5IRTVMN3puaWNzbGZVcjM0djdTYmRMTEpUMG5iZXU2Q1BlS2s0YXMtT0tscGNQNG81SlBLWkNXNXNEdw?oc=5) — 12-21 10:17
+   <br>英文原题：Oil Extends Advance as Iran Steps Up Tanker Attacks in Mideast
+6. [亚洲股市可能因美国芯片出口限制而下滑：市场分析](https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5) — 12-21 10:10
+   <br>英文原题：Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap
+7. [越南提议将耗资 130 亿美元的机场推迟至 2027 年 10 月](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLW15ZkdqMTFicWg0MnFZOTEwX3VYSy1IZDVmQTE3QUlWTWtqUGk1eXNqX0NwX0ZldEtYdHItSzdfMUUtTkJXUTl2UGR1T1dxTmRWRFVoM3NWQlJPRFBxY1ZUZDFHNDNieUtHcjRnRFlSS0RreW9sN1A1eEVGTzBMWmVsYWEyOUtETnJQQlhIMEhnc1g5UTM5Zmw0Y1pEUWRnTUNZUlhmM1FJek9jM2c1MnBYa0Y2UFhnVFNN?oc=5) — 12-21 10:09
+   <br>英文原题：Vietnam Proposes Delaying $13 Billion Airport to October 2027
+8. [在特工追求自己的目标后，OpenAI 停止了实验性人工智能](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5) — 12-21 09:17
+   <br>英文原题：OpenAI Halts Experimental AI After Agents Pursue Their Own Goals
+9. [AMP 的 Mousina 表示，澳大利亚已经陷入“温和衰退”](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcXFrWkJXY1NHSjhCcXBDbEszVEJ5eWtSaXJjOUdTYjY5S0NXVWpFVFMySDdZX0lxSmhpZGl0RnN3NFFSVVJhZDRBWHY2Z0s5QWIzOEVncXp5TXpVdlNMdHNZdTlnc0dVN2VYQXFibGFUUVdQSzFlYnNiY0gyV2hIbmd0MGZncXNWMmg2d3ZXVlFGZlZxWUxydVU1Wnl4Z1hmUE94VGFVaVNLbGE3QU1N?oc=5) — 12-21 08:54
+   <br>英文原题：Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says
+10. [视觉概念娱乐](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBCZThNbXo2TV9NX1ZIbmJrckpKSjRMUXV4N1RPdmstYnNLOW9aZV9MaVp5dlhZX2dsMW1XemU1cXFteS1GSnZIUW5wNF9nblVhb3N4VVptV3ZYRjd2ZmY5Tk9B?oc=5) — 12-21 08:28
+   <br>英文原题：Visual Concepts Entertainment
+11. [参议院通过芯片限制，石油在中东袭击中扩大收益等等](https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjlmNHhuSEMxdFBkeEEyalR3LUNCMTJ2TnVtZWgyRmtwdXd6MFE2UHc1U1FzQ3JCNVVUWnNDT3l1ZGFYMU42V3hOSnVSN0lTd0pHTWVZNlZ3dmNWNHl3SzdiSzMzUmJzZktyVjktVXozM1lPMV8yb3hXVmx3R1YwTjk5enhFZnNZRVpSQjZmaVhSMHB5ekZzOHc4ek1RWE91YVJfSmx5V182ZHBCdXc?oc=5) — 12-21 08:09
+   <br>英文原题：Senate Passes Chip Curbs, Oil Extends Gains on Mideast Attacks, More
+12. [剑桥大学校长的行为引发新指控](https://news.google.com/rss/articles/CBMiswFBVV95cUxPakF4dEMzMnRyZ3FfV2d0c3FBazg2ZmVIRzhSc1hBX0hMY2lRQVpLQkpPb0Q3QVZLRGlDRVZobkgxald5WDYtcUtzNEpjXzlJWDB4WExXZy1GUlgwbm1SVUtzQ2NJMERSR0NHNTlIZzZlSGFvRHZBbm80T25vSk0wR25hWDdMbWJQeXA1MjJJazd3cXllMGZsbE5QY3JiNmd6dnpyVW5xelVCQS1UWUNfUW1qcw?oc=5) — 12-21 08:01
+   <br>英文原题：Head of Cambridge University’s Conduct Spurs Fresh Allegations
+13. [中国科技股暴跌引发香港期权交易创纪录](https://news.google.com/rss/articles/CBMitgFBVV95cUxONmp5bjdpUks2ZkJDaG9Cd1VjeGNwejFXZ2hKcUxSakNLc2tJaGp1bWs1enlVOGFoLTNPdW95RmRhREsxVVFKdHplUjJzS3B0WGFJbnNMTWxkMFhaVE0wNXp1MVRIM2RuNmxneHRtRnBIX0E0RTV6YnRGVW1ZVGViWV90RkVOb1dYZEJ5Y0IwY2gtVW9zZDVvUXd1RFhJR3BTYzN1cTVRLWwtZHRmYldVN1BYbkd4dw?oc=5) — 12-21 08:00
+   <br>英文原题：Slump in China Tech Triggers Record Options Trading in Hong Kong
+14. [韩国早期出口对人工智能主导的芯片需求保持弹性](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnhnbEp5TVAtWnRmMWlTQndpZW1zcW1RbEQxR0ZuNzhsWlUtZkhaMnktTWR5UnF4NVVuMTZjVUVUVTRaTzhvZ2ZoTWt6XzhadlhhY2VuNDVRcmI4WHJTSWNFdFlSanE3d3lid1RYWDNTNFpQeFZEWlRoNldzb3pjRHY3TlZrX0gtSGNtQjJBR210U2lmZFVPQ0l4aVY3SEE0TTl2TUtJQU9OVGpKdWtVV1hteFVuZw?oc=5) — 12-21 08:00
+   <br>英文原题：South Korea’s Early Exports Stay Resilient on AI-led Chip Demand
+15. [SpaceX 推迟星舰飞行、参议院通过芯片出口限制等](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGhXWlNYYzBLbG9Ed3NFN0ZyV3dOMFNFV0hVN3FzMmJaMmpRNDZRcWQwVlNOcHg4czVlMkdsbVRGWVplUGxLSE5rUEJPNV9wUTJwRXQ5T1FjZERqMWhUVnNyaFJTcjdMNURlQS1uakctYmZOZ2lNYzAzRDJkb2txY3pSUVFGUVRQeXh4VkpwVVJlSm9WdExKRkYtTDMwc0daQTBJVUhlRjRrQXA5bFE?oc=5) — 12-21 07:07
+   <br>英文原题：SpaceX Delays Starship Flight, Senate Passes Chip Export Curbs, More
 
 ## 华尔街日报 (Wall Street Journal)
 
-1. [汽车与运输综述：市场讨论](https://news.google.com/rss/articles/CBMifEFVX3lxTE1EREVTNjgwWWx2TEtQdWl1NUJwWFdEUm94T1BCdGxMWHIwTExrY0FYNWNlQW5fZVJrcTE4Ul9rV0JkZXlJemxBU0NZckYxWkg5Qk9WUUttOE5Kc185X1RyYzRqaFFRSGJGVEFYSUNFNlc4di03QS0zVkZDRGg?oc=5) — 12-21 00:18
-   <br>英文原题：Auto &amp; Transport Roundup: Market Talk
-2. [密西西比州历史黑人市长不想成为「黑人市长」,](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVEwX21EbDBVN0p5RlhmZVlIUHVuSWZUY0pjcGFqaWNBTjBpUWtqdHdZd0RvXzYzdi1VSHdLVk53ZkswZ0NlNERqdTZmX0UtdjVIWkI0UzZOeEpLX2REcGRKbVhTWlAyRERseHNjYXN1VG8weXpaN2xoTmVZWTdiUHR3TFlJM2t6UkQtVTVxTm5GOFZaZWVfSVhNVVRsUTZ3Q3VJQjF5VQ?oc=5) — 12-21 00:00
-   <br>英文原题：Mississippi’s Historic Black Mayor Doesn’t Want to Be ‘the Black Mayor’
-3. [格罗克的赌博悲剧](https://news.google.com/rss/articles/CBMia0FVX3lxTFBCbmE2N3pxWDg2YVJlVkdQOC05ZjBCWmczbWZHa3dkMkhOYjZEaS05YkdPcTV1a1ZpcDdwMmF4ODAwcVdpOUtVWnQ3OG9iRkg3dGRxMVhvdjZEMncyY2JwNm02UUlaVk1fZGhZ?oc=5) — 12-20 23:55
-   <br>英文原题：Grok’s Gambling Tragedy
-4. [普京爱特朗普最新的和平甘比特人,](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5) — 12-20 23:33
-   <br>英文原题：Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked
-5. [24 节日观赏、阅读、串流和争吵](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnNjdEZlgyZWZob0VQY081WlVDcy1lWjV4Zzk4QTZlVENHMmRJSG9RaElvZmQxVWRQMnVyUzdOQ1J2ZDg1UnFrVFBhNjczVUJlYWZQUWJHSFkwQXRoTlZ0NVg1cGduWWtsWlEwU0t3RmU0YUtSY2xEOW13QU9hUQ?oc=5) — 12-20 23:32
-   <br>英文原题：24 Things to Watch, Read, Stream and Bicker About During the Holidays
-6. [大美沙酮诊所操作员的滥用行为](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2dldU1VTkw3MGhCZW5JVHJGN2t2VVNvRG5nN2U5TzJ4NDJoSW1VbjhvM256YnJHX3hWSXlCdndwWUVDQk5Ia2s5YXJGRUI3YlA5WWN0cWVzTWhEbXcydjFsdVdtR1YzUjFtWjEwREVwR2lRQ3NvU3dwT0NfNkRqWnZmZVVVaU9aT1lrd042b0Naa3hHdFRKVmhXTVB2MHp0RDZTMy0tOENDWXdELVBNNWF3?oc=5) — 12-20 23:27
-   <br>英文原题：Exclusive | Senate Report Alleges Billing Abuses by a Big Methadone Clinic Operator
-7. [佛罗里达州实例](https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3Q3Z1B2c3Rpem8tUEZrMDNJWmRDcmc5SG1tQWdkTGtVeDdIeng3X1FrSVRGUnNfTnlYMFl0TWw3WGFCdUhTQlp3WHhfbkJ2RGpjb2tiNk1Va25zbElja0xfTXp3OGc3Uk5MUktKemwxdnlPZ19kaHVDTzhxVmVQZlZNYndMeXgxLVZTaVlBZXZvblpTekJzaFFudjJNdndhZ2R2UWZKMDNJc3NPZ0pMbXNCaXhsdERTbktoVXlCbDJyYjlX?oc=5) — 12-20 23:06
-   <br>英文原题：The Florida Example
-8. [对AI Guardrails的呼声越来越大](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeW1id2VCQU04ZWY1NjVkNUFGLV9IZUZMTFVLbVdkcHYtUF94NjlReVZJWjZtZkxBVWRqN3BhNVR6WUMzcThLMFJnVVRPVm02NEVVZ09iemZCUDRxN18yOWY0bXRTc0drOEVFVkJjdWZYbWtOZXpwUndXVXpZM2RGZEhmcFFlbjFsMHJza3RHcEZJZ0RIdlRDOGFVUWtidVhpNkRHVjR1ZGpxanQ0OGxsYUtqbkdVQUtVVzJHcDI4UHl0UVpGVWtBY3ZMdGp6aERFRGVDTg?oc=5) — 12-20 22:48
-   <br>英文原题：Growing Calls for AI Guardrails
-9. [在特朗普的窗口关闭前,](https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3J4RFNkcXNBNG5kUm9qV0VWSTBWcmNmTlA3dVlSTWJzWlIwQ2dVelJab1pSSTNYa0ZISVczVUQySnp2ejNfekt5TGdJSUduUFBSaFNuWXVldjBram1zaDFoc1Jzd1Z1Z2NFRXVJU3ZHejM5NVB4STdUdncxaXJKOGgwR2NMOTJXX0tUeFhMRDZ4WF85bWJQbVpyT1NLUktIblJMek9n?oc=5) — 12-20 22:41
-   <br>英文原题：The Mad Dash to Confirm Judges Before Trump’s Window Closes
-10. [晨间风险报道:吕特尼克面对两党的格鲁林.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVd0ZkE5bU9yMmw4VkJib19xaUVHR3FqZnJMN1N2Vlo2VkM2R01jSWZFV0d5b1Y0UjR5YlZWaWYxT1VFTmoxREJIN0tCSmdreVNyV09MaWVvN1dfTXVDRk1qMVR0QVJzY2dCY3RqQ0JGMjlrbU5idHBFNlV0TG8zUEtzakx2amk4emtHR2JhbE4td29SamRYa0d2V2Y4NkZESVRxTXZlRzdmUzROZW80?oc=5) — 12-20 22:02
-   <br>英文原题：The Morning Risk Report: Lutnick Faces Bipartisan Grilling
-11. [百万富翁的突然死亡 留下了他的财富和公司在林波](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5) — 12-20 22:00
+1. [是什么让美国人成为企业家](https://news.google.com/rss/articles/CBMimgFBVV95cUxQZG1qcE1tekNWZVM1bnQ2NGdFeDNoRXh3aDFCZmdqQXg3OUczLW9waFllTTJsNGRpc3ZrQlRJRzZUT1lWT1NYcms4ME82VS1TN0lLS1F6ZFNMV0pYN0RvZXRlVThILTdidm5qcnRUdVNLa3c0R01tQ0F5Z1BSVU4wS3pXMWNjR29jWmJRZU13UkxwWDZ5TmwxSGtR?oc=5) — 12-21 11:01
+   <br>英文原题：What Turns Americans Into Entrepreneurs
+2. [特朗普的佛罗里达逃亡与他在华盛顿的问题几乎没有距离](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdUcyYWRYWEZfa3A3dThXaWxzSzVYT0FJbUFfQ0s5eTg5S3dNeHBoWHNKUzFmMm11TW85Z1BJeWltU2RVTEIyVzRnbUNXU2RjX3RXMURET3BvN29UZTVaeWVTTTVzRjY2Q2xuTENjbGwtWE5jU0tlNE8xdm5heVRWT3BETTBtSG5rZzBuWndPVU1LTUMzNFZoa0stRnV6ZjVmMUtfaE9oajJVaXhsYzBVcjBnRmJSUHB0SkE?oc=5) — 12-21 11:00
+   <br>英文原题：Trump’s Florida Escape Offers Little Distance From His Washington Problems
+3. [控制人工智能的呼声不断涌现。没有人能就如何达成一致。](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjh2a1FYc1pTNG9hUVpVWVlPWk5DdUVEdDA4T2g5MWFLTVBFNFM0SGRGNHc1UzFZSE54bGg3QUFhNDRhazlQclhvX2hzck56ckFaSUpqTmhjdjVnS2twT3NLQzQybGNfN3ZYZ0JUb0t5SEFMZnN3azB1ZGFxSk5JYUk1XzRkT24yNUd5QVlNMHdmUDhsUUpteEx1Mlc?oc=5) — 12-21 10:58
+   <br>英文原题：The Pleas to Rein In AI Keep Coming. No One Can Agree on How.
+4. [PG&amp;E Corp. (PCG) 财务状况 - 华尔街日报](https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9hZXpuRDZsNEFiQW93Z1lxbGNXLW5vTGxEbVQxOWpSTE91eTlnOHQtY1JqcGY0VXlDX1JwWW15R1JPZW93T1dWUVl1aDVrWmVsNFp4QVBTZExsXzJVZ1g3OFpvMGhaSUpROE8wWVZZR2ZlTHFYdXNYUmY4UEJ0SzZB?oc=5) — 12-21 10:29
+   <br>英文原题：PG&amp;E Corp. (PCG) Financials - The Wall Street Journal
+5. [百万富翁的突然死亡 留下了他的财富和公司在林波](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5) — 12-21 10:21
    <br>英文原题：A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo
-12. [一个双超时空奇迹 刚刚决定了今年的大学生足球比赛](https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXdvYnZRajZ6ZExJdUdFTEE0QXc1ZGZ0UnlsVjRvMlFTdTRsbVphendxQ1ZESmU4V0lXZEV6NW81MVR4QnIycWxEQ1pXZGF0bmVjNDloSFNfT2RvYXhtTGxBeGppNkktRHFtWEprcHhOMURPYjBRM3ZuZERfQ3VzZnRMV2lmLUl6ZVZ0OU1yNA?oc=5) — 12-20 22:00
-   <br>英文原题：A Double-Overtime Miracle Just Decided the College Football Game of the Year
-13. [网络罪犯以330万元的价钱占领了NJ镇 现在纳税人们都上钩了](https://news.google.com/rss/articles/CBMitAFBVV95cUxNX2VlbGlDT2VUTDl4WlBNdENSNjByblFMX1BlSk1qNUNJRS13OGVrb1dET1BHRlFUUWktRWdoX0c1RURiMGxiX1daV3pCVHVkWWk1clV4dE5ZVVkzeGVjdXBLV0QwblMzVUZwSXl0VlJpWVRhQlhRcVRtd1o5ZHhvS2lyeDlfVzA0OXBnbjFGUFNqZkd2SnFpaFdXZldNOXJvRThfdG5qWTlDckU3Xzh3a3dRUlE?oc=5) — 12-20 21:56
-   <br>英文原题：Cybercriminals Took an N.J. Town for $3.3 Million. Now Taxpayers Are on the Hook.
-14. [脸书档案,第七编:AI挑战](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWh1QVhKVWdaMXNoVEt0NlYzaTQ5c1Y0dDEwN2hoZE5zZEZnT1JQV3c0WnJFendPN2FqNGZoQVY2YlZPN2dUN2pkMW03bk1QUUc1OENES0o1YWZWV2JqcktFVF9UN2d6WjhnZE9JMEdwVGhHb0xyaGFFbGU5cUhiRFhXNEdRNzlvR1F4WjhhMnd3VndrMWJ3RGNiWjNPSmhYY2dtWnVBYmQ?oc=5) — 12-20 21:45
-   <br>英文原题：The Facebook Files, Part 7: The AI Challenge
-15. [在特朗普的G-20,紧张无处不在](https://news.google.com/rss/articles/CBMijwFBVV95cUxNRkt5RUFIZ2FhNTliZjJib2ZmdmNTbi0taENMVUc1bEtUM3F3cTNLY0QtSi1zVmIwR1ZvTVhQZXFFcmsxRGIyOENzY3hqZWdmT1JYdW12ZDVEMGQ1clBKRnVWUk9RMVNEYlM1QVFOaXRUUHprWUF1Ml9FejlkZFJaMy1tTzJ2RjRuY1dNZ3VHNA?oc=5) — 12-20 21:19
-   <br>英文原题：Here at Trump’s G-20, Tension Is Everywhere
+6. [Microchip Technology Inc. (MCHP) 财务状况 - 华尔街日报](https://news.google.com/rss/articles/CBMifkFVX3lxTE52VDVlVDhWY0ZFb1hrVjl6cEhzWEdpM3EzSGt1d3FhcGtXRTd3MTdqUnlBR3E1Tlo4Z1REQktybFVIVTNJZ2lheGFfSjd3ZW00Z0hWVGJ3S1pPTVpHR2Q2c2RjSXI1anZ3YUxOazlWdW5PcjBkR3ZtSHhPMHBEdw?oc=5) — 12-21 10:18
+   <br>英文原题：Microchip Technology Inc. (MCHP) Financials - The Wall Street Journal
+7. [随着人工智能情绪改善，亚洲股市上涨](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVFNU2Y1QWdCS0M1SVd0emgzd05kTDBjbkN4YnZpMzdkbUhtcWdvOE85aXp6MFRtZ3BSOWk2M0d0NkFBdi1DR0pCbDItektLYjNGckFFcWZGNjZBYVNtMXhBMmk4Y0dERXdTTEpTYjQyVVlRY3Q0NzRGcXBrdE9pUmVCS2J2WUt0Wkttd3Jkb3kxUWR0T1cyclM2V2dHQ294QmRGUkxvNXpKT1ZjUks1b25aQWpLNWU4b3c?oc=5) — 12-21 09:40
+   <br>英文原题：Asian Equities Rise Amid Improved Sentiment Toward Artificial Intelligence
+8. [风险投资家 John Doerr 希望通过人工智能解决初级保健问题](https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUJtUGF6ZDJyN3F6Qk8wTnZOWUFzU01zR2pvOFYyQzhDRDdfcVItMzBIQUlVR3NPNWlRdE85ZllmSDRGR3RmVUg5RVp4dm9GTG5vNEFvN0lTVTc5MEhxXzZBM2cwWV9FdXZsUDN2Y2FueE1XbUxXWkd1YTcwdmZ5enZhQ0RVWnBhNjlwSGk4WEEzTFZqSWIxcFhIXzhqbjlpZWFDU0JLYw?oc=5) — 12-21 09:18
+   <br>英文原题：Venture Capitalist John Doerr Wants to Fix Primary Care with AI
+9. [日本国债期货盘整，但可能受到日本央行进一步加息前景的影响](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdnVCZzROdTBnVS1jSWo0RjBuTno5MTU3bDNkUWpyM0NKS2s1OHotbS03OWtCZFJKcDdyRnJITUxnUkMtem05REVHT0RINmJ6U3FrVXpvdGdjcjhxcU1ETVJidW5pMjhRLUlOMkx4bm9DSXZVNWRkN0QtTGJDR2dkcTg1S1BuSm05d2ltR05PM29IcGttSGdRMkxqa3Y2aUdnWjlFM2dzS25xRVBKWkFnMXhncW1uMDZHQnc?oc=5) — 12-21 09:13
+   <br>英文原题：JGB Futures Consolidate, But May be Weighed by Prospects of Further BOJ Rate Hikes
+10. [独家| RFK Jr. 将在 2028 年支持 JD Vance](https://news.google.com/rss/articles/CBMiigFBVV95cUxOb2FrRXF1UGxCRkhsaE5RUi1SRVZZUVg3SldTV0libzdxVndmQmI5N2hyQmZtQ20wSzhMMjVfdVk1WDF0TDFMck4wQlk0YUVHVHF4dnNSQUVXMHFQdC1LWldpZnhmbEJlRTJ4TFNYbURqcGk3TWJsdzQ0N2NVb0xRTUdPemhKUE4yaVE?oc=5) — 12-21 09:00
+   <br>英文原题：Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028
+11. [玩具反斗城如何从僵尸零售商的灰烬中崛起](https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2hYRzhDVkExNjB3bWhtSGhTUUJna3lJaUVFbVVQUmdEN1EteFcwNjVvU2FhWkQ4UHNDYnJDUjc0V0xIbndQcEhkXzJ5Y2N1dXNaN2NPSjJQT2trRTVEcTFMXzRtYy1vNFJkTFdiT05KRG8yZjhKNlFSZUExUjdZa3A0MndZWkJBNEVDOUNmeDNwRUxjdDlPVXk0UmhaN0Nid1M4cw?oc=5) — 12-21 09:00
+   <br>英文原题：How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers
+12. [日经指数上涨 1.2%，电子、科技股领涨](https://news.google.com/rss/articles/CBMingFBVV95cUxPLVNiMmRETlAtcklONm1IaXRnOE5tRFJmMnpKSUl2dmhIZjlsQ1RsaHNhdXNYbnFwSnRuZlpTeGRleE9Ud3FQUXVFempnNE5wcTR4ZTRRUklLY2h5X2lOT3hDNEJtejBQOWpiVW93dTNjS19pdVE2MFZTTThldm1LbERTOWlWZUZDeUhUQ1EtcV9ncVFpeTBxTUtXU0wtUQ?oc=5) — 12-21 08:58
+   <br>英文原题：Nikkei Rises 1.2%, Led by Electronics, Technology Stocks
+13. [Amatuhi Holdings (AMTU) 财务状况 - 华尔街日报](https://news.google.com/rss/articles/CBMid0FVX3lxTE94R0Raay13Zk9Pd2wyakZPWTdLWTktMHlIZ2ZHSnlwTmc3T0xZLUNnZVY2Nkx5a1BfZS1uT3k1QlE1RG1odG11MkFXWDFfdmRGb1ZWbG5XY3lzclVvTUhsRkQwZXZSYTd5SW5QOGFmWEpudFBMNThz?oc=5) — 12-21 08:53
+   <br>英文原题：Amatuhi Holdings (AMTU) Financials - The Wall Street Journal
+14. [24 节日观赏、阅读、串流和争吵](https://news.google.com/rss/articles/CBMifkFVX3lxTFBnNjdEZlgyZWZob0VQY081WlVDcy1lWjV4Zzk4QTZlVENHMmRJSG9RaElvZmQxVWRQMnVyUzdOQ1J2ZDg1UnFrVFBhNjczVUJlYWZQUWJHSFkwQXRoTlZ0NVg1cGduWWtsWlEwU0t3RmU0YUtSY2xEOW13QU9hUQ?oc=5) — 12-21 08:02
+   <br>英文原题：24 Things to Watch, Read, Stream and Bicker About During the Holidays
+15. [英伟达凭借合规捷径和解决方案在中国取得了成功](https://news.google.com/rss/articles/CBMiakFVX3lxTE0tOW92NzhORENSUVhCNHEzSXF0Z1RmYlZjYnlubVJpbTB3d1NiWmYwYzZyWjI2N2hlTklhQ2JtbXBiUWh3QXVNcHpUeFNwZFFmNFRQUzBOLXNPY0NfcWlwX1F4b1BEM2cwTEE?oc=5) — 12-21 07:23
+   <br>英文原题：Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds
 
 ## 金融时报 (Financial Times)
 
-1. [有两个可承受的危机](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3dLWHFmNnhMNERNZEdZNzFQakY0clB6c2RwVE12cFl3MkdUZDZQVFB6cUFhVFJhcXFPb0o5WUtEclJKRDNhSVc5ZGx2dHlEUURJTkdLZk5SSmpFcUtiQnNLSC04ckJyNUhIMWVNLTlwdnVzRWVTakVMMEVxQWlOT3VwWjU?oc=5) — 12-21 00:00
-   <br>英文原题：There are two affordability crises
-2. [- 金融时报](https://news.google.com/rss/articles/CBMiYEFVX3lxTE92N1ZOZU5tTUt2aklYUmh1aWVab0NGMjZsdFNheUphbzEyU0Q1MktzQTJ0YjBtRlFfNmEzRWh2eUxKRnhnNXBhYUNZUVJYZ1FPZ2R2UDJQMGo4SlYxbEtraA?oc=5) — 12-20 22:30
+1. [信函：英国的政策如何损害了其股市](https://news.google.com/rss/articles/CBMicEFVX3lxTFBLMlJ1RlZ1eXNIbEx1NkNUZlNIam5KNEMxY19jUFdfNW5FNVlNc2NfQUU0aFZhajdPZG1zUEJuOUJXRENiWTZwd2NwNkU1cEM2RWRFMDdJVmZ3VExkbnJFQkdyZ254UllNbDl6RGhwSDk?oc=5) — 12-21 11:05
+   <br>英文原题：Letter: How Britain’s policies have undermined its stock market
+2. [信件：斯特拉特福是解决圣潘克拉斯拥堵问题的答案](https://news.google.com/rss/articles/CBMicEFVX3lxTE5JMmVsblhvamxsSHdLNm5iNGVvcHZ6UlJYQVdQa2xDM3FBRzJBOThZdEFmZHpRYUJRUDRkdVJPSzJjZ2lhcWUtcHVac1ZtTFU2eXloeEc2eUE2OXhjZExubFRUandfMHU1ZkVTOEpRYTI?oc=5) — 12-21 11:03
+   <br>英文原题：Letter: Stratford is the answer to St Pancras congestion
+3. [信函：为什么特斯拉股东应该担心合并](https://news.google.com/rss/articles/CBMicEFVX3lxTFBCNlBpbG9ZYVZyME05MXVaODVXRnVubkY2bVhwbmU5TFEzckd4b2F1SUpvczJ4dEJhMXdDZlp5TnlXSUJMR1hSdjVfb0hCQnV5eUlkQ240a01vS01IbTJjWUdNWHgtd1NlVXRjS2dNY1M?oc=5) — 12-21 11:01
+   <br>英文原题：Letter: Why Tesla shareholders should fear a merger
+4. [信：聪明的混蛋并不是唯一的问题](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwVmhtZ1M2a0pvd3g2OVFtWU1MZmJHZlJBa0EyTUpDV0FWUHg0c2ZxU3VaR1ZOWVdNWkZ5cU9kV1EzZTZwczFLUU9iT0FYQnJKbU13c0lFcnE5cTNYOFdwQkd4bURLVUQ5c3Vua291bHg?oc=5) — 12-21 10:58
+   <br>英文原题：Letter: Brilliant jerks are not the only problem
+5. [信件：HS2 提供一个没有跑道的新航站楼](https://news.google.com/rss/articles/CBMicEFVX3lxTE5FRjJLRTVsOUUxMFFoRlN6QjFrSDJCNF9tRVdPQTg5cEpXYXIzdXNNWUlhSV8zV2sxaVdKZ1N6bC1hUjNhY0s5MmNRUWk0bXp6VW5oYzNtWEk2WkJQTlhCc3BsV184Um1VRWh3WjdSQ1I?oc=5) — 12-21 10:56
+   <br>英文原题：Letter: HS2 offers a new terminal without the runway
+6. [信：请勿挪用慈善资金](https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTnk1ZnQyajM4ekUwcGhwX0tUSUxxLUhGWnV3al9JOE5iTHRzNklWc2twVWtQX3lMam0wNTRwLUFJVzFkS3dHYXU2MXhvZXBUakxkTTgwZHdwU19ZWjI3SGVxc2tpOFVlX3k4ajhzMDU?oc=5) — 12-21 10:54
+   <br>英文原题：Letter: Don’t divert charity funds
+7. [信件：BBC 需要可持续的融资模式](https://news.google.com/rss/articles/CBMicEFVX3lxTE1FUUgyaGdobXRkd1hIelFEdVNocVJ6QnhMNnhURjkzRmFFSUhWRFNOaHY0MHprcXhxbGdrTlZiMUl3cXlDczVSYndudUpFblczNlFWcU9nVVU1dlY0dXY0bUhlTFNwRmtTQWVTQ1g5Y3c?oc=5) — 12-21 10:53
+   <br>英文原题：Letter: The BBC needs a sustainable funding model
+8. [信：主流政治失败导致选择党崛起](https://news.google.com/rss/articles/CBMicEFVX3lxTE5VaVB3ZGhPRk8yRFNuczlzNEFtWUFOT0RuOHliVmNkQ0N0dWQ0WmNJdEJPQnp1V0NYa0phRkxBcllicERkSnNUN2c2ODh0cEZxSzdPLUxkNllhMkh2MnRCRE9GWjluSTJCbGNvcFhJMFo?oc=5) — 12-21 10:51
+   <br>英文原题：Letter: Mainstream political failure led to AfD’s rise
+9. [富士胶片推出 instax SQUARE 2™ 拍立得相机 - BTS 版 – 公司公告](https://news.google.com/rss/articles/CBMipgFBVV95cUxPU1ZnblhOcTJIYk9NSTFMekdPNVJZSmpYUElVS2lwb1lMX2hsUzVmZHZfTFRmNlNNTnByV1cwVTdJUUFtZlBqdmtRWExkQnktZFZCbGpJRzJNOVdfV1Y3MzRReGN0QzM1WmFSTy16MHAyRFN1djhISXBzNFpFYWVjNVpGaWhSNF80ZW1CNnEtZDJXMWdUS0N2OF84YW1xY0hQand0RUZ3?oc=5) — 12-21 10:00
+   <br>英文原题：Fujifilm Introduces instax SQUARE 2™ instant camera - BTS Edition – Company Announcement
+10. [谁可以使用订阅管理器？](https://news.google.com/rss/articles/CBMibEFVX3lxTE1zaWs4S253R3BFRDA1cml4dnU3Tjd3QVVMUVdlR21sR3djenVuaVZUOGxfOTJLeGp5SGR6WmJfMFJCVWJ1UDFDdWlpV1VwSU9ELUFiYlpuVEZOQlZSVWNnN3h0RFlQWk5iOUNUZQ?oc=5) — 12-21 09:51
+   <br>英文原题：Who can use Subscription Manager?
+11. [罗伯特·赖特](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBEUGdVNHJWck9qN1pTOFpia3YyZV9ZSE1vVjlJZkJkTkowcm0tWkVHNmxQdks4NDJxczd5ZnpOdXYzME1GWVk4WTNDcGFYZjQta04w?oc=5) — 12-21 09:50
+   <br>英文原题：Robert Wright
+12. [Destination XL Group 将推迟股东特别会议 – 公司公告](https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUZOTnhKQ3RHMlBpU2U3M2pzQ1FLSU5Nd3VGRzBaYUI0eXRnektHN1g1OWNMR1ZVN1VLVVpTOEQ0VElvM28zV2g1eXp1WmRQZk40V3hUeVNHTTV6NXVLWnM3aHVFWS1zMWxHeEl5SmpWVTduMkU0VXRjVmlKNVpOSWRUazZCT3p1cG9UT3VGZ2FkdW41WE5V?oc=5) — 12-21 09:12
+   <br>英文原题：Destination XL Group to Adjourn Special Meeting of Stockholders – Company Announcement
+13. [Apeloa CDMO 巩固全球运营以推动先进药物创新 – 公司公告](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSERyQWpyOHFQa29TNEhpeEZDLXZ0TEIydnJKWko4SHVDMUdnWnI3d0IzRUVpYXg4UTlDLXdiZDI5cmVLYUNtbXZEWmJiWHI1Qy16Mm5UWTFRdDVhTVJmMUlOTkpic2Frenpwa3k4SWZWUjYzZUpFdFQtU3BUaGh2RkVLVC1KNEJBZ1hPMTRRUjNNQktMWU00?oc=5) — 12-21 08:59
+   <br>英文原题：Apeloa CDMO Solidifies Worldwide Operations to Drive Advanced Drug Innovation – Company Announcement
+14. [- 金融时报](https://news.google.com/rss/articles/CBMiYEFVX3lxTE92N1ZOZU5tTUt2aklYUmh1aWVab0NGMjZsdFNheUphbzEyU0Q1MktzQTJ0YjBtRlFfNmEzRWh2eUxKRnhnNXBhYUNZUVJYZ1FPZ2R2UDJQMGo4SlYxbEtraA?oc=5) — 12-21 08:58
    <br>英文原题：- Financial Times
-3. [- 金融时报](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYmNFTXU2U19aTi1lcnBYdXFqOVM1T2E5R2lVdF9LQmNKTXpsSUwyYUlldDRPUHRpTlhyOWxFV1U2bnA5RUYxOEdsOEJmb01DZ3hsYnpMTy1CVmk2c0M2czBvUzZsWGdiYWVIQzNiS1RBNmZGOU96QzJWZV9wTDZvUkk4Ymc2dUpNOGV2MlJtTHEteVZZTDVIbkd5QkQ4djhqNTJfYkE1RGhNWE54cUlZUjlWTWM3ZkRIRjM3d2RIOGhpQm1uLVJWUXhLWGdxNlRwR19VVjYxZw?oc=5) — 12-20 22:21
-   <br>英文原题：- Financial Times
-4. [订阅 - 金融时报](https://news.google.com/rss/articles/CBMihAFBVV95cUxNREVNR2ktZ2NGNWp0NzlQazRXWl9GM1VCY0J1U2h5eG1GMGhGd3FzbzRPakNLVEJrLXpBbGZ5N2ViUnFHaVZCM1hFekJJUnRuY3ZaNmRxOHoweVlxbHRnWDRURGs3Z3FRekpPNGR6RVhremdUczJTRlY1V1dLZWtfc1FIaVo?oc=5) — 12-20 21:42
-   <br>英文原题：Subscribe - Financial Times
-5. [- 金融时报](https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFpvemZPeU9BME4tRHBub3lNMDVoVWM3bXdvRHR1MVhGakMySU9xY3JKMGhKcC1tVkNJaHUzMm9LSnFxcjA3MzdlLWlxZTB4Y3NIUjBmYTNaT1lSeC1oLS0wVERYWVRKZk5TMDVseklXWTVLeEFtWUVBVENrQ2tUSkRvWUw?oc=5) — 12-20 21:36
-   <br>英文原题：- Financial Times
-6. [Moderna的激增显示了癌症抗争的希望](https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHZuR2l4bW5Yc0pKaHhCSlRLLVBiOFNVWFJrLXhqd0pYVmI2Z2pHV2RoVE11amNnS1VTY3pCa0JGRG5xWUt2aWNRT1hyQjhtVGRlN0NVeTFkTGlySjZ4UXBrcTdHLW9aemM4WXQ2dGtWaTJ2N0ozZnRHRlZVOU9obFNNQWQ?oc=5) — 12-20 20:59
-   <br>英文原题：Moderna’s surge shows hope in the cancer fight
-7. [- 金融时报](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rblMyNXUtM2l4Qk91dlkybUQ0c1l3emltTXotWXdZZzZsRFdLREphamxVcXhQWDFpWDBqZmVvdC01NFdUZElaS05MODQydXNkREhzc3lLWQ?oc=5) — 12-20 20:52
-   <br>英文原题：- Financial Times
-8. [- 金融时报](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1saVJwcEdOc2pybEQ1ekJUT3FnQ3p2c1JLMmxoQkttTEMtTm4zT3Z2ZG5mYzF1M3NTSGFubE5TZ3FTZ2ROY0NoUkl0N2J1TTNBRWc0TE1CRHU?oc=5) — 12-20 20:48
-   <br>英文原题：- Financial Times
-9. [美国情报部门指向俄罗斯的致命塞尔维亚爆炸](https://news.google.com/rss/articles/CBMihAFBVV95cUxNZlN0V1NIVWpsaTN3ZUtVOTJQWWNobzdubWd3RmdGOG80V3F1Tl9qMFR1NkJlWk1pcnNHazFxcFgyNmpwNXpyUnVBUnY0UWZoaEpvUWVteDNIc3ByOFJ4NmtsZXJHS2Q0OHRPT3ZBMWRlSE0za1JXZkRJX0FLWVFhSHI1dTU?oc=5) — 12-20 20:38
-   <br>英文原题：US intelligence points to Russia in deadly Serbian blast
-10. [技术卖掉了吗?](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTU2d0N5SE44U180NUM1SE55QzloRWNHcDFYRnp2TUp0cFo2WXRGTUJjRnBpVTlxN1VYbWdndG5ucENvVVhDNlI3QlZybWNwQmVsYS0zR1l0ZVBCeE1YUGFFVmxtRnRqLTRlZjdFMnNtR3ZvSFJ4aU8tTlc5WUlzN0ZWR3o?oc=5) — 12-20 20:00
-   <br>英文原题：Is the tech sell-off over?
-11. [曼彻斯特联合衰落的经济](https://news.google.com/rss/articles/CBMihAFBVV95cUxNTVFHYzEzYTZTdWlKMElTWlBzeHBVTTRJWVpibXQ3N2p5eE92OTZwalkzYnZSZ3ZHT3liUkZWV0l6T2Rlb2NrVUNGRkh2WFNtNGJYOHlRQUd6ems3STRsOEp0bWxQSThYbUdOaUg3SDg0Yk9DX1k1Q2oyamxVTXdDTDcxbm4?oc=5) — 12-20 20:00
-   <br>英文原题：The economics of Manchester United’s decline
-12. [阿比盖尔·托比亚斯](https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJBYXJ3S0g1clpJLU9qNlBFYUZwdi1ZY3g4MnRzbmVlRjE2VUdKZ1lUUkZmSFJDQ1JQQVV2LWQ0ejJKZ05LRHNTTXVaNXZFS3pHMzgxWWREV0oxeGpEdGxtNS1vVzZIWV9IRzc3bW1lbnR0WW54R1VZTXViTkNtbHBBVQ?oc=5) — 12-20 20:00
-   <br>英文原题：Abigail Tobias
-13. [主权财富基金在新税前审查联合王国财产投资](https://news.google.com/rss/articles/CBMihAFBVV95cUxQX05OeFJaZURzdEJZd0FxTHptaFAwLWVmQVhwN2Y2bDRUblVNeHUxYXlDUWVHX0VNSFlTX29GM1duamY2ZWFrYzUzWElhbUVYSHc1dkxjVk44U1V4bXk4cnVfeHRvb1d0NkZheXRHN0FsV3ZnMlFVT2d2UjlQamF3ZHdOZDM?oc=5) — 12-20 19:50
-   <br>英文原题：Sovereign wealth funds review UK property investments ahead of new tax
-14. [- 金融时报](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rS3dpRDMtYmh0aHFrRUVwNnZ6NkR1eC0zTE9NYmZ3MkpqNlhhUkh5SDFqak9ka2N3cEVOaFZwSVI2OVd3bG5vbl80WHBSMDRkaXdQc3ZjUHE?oc=5) — 12-20 19:45
-   <br>英文原题：- Financial Times
-15. [- 金融时报](https://news.google.com/rss/articles/CBMiOkFVX3lxTE1ZVTNtN0xPZThfdjY4djdIckRHV2UyMlozT1ZnbDZ2MnVnX19XNkoySmVyVGhibVlYLVE?oc=5) — 12-20 19:31
-   <br>英文原题：- Financial Times
+15. [澳大利亚的经济运气终于耗尽了吗？](https://news.google.com/rss/articles/CBMihAFBVV95cUxOSE1fa3NJVFdadHRLUVljNlJCdXE2eFpoWF9oNmFNS1dnZE9uQmh3aU12YVVDSWVNSDFsRUFJYi1CMXd6ZzQxcTdyQy14T2puR0Z6QVNZMXNWOG9MY0dRWURraWduMnBjeVVDdkQ2YmRMRnBJUXdoTmNKYmZ6SExCSFpLR0c?oc=5) — 12-21 08:41
+   <br>英文原题：Has Australia’s economic luck finally run out?
 
 ## CNBC (CNBC)
 
-1. [基辅说,乌克兰新罢工完全停止了穿越克里米亚桥的运输。](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmk5Y0ZLNEc0N1dNX3c1VTlVbDVpSnVQVFdHd0hrUE9TdG51NDRUMUZ3Y1BzQmwwd2d5YXE5d1ZQMWlmUnhQVHV3bVNWSWoxSnhaMGprNmk4N2FUU09ZWGk1SlBwcmgwZ01Zb3AydzIxY1VqWnFGVjc0ZGd0ZXY0Um80RldfbS1JUmhkdU1rd2RYenB2SmhJb2k4ZDJnX2VVcUNYTzdJNXdLQdIBrwFBVV95cUxPLTFUT0o5QmZ3MFRnLXF6bEhHTEN5a1FmcHNNUWJfNFlENkJzWW9ieWI5TVJsZWU4OHBsUzVSdGdId3NJMExQc01uMExLRzRmWURpNGtTakY0T3RGZDlmdWtwRUxVM2FteFVXTGNVTVRxQlRzdDFZSGg3R21IQno1WlJtc2FQRmpYMnBpdnYzVUNCZGF1Mnl4cU83bGpPdm1LUEhvTWVtUkRoNnA4MTJB?oc=5) — 12-20 23:30
-   <br>英文原题：New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says
-2. [12月31日是联邦学生贷款自动支付优惠报名的最后期限。](https://news.google.com/rss/articles/CBMikgFBVV95cUxNZU04MWNRNVdnWTN6OWhhNEx4TnhHWHdVeTkxOHVMRXpxWEhpQUpGQThBRmlXTHZtYjBZWjBfQWxzRE00MlFjbFc2OWJWS3NQQ1NSSDN0Q21NOFlkWmRHbFNKMUNVVEdRdHN6Yl8zSE05WnFEd1F1dnVFdHhHTE1ZbUdxRVRiX2hyLTVLdnhjQ0prUdIBlwFBVV95cUxPbV94THB6ZzlodmM4a05Xel9qZUVqZklaOUphNUtCMkNmNGJDc0Y0R09uOXIzSWRzQ0JwSHpDMmtyYXhqdXFnOWhWa1RSd1MxaGFaTlN4SUF6UXZvVEJLMU1vZ2s2cFFKMGwxb3QtTmN2c1MzQU1nRlpQT19yQnJIN0hHcmw4TExEay1Qa214a09UZnVQOGdR?oc=5) — 12-20 22:30
-   <br>英文原题：Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it
-3. [请检查access-date=中的日期值 (帮助) Anthropic, PBC的股价(ANT)实时](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JR1VVRlRTNDY1aGFwcHhlUnNhcHJrMzdwZ1l3cVlyaS10eFJGek9qREZNdldQVzFEdmk3M3ItYjRVN3ZOd1E?oc=5) — 12-20 22:27
-   <br>英文原题：Check out Anthropic, PBC's stock price (ANT) in real time
-4. [纽约](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JOUQxeXFNOV9qMFhlNHNpSFBIWnlaZ2JCUGpqSXRvWU9RdERONV8tNlpXeGFBNE81UzRmZ1c0MkE3cXdGVGw1MjdNekZBSWtmNWxkUklhUQ?oc=5) — 12-20 22:21
-   <br>英文原题：New York
-5. [几乎一半的美国工人无法支付三个月的账单,](https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUd0TV9OSkRPS1ZfM3IxMkJMNEY3RjJWTVlmWjN6MGRQV29RQmszT20waU1FU0puRXd6eURYelk1eXJ5S3dqUDlReVhaS2tJVTUxRkZ5MmVlNUtpLUlCempQWHJpRk1hY1h4UlNGVE5KSzI5SF9pV2EwX0MwcmdCZWFB0gGHAUFVX3lxTE1OSUNma3pZT2wyWDdDV1U2UEFtRWNibDM5aG56RW1vaHU2QW1xdEtYbFo2NERWbFVXQ05RbTVzSjdhb2VKV05PWkZBVU1iVUMwRWI2MTRVajVJMjU4cmI5WkpKcmY4dFZvaWtMc042V2xDRnl2YnFRbG95cTlBWG83T2o5WGVfVQ?oc=5) — 12-20 22:00
-   <br>英文原题：Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert
-6. [CNBC 庆祝活动](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSQWRnUnQ1UTltSVhfVGg0MmV5MDFkdVZnQmR4UjVvVDhqZ3pCWmpmYW9SWVZRRzhtT0NLM0ZWblVmdUplRjh0eW1oV1o3dw?oc=5) — 12-20 21:27
-   <br>英文原题：CNBC Celebrates
-7. [伊朗支持的Houthis打击吉达天然气公司,](https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5) — 12-20 21:26
-   <br>英文原题：Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says
-8. [移动应用图](https://news.google.com/rss/articles/CBMirAFBVV95cUxObXZ6WDlzSGo4UVFCcEhkcW9uRl9UeEh0NHF0OExQZm5od2RTcjVjWXlaQVNiMFNCNm5tWnZtRDdfWUJEdzFBSFZfYkhTa0w0bVdublM3S045QnFkMFpSekdybm9VWHBjdEpWc2pKQ1pOMTZxc1dCcm8zSTlHMlhjQTkzOHN0Y29BMm1JdGZQWWJrX1ltcW1vYVQtdU5vd2ZRMkhwcVF6MXcyT2xF?oc=5) — 12-20 21:16
-   <br>英文原题：Mobile App Chart
-9. [移动应用图](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTllGTDgwTkEwQUpFMmZOcmNHSFhOamRJTndMc2RqY1ZPMlV4WElqSWdGeDkxX2dwRnJZZ1BHd2dUOV9veEFHZjBybzRmekRLSXE2cElzS3J6bk4zdFJYcTJjbThLUHJPLTZiVmxEME82RDFIM3lCRkMzV3JoSEJhX3hmYjdQVDBLV0FNT1B1dHdEcS10NXgxdU9tcFFvOVd1RkxONFlfU2ZCUW90OUlsUEVlY3c?oc=5) — 12-20 21:16
-   <br>英文原题：Mobile App Chart
-10. [商业新闻](https://news.google.com/rss/articles/CBMiREFVX3lxTFA1alNGaVlYdzFELTJFU3BXUGhpbF9pcXpiNmRoLUREcE1qbm5USGtHbGJXNmlTX3haVHlSZTA2UXJzUDJv?oc=5) — 12-20 21:09
-   <br>英文原题：Business News
-11. [旅行和休闲](https://news.google.com/rss/articles/CBMiQkFVX3lxTFByTHVXMDhoMTd1TnZxRHM5bzdENGlMMm9vNEVjbkZlSlBYQ1B0WEcyY1U3LWNqc3c3ekxCbHUtaGhYUQ?oc=5) — 12-20 21:09
-   <br>英文原题：Travel and Leisure
-12. [我是研究情侣的心理学家: 最幸福的人在假期里做四件事,](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMV9DOVVMLUxCR2tCeFN0MnREcGE4WmJJNkFWamlMQ1dHaW1DVnVqdWhndzlZSnUtY09weExockRqWGZGUHg2UHhDVnAxV3BxZTFpdXlxeGMyZkRrTTg0MWpFeWpVSV92SDhKS3BsMFptWDV5TkxnNlJJejhiV2xReUtSakdnRlJsak5Z0gGQAUFVX3lxTE9BX1RIVEpGdldNRTFGNnJIOXlFRjN0enc2Z1lOX0hFR2V5cC15OTVhaXlvY21RZnR2b0YwYmk0d0dFTXJTeVhudzB3bWsxQm5GZGNxVmFjNlNMU3JiODcxdjBqTGI1WkdoZlh3OXpRRm42aUZCM1d4UHY3T2NVUG93N1Z4WTBFM0YwY3BRbWlHVw?oc=5) — 12-20 21:04
-   <br>英文原题：I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect
-13. [实时检查SPGSCI NA CP TR的股价(.SPGSHGTR)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LajVIbmp2dWFFSE0tMUZYNU9FeVk0c3hjU2VkR3kwakYzaHdyR3VRR0hTYzhFVS1LUVFxQkZXOVZEQm1nSFlJbUhuUFlyZw?oc=5) — 12-20 21:01
-   <br>英文原题：Check out SPGSCI NA CP TR's stock price (.SPGSHGTR) in real time
-14. [实时检查Holding AG的股票价格(ONON)](https://news.google.com/rss/articles/CBMiR0FVX3lxTE14Wll1b1B5ZHRSZkgtZkMxV3Z3WU8wemM0c09vV2J1SWhPV3VJTEl4MFBxY01xM1hZOFllU1FmZEw0bEo4dE5B?oc=5) — 12-20 21:00
-   <br>英文原题：Check out On Holding AG's stock price (ONON) in real time
-15. [奔跑的鞋子在蓬勃发展,华尔街没有卖掉](https://news.google.com/rss/articles/CBMifEFVX3lxTFB4Q0JHVUF3YVRBcUowTTlyNy1sM25FV2FMckpoVnlQZklJOV9EN3FrSlRMeXliUUJ4QXEyYWxPbG93YThqT3JzSnkxX0xKM2ZROHFoR3prNGtZOHdVUXV6a1RqNUhhY3ZJczZ6emFnSzBtRlFmT1ZBNnZYYUHSAYIBQVVfeXFMTjd4RGdLTDdGTUxsWE5JU1V4TFhrOUkwS0sxS1I2WWFEUWJuQThUSDNSWGVXNUtrUW1MWFd6REw1WExTM3RSNjVPTExweXNhb0YyUFVxLWF3dkxOTkhQT1RHX0hKMlRTYjRTZmREaEZQQW9aVmNCNWJjMGtwOVduVnF0Zw?oc=5) — 12-20 21:00
-   <br>英文原题：Running shoes are booming. Wall Street isn't sold
+1. [摩根大通表示，美国对亚太数据中心容量的需求“仍然非常强劲”](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmk2eGcyRkNBalVkaHhKRlhQMVZBMlZqVGFPREVFamNpYUlWRVZOVG9fX2FuSklScWpTa0ZJVE9xdUtQZkJsc2U5eWRJdVN1cFY4bWNxbDVzdTZSNWRCWjY5TGUyRzRGSWh6d0U5MXZPOTloQ2lObks0c3I5WTg0bWpwT1VfVnNHcTkzSWFkcGx6VGlTXzZaaVR6NmdPY3YwcENEZTJBUWM0YkVDWXluRw?oc=5) — 12-21 11:18
+   <br>英文原题：U.S. demand for Asia-Pacific data center capacity is 'still very strong', says JPMorgan
+2. [在美国关键通胀数据公布之前，美元走软，金价上涨](https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5) — 12-21 11:06
+   <br>英文原题：Gold rises on softer dollar ahead of key U.S. inflation data
+3. [网络安全可以成为人工智能行业的对冲手段：Javelin Wealth Management](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLV9CQzJyWjByREh0OXVJWjh5REIyeDBDR0djZUE3VkxnTExPbEt6eGFZbzR5RDZtc2VzWGVGUTRBMF9LR2lLU1dydklDNGNUaGl6QU9ZNFV3RkpEMEVlNnJ6c3Z6dWxxS2J0WmZ1d0plMlFPSGtZOG9pNjB6NGR1SmRzS0RHekhDZUlGT0JMRkJaZUZHNzRIX0MtbFQ0SzJ4MG9NTVp4d3ZZUQ?oc=5) — 12-21 10:52
+   <br>英文原题：Cybersecurity can be a hedge within the AI trade: Javelin Wealth Management
+4. [我们即将进入“棘手”的 2027 年第一季度：盲目松鼠宏观](https://news.google.com/rss/articles/CBMirAFBVV95cUxNMkpLSVdYdVdhcXZkRURKQmRVNVJMclRsZWFXLVlZSW13Y1FoVERtdUZadXk2aV9Wc3BaZHBOUmlKVUk1aldjYlQ5a2JEbGR5aFY5MWhIb3ZBdU5aUl9mb3B2VkVxUnNmVUg2LUxDS2h6OFlVd1lkU1ZLR3JkaVgtQ0J3Q1ZOYVJzLXdfaXdHUWdCMjllakZFWldqNlRhLWhYVE55MmZGRFZMQjJT?oc=5) — 12-21 10:30
+   <br>英文原题：We're entering a 'tricky' first quarter of 2027: Blind Squirrel Macro
+5. [专家：由于供应增加和亚洲需求疲软，2027年石油过剩迫在眉睫](https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDJ0bktfVlVhZ1dVaHNyOTN4dVFXSFVROVFiZmVBNXZRb291SWYwcEdfeTU0UEdPam9xdTF5TTVSa09xY3Q4ZXlWQzdxdWl2aVIxZWxPODNNVUU1M1NlOUJMOS1tcXVCY201YjlGdmxwbjl1Y19FMmJsOV8tMlRxdFR3SF9jLWY5Zmt2b2F6OWRQdF9RcXRrRHBGVlQtVFRybkZueFVCdGVkc1lYYU5n?oc=5) — 12-21 10:18
+   <br>英文原题：Oil surplus looms in 2027 on rising supply, weak Asian demand: Expert
+6. [医疗保健作为一种有吸引力的人工智能对冲？投资组合经理介入](https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFphQUVEdEVXdk5qUm5Kemw4cURuZW9wYVd0TzNTN09nLVUtVW1yVjV1QzZwYlhSSzhXS0QwbUI3QlpOXzJtNkh5TjFYcjFEV0VxMkpvV2FXblB6Y1VvQ2dOYnU3dUtSU0RZZ3ZyNnh4Mm9QMDF5YzJLblJHNlRnMy1udzZsTTg1bnNBZjJ3b2RPTVBkb3R6MEwxZmI2NjZNcE5nOWtBSkkzUHNHN3c?oc=5) — 12-21 10:05
+   <br>英文原题：Healthcare as an attractive AI hedge? A portfolio manager weighs in
+7. [希哈尔·古普塔(英语:Shikhar Gupta)](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SMWhkUEVVd2pBTmlOWFdVN3FkY1ZxUHZ1ekNwdGRscDc3RHl1Z19tQmV6LWRBd0I2Q1pBa254MTdsdWtGaFdxTnZBaw?oc=5) — 12-21 10:02
+   <br>英文原题：Shikhar Gupta
+8. [Nvidia 客户 Megaspeed 可能在新加坡面临进一步行动](https://news.google.com/rss/articles/CBMiekFVX3lxTE94b21oTU43QkhZUjF3SGZ6akJEekZJM3FkaHVHNTJOVjBZT2QyYnZhZDg2TEtpeXZwcU1jUGthQWZRLWV5U29yQlhnUUFmMzRITkpYeG12MDJuamRHMUFwWThaUXQ2SEZGR1pkLWoyb1hsUFpZV0hUNVZ30gF_QVVfeXFMUFhjVHRzQzJ3SjFlcVdXeW5NaG9YTDFnQjRlYkFySC1OV3VIZ3Y5cHMxY2YyMmpvTGxkMzAtbnp2eWlBZm5CQkZ5eHZ1elJUcjN0cXpERmpidm5Md1Q5MS1Sa1F0OHZia1ZUenBpRE03SlRFS0ZBMjhBLS10RFk3RQ?oc=5) — 12-21 10:02
+   <br>英文原题：Nvidia customer Megaspeed could face further action in Singapore
+9. [央视脚本 18/12/26](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DaWhFc0tpX1hsZjM4REdyLXhiQTNwQ2NvRmVpbHh0OUhMYjItZklSRXpOaExIS3BXRVpUOVVPRC0yQ1U1TWNuV3JPd3Y3TmhPZWRCd3pKU2FNd0wwLVlrYXBMckpsd9IBa0FVX3lxTE1Na1N1Yk1GdjJ2SDBMbW5IdTBEdlF2QnFqSDBta2o4Yms2Z0k0RTlvUDkwTHJreWFoUktBMDdLMHpsd0ZwNl9QMExwTC1rbTZSbWdlNkRFajZ2cVdKakd6dlpQTEJlZFFzVEc4?oc=5) — 12-21 09:58
+   <br>英文原题：CCTV Script 18/12/26
+10. [央视周刊剧本 18/12/26](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wYVRiOVJQdkdoYXVGYkkzRFVsZUxXYUEwVXVwWURXT2tDd182WTZhT3AyVkUyMU4tejREaTlUX1QyY0dhQzdzX0NVQWVkQWhvRGRxQkZyOExDZ1RESTJXTU1RU2ZpQjRTTlhvbGpIONIBdEFVX3lxTFBDWGdVTTNCME1aUWxfTzZKTm9kNk1mREExZkRpbzBlU2FXdVJPNEpIUmM3cWgxT3pVM0VLaVI4MUo2U3VpNmNPR3ItMWZuUWtOUC1pU2k1VzRXY3hqZlFrbjdxVXVxcTVTQkhFRVJpRnJrTWFp?oc=5) — 12-21 09:58
+   <br>英文原题：CCTV Weekly Script 18/12/26
+11. [中东袭击引发供应担忧，油价上涨](https://news.google.com/rss/articles/CBMieEFVX3lxTE9naUdCcGJnN0FYUHAxMGxPNFQ4RUphbzl2LTctSDFsNnFKUVRxTHVBcDdrWkFaY0lBc3p6ZGRvbkQ2V3RWeGRCeWc4akxaQXVsNk5MX1hPcWFzUlpndWlpZGVvMkRUQjMtMExCaXE5SEdJS3IwYjhVQ9IBfkFVX3lxTE9Zai1kLWlOTmtvMlJwXzRpRGU3ZnVjcjBfdEpjYU80MGs2Q044X3lkQWJsMng0MjJ5YzJMcWdKWVY0Tlg3NmRwbTJsRnNLNHVGWkFKcGM2MWYyOVVCd2p6eWh0d1RHc1I5M0xKMzg2Sk1WZnEyZk5WVDRpV0R6UQ?oc=5) — 12-21 09:49
+   <br>英文原题：Oil prices rise on supply worries stoked by Middle East attacks
+12. [美元脱离高点，但因交易员准备休假而受到支撑](https://news.google.com/rss/articles/CBMiggFBVV95cUxQSl9Xc005bnI2MFZNak9GdFFHVE01X2pLX2JFaDBRSHhRd1Nmb21nSUhzRmpYaEVCeFpGSTJoclRDVzZQSmZ4WEI5SlMwejJyaUhJYUtpYUQ3TExwMnYwUXNyODJMdmNrWllWbEhfd0RmMmlNYUZ2NlN1Yjcyb193T2V30gGHAUFVX3lxTFBQQlgyeWt2Rkkya3l2QXJQVy1mTERyOEhIdkNnSlNQM1FDakp0cU9MSWxHenNCZkgyZXJWT2VQdk5VSmZhakJYaXl6ZXRwajB1QWNISWVaT2hZTENSUGxoSlYwcVhac3BGT0QybmtCX0dySHhiOUJXQUZFTUV1SUFOWHgxQmlOcw?oc=5) — 12-21 09:49
+   <br>英文原题：Dollar off highs but supported as traders prepare to stand down for holidays
+13. [在特工创造人工智能“女儿”并组织婚礼后，OpenAI 关闭了实验模型](https://news.google.com/rss/articles/CBMifkFVX3lxTFBSWVZETHFEeVZ1dDJpcVI2RmlTaDNRcW9aQlkzUnJ1LWY1NWhhNGtvSm9xcGVGZWxieDBmODhicWhfdmJkcG9ld2lxVHJQcFJJaHlGWGVMcHJFaEtOOWVKellEVGtKRnRIR3pYQmhJNW5JV2FLSjdqbUVWXzJWQdIBgwFBVV95cUxQemFobVJuam1mNzZaSUF0QnRFUlJlcjFSa1FUcmFkSzRtSVFOT3VvWEtpYUNSSTRreGczS29kUlZPaXBMc1VwYi1iOHFlRko0UnpibVhkTzZyenNOY211RWFFbUFhQW03dndVSE0yVkZETXBZTzgyS0hXbWpKOUhWajRHTQ?oc=5) — 12-21 09:20
+   <br>英文原题：OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding
+14. [忽略死亡交叉和其他废话——市场弹性的迹象无处不在](https://news.google.com/rss/articles/CBMiugFBVV95cUxQZnJ2cHdxcDJQQkZIdC1haWpBOUVWRDlhR1hYOUVoZ3dqdE1vcFpmQ20zcmRBMVpRWkIweGF2dWRFRjhicDVhYlpxeV9wNWw2QTh4OVEtTHlWVVlJeUY1RF9tOVJhdGRDMzlUM1lQMWx4bFZTSFFEcjZ6amxwSTZCNV9pUUppUm5HSnQyWThiR3hpUW50V0JBUlFvWlh0c3JXSHRWS3gxdzZOUHZTSUNWbWNpek4yRXlhMGc?oc=5) — 12-21 07:45
+   <br>英文原题：Ignore death crosses and other nonsense — signs of market resilience are everywhere
+15. [黄仁勋再次出任 NVDA CEO？](https://news.google.com/rss/articles/CBMif0FVX3lxTE1tRzFoUW5FNUpNYnBfWmliTE1wOC16S095eEh5TGFWNEZWYXV6a0p1czUzSHhLaW1PZzVIaHZxRU5kYWpHSl85WHRxczBUOExwdm04aFcwbUJtZkdDcVRhNTJrdm9CU2tyQ0dicW51dDdqR01qaHhkRmR2MXlUYjA?oc=5) — 12-21 07:41
+   <br>英文原题：Jensen Huang out again as NVDA CEO?
 
 ## 南华早报 (South China Morning Post)
 
-1. [比赛结果 2026年12月20日 夏天 比赛结果 1 SAILING HANDICAP *限制赛 香港赛车](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93OFFTWkEwUEhJSV9udjFIcnlXb2tLdXpGM2l5RWhHTGtKRnNtZWFRTWw5T2QyT2M1RDNnUmhONC1sTTJXSDFrRUFyLVQ2ZE5DZnVKb1VUdGJORV9MUWZ6UXVzRDlaaGM?oc=5) — 12-21 00:07
-   <br>英文原题：Race Result | 20 Dec 2026 | Sha Tin | Race 1 SAILING HANDICAP *Restricted | HK Racing
-2. [在QS Reimagine 教育奖2026年中,合作组织@CUHK获得育人能力银奖](https://news.google.com/rss/articles/CBMijAJBVV95cUxNTlkxVEhUUHdzUFBKY3RCUjNNaEhnZk9kazB6ZzZrclc4SzNTcTN4MVNYR1JnUUo0TEMwU1NaQlFPenhDVlVjXzl2ZWJNdnQ1RmtKM1VGWjlZR0tkblY4OElIWC0wZUg0YmxuWExXb1U4VTBSRVg4ak4xdEJYMkMtWVVjWnpEQkZ6NmNqUThRWS1Wd3V2SW1MQjAtUlVVUmxVRWh6TVhGWVU1UkVBOEZHbnhMTDNKX1UzT2E4cS1Oel95ak54X05RLVBzRVZwSTJ3MGFmY1FreEdBUnJoRnVhaV9nQTFHQU8tZzktdGNJRndWdWFFOGwwSjJ5c0xVWnJZejd4TnpHeWlkUGFS?oc=5) — 12-21 00:00
-   <br>英文原题：Co-op@CUHK wins Silver Award for Nurturing Employability at QS Reimagine Education Awards 2026
-3. [突发中国、亚洲、香港新闻、观点和见解 |南华早报](https://news.google.com/rss/articles/CBMiOEFVX3lxTE1Hekl2UV9sUlAxUW83c0RuTnFtR1dMRXZkM3pTZUNyWXphOWN4X0F1X2o2Wk5QdzFO?oc=5) — 12-20 23:53
-   <br>英文原题：Breaking China, Asia, HK News, Opinions and Insights | South China Morning Post
-4. [Hasina的人民联盟(人民联盟)举行罢免总理的集会,](https://news.google.com/rss/articles/CBMivAFBVV95cUxObERvM2tTVFBuWWZSN0RUcjFGd01NaFp2eDRkcDBtU1pZY1NIbmtpSmFTYWZJb2Z2UVZyVHR4ZkQ4M3V1MEtfWXNSNy10OWx6UXdEVGYwVkNNWXVQVlNnaTVEdnVOVGdwNnc3d0tPekdibTRzbmkzdE9qSHJoS0hib1JDTjhKd0pQWklLZS1uZTlyaF91X2tBMzV5TE5kSzlDek9WbHlJTFdoejdIU2tlQkhUc0RiV1RHNWxRRdIBvAFBVV95cUxNb0p6cDJWRi1BdzFjVXY5LV92QW05T3NITWV3Z0ZYZFJkS3ZGWUJSM0c2R092LXl1cEo1bDd1X2dneFo4cjZya05EczlsM24xdVBfZUZkMmxDcXBKbnJzVzVWcUM2ZjNGcElyaThmckRSUG5GMFB6WDBHYlJiXzBDaXRLYmtCZkRiSlVYWDJZYkNtUmFzV25IWUlGN29NZTNoLWRhQkZ5Z05ZLVY4RGVvdmVETkVMNmVsNC01aQ?oc=5) — 12-20 23:07
-   <br>英文原题：Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM
-5. [- 南华早报](https://news.google.com/rss/articles/CBMi-gFBVV95cUxONGhpbk9DcFROVUJaMkRBWWVwbU04UmZKTTh3OTRXcE1nZXJ2RXh0ZFd1dFpEX2phUXZjOTN5NlBBRUVJYU9BVTBOTDVkRkFIbHZoX3lseEZUaUZyRGJESlFZa1NqVGJBZldBTGMyMGlyWXpjZHpJbGtQQW1GM3ZleG5YWWdDYlZYYUdNN2pUbnJfQXVONUZreWVtMXRNSkljRy10MnBjQkl0VTFYbVBMeDg1ZzNLZE1CRldHckl5bjJ4X3VrQVVwUmp1Q1lhaWh1NmlHQTU1QndkYjlQTVhiQWpnb2pad0FmeWVkZWJWT1lDMWtWWExoVG5B?oc=5) — 12-20 22:55
+1. [2026年15名科学家和专家离开美国到中国发展](https://news.google.com/rss/articles/CBMiygFBVV95cUxPVjBxckRTbXUyOVMxc3VvV3VsNW9EN1JSWmF6b2YyaVBRTjNYdFZQNm9PVDJzd1k0dXNDVVRCOWY3cFZZUnR6dFhvbVhIYmRZM0ZFb25ZWUZqQlhScGkxcjRraVZpdjNTOTltYXBYTmlYamFHNk43azJzNHBWNFlMd1U1ZDkzWVFhTmM2WVRQOE1KNjJJZ01iSC1yREI5dFdHV291bHFLUGpkaFBzb3lseWgxUmkxWUpxOEQwRjk0NHl3bGJLeE83akZR0gHKAUFVX3lxTE8xZll4SlN4OWUxcE5iUzN0a1lvMy1jVEFtWm5BMS1HNDB6S3RjbUdGVFNvazVlaEdUYzhrVWNyZ2c5M1E0SDhoTmtwc0lDa0gwZm5ndGVWSTlpcmF1RWFyMmNyVFgwc0E2YTFEMDQzRlBnNFhsYmZGaUNycktGRW1hdmYtRkN1UXNGMXMyUk1XY21wZXBmUEp0eWxCREJxTVFHOVhZV2otLVlWbjJrcEI4UEFsYy1JN2NaOUFzZ3BYV1ZYT2RIN0hIZFE?oc=5) — 12-21 11:20
+   <br>英文原题：15 scientists and experts who left US to pursue careers in China in 2026
+2. [中国将更换20多个机场建设区域枢纽，释放优质城市土地](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNmlZQi1kRkw1YmlPYjVCRXhqejlnRzZjcURFNWE1V096aTFpajlYNFNKYWZVT0dfSUhnWEFLdF84UFg1SW9FaHBTc0hpd0VrcllCbzJJZ2VEbjJ1cHNwWlhTdl9xcFB5a1gxcXZ0UHBMNWx6aEN3Zk9hT2lEc3BOeXAtT2Z0RzY5Rk5jcm1lRHR3akt4bWp4b0dGZFFyekpDWWxhTW1UQ0JWcDhaU2YxSXBCeHh5MkZod3dpY0MxU3U5OXZ4dXZBX0duYklHNmZoWWVoWGhR?oc=5) — 12-21 11:00
+   <br>英文原题：China to replace over 20 airports to build regional hubs, unlock prime city land
+3. [马来西亚国阵退出总理安瓦尔政府](https://news.google.com/rss/articles/CBMirgFBVV95cUxPUFEwX2toYnJuai1fOWdyOGJ1SEtuMm1sTmVFN19fTlRhRVc4dDVxZ0NiTWdGcF84alNsNnh2d2h1aU42TkVOekVBTUhLblFYLWUwcVZXYkQtQWNZNzh1S3ZpbW1OQ0RKOVNhSE1wMlkzblhkN19ZOTZJamNSVEo5MDFaMlBmVXVyWDZNdDZqZHQwZkYwVDE5SkgzbXRtbTd2cmVYek4wbWRYYW1kd0HSAa4BQVVfeXFMUFFlczA3MWxLYnVEWXRPT2Q3aUFJOXNIUXgwY0JyY1RvQnJiazkxZXc0NExsa1UweHllcjdIZHZ6eDdpNGhUR1MwR2JtcVJQQ2lwdG9JS2htSTNOTTlLZjc0WEZ2QjJJUXQyYTYxanJOeE1JSXdBbGROM2ItR0ZHajQzY2VsaVRYaVI5YkN0b1dIY21wajBYUjJUV2ZnNFhKbDhsYkNmRXlCcHBhVUZ3?oc=5) — 12-21 10:37
+   <br>英文原题：Malaysia’s Barisan Nasional quits PM Anwar’s government
+4. [顾艾琳的里程碑，动物收容所的顽强生存：5 个周末读物](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYTJoOFJ0RjVpZEZJMnNLVmt1Y0MzTTF2b0lWMmNmTjZTWjUxMGVGYnBXREYyYkozRVR2eG5LclZFMWFjQnU3eHc3ZWZjWldWSERMUEdZc0RHaE11cVE2bHh2anpLcmw1NUpINFhvX2JCSC1tcnk1UHJMamUwUkVQRFA0cjE2QUxYV0JleGZjS3VrVWt2RnYwMk55WkJaQUI2U1lOaFB3S2J5b3hSTzNkWVhTM29wbXhzaXlCb0pFYUpzV21wVVBuN0FHclBRLVVT0gHQAUFVX3lxTE4tbzdVRHdTNnlxMk4xVzQ1WWlyaThDenFmak8xeFNOT1Q3dGJSRDBObWxJeXBWZzRXMXpBVDZQYTZZMThxSFpYMlJDWlU5MlpNdFpIV01fR2RPWWVHZFEzVDBiSXZWUXVQamlwRURfSlpPNW1oRkU1ampJZVF4akJUd2pUcWZsSVNPRzRfc1RVcVh4eUdSUXRtb1pIcWJ6dm1VWV9IVmQ4dnFTTUR2WC1aams5M2pFdzBMUHNRbVRMaE1wbHRpc3pBM3NrV0NqYzE?oc=5) — 12-21 10:30
+   <br>英文原题：Eileen Gu’s milestone, animal shelter’s dogged survival: 5 weekend reads
+5. [俄罗斯和中国科学家因超导重大发现发生交火](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1ZnejRtQTRyeGRycWpUeWc1WWJDbzY4VkdrRmFfbUc3S3hia1VfTnM2Nl84WUlhaDBrWWl3MHBmcDRLYjJPUFBBaWMzeFdwZmpPN1kxM1lwcnloY2lFdUlKSzQ3VkdfWlZKRktoa2llUmxaRE82ZFFhS0pBQnVBZVlwR1NubC1XblJjczRaMkRsTWxZbXFQQ3ZTazJZeEFxSElfa2ZqUHhJSlYyZW5zNWoySWQ2RnM4MXNDN0RfS25FM0E3SmlSQ2djMGRKQjI3TldGYXFoRjRYaG11RGfSAd4BQVVfeXFMTnFMSlRlRDEtSUtmN3NFQm45bjBIT0hpNEs2RmwzaGx0YUNkWlFsLWREWW9OdElOUk01aVkwenNobExYQXdvTXpCejBLODJNRU9KUTlLRFp2Q21kU3NCQ0o2RE95TlN0amRVbUJHTzRKck9RMlJHZWdwWlE4VEhXakkwY0JrTWoxMWhlQ0pTYXZlWkxNSDB4NjYtb1NxU0FieDZnbDZuOEkzN1pUcVJlQUNTd3pXdkt6RkF5UVdDSXZ3TVc1Q0tlNTJrU2xiZ1VRbmVYbUFLMlphZG84cl9B?oc=5) — 12-21 10:29
+   <br>英文原题：Russian, Chinese scientists exchange fire over big superconductor discovery
+6. [香港周一气温9.5摄氏度，是今冬以来最冷的一天](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV3VJTEFrRHVidnlCRklGNmY1MU1TbHhEazV6MUMtZ1ZXaVpFOHlHUWZfVFNjNGg0dUlKZGpha2UwZElDeFdEN0tFTzV3ZnhQQlAzaFVRT1ZTUkRjWFRzMW5PUUw0cWxzd2tGSGVHRG9EZkw3ZDlFX2ZZMGVMMmpJdjFWSTNuSHh5SVRZZkhyUXVuQ1VGRmR6V1R3dTlPOTd3OGFJUXluUW1rTVAyMUdBc0RqdTZYQ0F1UlhUM1phQl9LcFdlLTVOMkZ5RTJPZnk1aHfSAdIBQVVfeXFMTWcwNDUwNktPTUVtS3hGLWpBZXd2RmpBVDk4YnhGNU5rR2lFTFRDM3hiR3ZyaEtGM1JrMDg3LThDTzItSTVIYXNXWS1BLWc2NHdJb1JZSC1fcFA1cEZvcmY0YzlKNzZnNWpJUU5qMTlOdjRjWnViNjZlY1A0MS1PYzRXTVNhVHd0ZS1sRHB4WkVEZHYwQ2RMRW8wZFQzLWR6YmRjS014WHN2THBXV1BoSHVQNlZ1ckFWbXpwYkdmbm9pWEtWb0NveGFqS1YyREZPTUtB?oc=5) — 12-21 10:19
+   <br>英文原题：9.5 degrees Celsius in Hong Kong on Monday, coldest day so far this winter
+7. [- 南华早报](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Nckd4cGRvZktmTTZHMThCbUhCekRGV1lLd3pIdkxFVUJ0anRQOXV1bGtmOVh3MXU3SVdUdUlDZlJNS3YyS3lxOQ?oc=5) — 12-21 10:01
    <br>英文原题：- South China Morning Post
-6. [热刹车场 Cathay太平洋航班在香港机场飞往新德里](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVmFTT0pMc1RWb2pteVpsdkxfT1M3aFJXeldEVDdIeHdkQjcyV0pTQTgweG5YQmFvejE4YUFFbk9weDEyRkpDQXh1UkI4NHNHcW80ZFQwQWVablFXbmVkN0dKaHVyR1Q5OEJlQ3FwRXg1SnlDS2xGTXBYYUJ4MWpkUUlZVmlDc3Bob0gyaWNiTDgzYW1CemU3UEQxRDBOeUpZX09TbHNIakd1SzZwLVlvWmc0aER1VlpSLThBUURHbW5famoyTEVRUTdydXBWNkVwaW1iVENDUTFPaG5BQmtPbEwxU1JEa1hzZUQzQUp6MVByaVnSAcgBQVVfeXFMTWFidDJEMndaRXBvRjdQZ08xT1NxMG1KbG5EWlJMakd1c0MtYXlXWnJZVjJjSm1XbGNiZy1DSU1FT0FJUTcwUm9tQWwzWWdmN2lBUjFYUlMtTVh5RGMwNkhLY1R4eFlnejlkVE0yZTA5NVllWHVCMDB4TWVEdlFhSUxTMGd6MGxjSFlmN01zWExtdUozY1RqQ0tRZldDR3RzTGpCeUF6LWFFcml5OTJVZTU0R1FJc3dvbWVwUzIzeV9mcHJycUdnRjM?oc=5) — 12-20 22:55
-   <br>英文原题：Hot brake grounds Cathay Pacific flight to New Delhi at Hong Kong airport
-7. [疑似中国间谍卫星幸存 与太空岩石碰撞,研究说](https://news.google.com/rss/articles/CBMixwFBVV95cUxOLV94Z1dZSy1JR1YzWVVFdkFXMW9qT1ZJeDlQMllUajZ2WG5UUmFjeFdhdXl3blY3eDhNaDZRNlhxN0F2OXMxNDNSRHl4OXZFR1BvY1RoR3hCWXdhYUhGRk1fOGp0YzA0Mk80dFlHVkVCbF9CN3RwR1p4UDFhbFNvSngzWmJvVm5MRTNBRXFUNVN1UmVoSWF1bXVUZmtVZ3MyZ0NPNmpaSzREZlo2NDBJdEo3UUVveDFaZDJIZHdRWHd3R2s2ZDQw0gHHAUFVX3lxTE1RSjBCdFdZZ3pUaEpHU0s5V3VHVVlGNzFodFFDWF9mNW81cGF0ZDN3N0Q0S2pBRG5tTXRjVTl2VXFXVzlFbGdTMEE0clNqNnJwLUU5UFNZRFk4MjZrUVhoZ2JQVEVPb1hsaHB1UTF6VmNiSzZGWnNhZ1Y3cVZnUk9fUnlLdTFxdzZrY0JQbm1iSmp4NlY1VnNQSWV1TDZNSURfZW1BNXlkUURMaEhjRlJMcGhheFdVb0ZPazlmb25Dc1NhNW9FT1U?oc=5) — 12-20 22:00
-   <br>英文原题：Suspected Chinese spy satellite survived collision with space rock, study says
-8. [6岁未接种疫苗的女孩,因为香港警告冬天会暴涨,](https://news.google.com/rss/articles/CBMizAFBVV95cUxNNFN6Slcta1daNGNXOEh6WXVQNm1BM084NUJnaFdBb3Z5c1Z2MmM1d0RrT2ZCVzhUX1Vub2RGWFBfQ1Z6dlgxdkltZHQ3cmE1SFpyaDgtSDRxNDNUNHphY1pGeDlrZ3JVMWV0cm9mY3dLdjBBR1B3VklEMmVMdzRpR0FsNXZKWkU1OGNia2t2R3BOTTltQUp0QTFKOU1HQkVNOFQ3amRQQ21BN2ZENUxnckZvNDlzSnBJMVR6RHd2cHNKNVdPWDVTazd0MFDSAcwBQVVfeXFMTnhvWDNlUXlaSzVYWWFpUmd3dlBkR0dEd3I0bFNtMDBONW5ranFXdmwwOExLdGVxYUNMUjJQWjVpSktYQ3RSd0FQSXlucWV5Q2k4ekkzV3JlNURGc1VJZ1VjZHhOYzJYYjdkNm5tS2FPMm1ieTZpb1E3V21CX3ZBQXVNaXBEbE1uUzFselVlOG8xT2hxVy0tSGktSWFXMkNyS2QyV1JsNklfMzVkLXdJZENvdmhtVldlS3dXT2VxY1gxUjBDQ0g4T1dQbmtp?oc=5) — 12-20 21:23
-   <br>英文原题：Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge
-9. [真主党反对黎巴嫩解除武装计划的集会](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnFIOHU4SnNCbC1hdFpWaFNxSWNaeEhNN0g0akVSVzlnWTVudThsVm55TmN6bE9lWWpGT3MzQVJtd2VWc2c0VEdUYWlxOEtYWGs3WDlObUlueTNGdW1Ic3I0aFJyQlhaR1VpOEZvZG5uSzV4MjJZZTJSZEUtTmdwcW1aejhtSDQ2MmZSRTZIb19od1M5ZlhlTk5keDBPUHpkRWtrczFmN1ZMNTAxRzFHbTVONGNiUdIBtgFBVV95cUxPcWlUMFpPdUt6akljTWlsMFJxMzRsS0pqWWNpTG1DRk5TLUxfWWVFOUJBMHhIVXRaWG5SbUdGREJzdUZEWUVSZ1FiWnBEdDJ6LWJnVlFQazF2X2pmTDJsSndnOEViUjBvMFB2WnAtTHVEblliZjZHZGdhb0hiZ1Vhc3ViV0c3TGZUUlRiOTlfTkRrSnhIYUJCZmVMWWxPRjdxN3JzUkhXY1F5elVMbHNUY0phRGR3dw?oc=5) — 12-20 20:44
-   <br>英文原题：Hezbollah rallies in opposition to Lebanese disarmament plans
-10. [奥运冠军张在城市队世界杯前面临不确定的未来](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMENvclVobXA2Tlh6V0RYWkx3VnJYNzZkaWpvM3hLeTM3MDRjY19FLTZfM2xuYWlfazBiLUZnT3pBT0FQYjFlQjdLVzNwZS1ZZTdMc2I4X2NnaUZ0N251NDRDTTZkUHA2c2hveG1NQVlRTFJsdjB3SnpVNFNWZEQ0dHRJWU5oeTdIOGpobWtYYmlSZ2NfWmw1WVhTQ1BKcUdQU1NzWkQwdGZQZmFPd0FQLS1Ua1JkVmJXWHBwbjVFbkJWaWptWV9fbk1tcFZOSTFzbW9TMWRB0gHWAUFVX3lxTE9Md0FIQ1ltNGc3TFh4cWVmMEJ0dkdFbTgtY1BPby1ySXdCbXpZT0tDR1JNVEhpWU9HNnZmU3cxcUJ2Z1ZjaXhnXzNLTVpTM1JXczFNZ3U1TUlfY3dQV0FsYzFEeDBaV183R1IxN0xlYXZvZ2huVVg3YUhPRnpLZnJ0eE1SalFnY3c1UVBNdndja3FVZjZSd2FESUpRZzJUdnRZVmdqdVBna1l4V3FhLWRLV2ZYN0FDYVhhQjR2LWd1UzF4Z01YSEJoUXVVWGRVcGVrSDduQWc?oc=5) — 12-20 20:30
-   <br>英文原题：Olympic champion Cheung faces uncertain future in city team ahead of World Cups
-11. [我的《美国之声》应该首先回答自己侵犯人权的问题。](https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWVOenFtNWRyXzFWbHhRRVlwSW56ODJkT25wS3VEQzRRZGhrbXpHZEtET0N5MklIYkt5Q01tZEFNaW1FVDREemlUaHFQaXB0cTRVMFprQUkwZ3pGZUh1TVdfSEVKdE5fYTZ1cWE5YW5jR2dLUDJid0gyd3RSY2tmSDI0VGJsTVo1azdsd3hmbHRkR2JiTE9ZUWEwdEdWN3MxUEVVX0ZKdWlScVUtQ0FyaGdMTHY?oc=5) — 12-20 20:30
-   <br>英文原题：My Take | America should first answer for its own human rights abuses
-12. [胡书立](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nOGhFaDF0RUhRUjlfN29LVld1M1pubmxHckFTaENqOWtxX2FYeXMyTEdaOUlsY2RieW9qMXR2NUdIUGNacF9JcEljclR4OV9vbWVhVHZR?oc=5) — 12-20 20:22
-   <br>英文原题：Hu Shuli
-13. [突发中国、亚洲、香港新闻、观点和见解](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zelI0TEI0cnR6azBOaDVaVktOUmxyd3Q2Z25MMFdPNHJzRG82dnNrOGZZWlZZMHdzSDRuWWJWSUFDRVA3V25yYldkaTdYSUZ4MDllRVQ0OElSUHAyREc3N1hsZnI?oc=5) — 12-20 20:09
-   <br>英文原题：Breaking China, Asia, HK News, Opinions and Insights
-14. [宝石作为投资资产在中国失去奢侈,但黄金仍然闪耀](https://news.google.com/rss/articles/CBMizgFBVV95cUxQM25TWEdzMTg5T3NtOGZ5dnB2Y0VnOEc2Ymp4Q1VjSXk1N3Y2MEgwNlhuU01SbGVqbjVOdXg2RHdPazRMSlctVWl1dDVpSFI1amFkQTdycTNQRG9VbUZ0Uk1weXF0VHlQb2xmTFNFb091NHZjOXEyamc5UDRHcTZWdDdKdjBDNGZLRlNxdnM1S21XWUFHLWFtMUZjVEY5ZU5Xd0lieDZyNUtSWHliVE1Fa2FmUlR4UEF3cUJLTFdaNk9xT3BqcWhKTUlSMkF5QdIBzgFBVV95cUxNUExITlp6Mmc4OGlCTjNnNFE3QlA0Wjg2SGpTMWRfY1RLZmtZeWwxUUNNTEx1MnR3MVFSaVJZbzVjOHFKMmtiaVJFWjVHVDlOYVg2c3J6ZHhTUmtnRDFoZE1XbUlmTi1NazkzLU1WYV9Fam1fOXJoNV92SnFGNGtydlppbG9JZGRJLS11U3RGeVg1eWQtTzhEdzQ5a0JWbDZ6YlNFMGhXYUpkYjBGeWcwcUZTdUh2Q3hXRzdwRUtyTXF2S01WSE5YcVBfajcwZw?oc=5) — 12-20 20:00
-   <br>英文原题：Gemstones losing lustre in China as investment assets, but gold still shines
-15. [在泰国偏远岛屿发现的移民迅速进行人口贩运调查](https://news.google.com/rss/articles/CBMixAFBVV95cUxNRHcxR3l3Mm1RcDFuWmlSQzNCSVEtenZOYW50UjQtTDVMSTdBX2Q4em9TTDhMNHd5NE1ZVjdCZDItekJDSm5iWDlIb0xTQmtydkZpOFpjQVFSZWdTYU1VbkhUQWpySFpYZlVhOTI0N05PYXpHRGlaZnlwdWd1SFNrOWVmSGZ4VW1DRVZmUnpLUjNxUlBHbl9GcWZXQkRIc1ZLcWVxR0Zic29maXFxaVU5ZlpyRTNJX291d0h3TFVVUE9zZlFf0gHEAUFVX3lxTE8zdnd4Q2kxQ2gzeUQtcFFjd2N1VHc5SENVSVdDdmtBX1RMSjRBZnBGbXAwTHIzMkNTUU95dkVMa3VQenJ1Q20xMW51SGpvcHNBRS1YWl9WT2dYaW1tWmQtdmVwYmZtUlQ5S2tjQ0YxcnljQlpJUDZMWEUwb3R0M09wekdYZG9DRW4tVG00NjRPYkZMT0trZl9QWkI5X0lralgyY3piOE1iUndEZWdIOGdWdXN2VlhZeUpscjM5eFpITHhhSFQ?oc=5) — 12-20 19:17
-   <br>英文原题：Migrants found on remote Thai island prompt human trafficking probe
+8. [中国老师拍完戏后被撤职，斥责学生多吃米饭](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMG8zc2JRSTc4ckJjOC1IUjAyc09qeXBSeGh2U2hXZ21ORjhJOVFBWlNMNWxndXBQeUhHeS00b29IdW9vaU5wMDlQYlJESlFaRWhpdWppMm5UQVVpSU05U0Rpc2NzQUF6Z0tNOUJVSjVEVnBsU1R5Tk5sTi0zQmdWcWx4WjhPMUtTZXNVbVNFLWt0NUp4TlVFckJkT1pEbm1HZC1NS2F5cnl4dG5uNFBudll1S0piamUwWnR2YXIza1Atdk5hbDRUeC1jZzdxR3ZuRWdEeUtYbkVpUmlfMlVHeTJyb9IB4wFBVV95cUxQQ0psNXhiSFlYT3B5eVQyX1BFZnpSWkJZX25wSThxU2VDZ1p1SVJYZWFsc3lZNVAwdXRVeEx1NUFvNEFHTERYTzZHWHVMS1BTMExkMEluVlp3RUNnM1NxZ1dmTzNXV3pQeHlEdVZIeExER3d2T1ZRR2FUajBEMDVkY1YyRmhGQk9OU25ZY1BQMGFZVkc4NXM2UDNZUWVtS2lDaF9sMF9wMWNITGlfLUUzR3F6OW9kclozTzFtYmtkSmdwaFRYLUl3bzFLY3VuUmZQbWpONDByU3JKUnRWR1NWSU50QQ?oc=5) — 12-21 10:00
+   <br>英文原题：China teachers removed after filming, scolding student over extra rice
+9. [香港IPO热潮卷土重来。港交所能否坚持下去？](https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2N4UjlkdFEzaWliQjh6UDFMUEdUd2hDQldlVkNCVXBwRmhBNFpkNUE0U1RSM3Y2YVlLZTJmRnBFRDM3TmlMZ1NRSERJcVUzRUFFTC1kMzEyN2xPb1ZuMU5Ga3hGRnhpTW8yS2dFQzJLTFZOYWZ1VGpfeHRGdG13eS1HQzg2MkdLX05maldvSDFRTDl2TjB4MTRwT25wV3F3TUJGalN2S2Jna1dT0gGsAUFVX3lxTE9JM1pnbHFIbDdNYW9LT2Y3dzZDTHJ2R2s3eTBfd2I2WmptS0dpXy03RG5fTWlfVFZsOHVWcVBLTDd6V3l6MWhLTUtsSVNaZ19rbEZKQl9DTFdOSjVybGdjcnpwM0hiXzF4Q1ZaZHJKY09idDlTaXNCVjNsNnpwSDdHbnJiSHctUGc3WUZqbHdreUl4bGtpVmJPWDFYUFFLdW0zbHI2b0RDbnBlaUo?oc=5) — 12-21 10:00
+   <br>英文原题：Hong Kong’s IPO boom is back. Can HKEX make it last?
+10. [香港IPO热潮卷土重来。港交所能否坚持下去？](https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTNaZ2xxSGw3TWFvS09mN3c2Q0xydkdrN3kwX3diNlpqbUtHaV8tN0RuX01pX1RWbDh1VnFQS0w3eld5ejFoS01LbElTWmdfa2xGSkJfQ0xXTko1cmxnY3J6cDNIYl8xeENWWmRySmNPYnQ5U2lzQlYzbDZ6cEg3R25yYkh3LVBnN1lGamx3a3lJeGxraVZiT1gxWFBRS3VtM2xyNm9EQ25wZWlK0gGsAUFVX3lxTE9JM1pnbHFIbDdNYW9LT2Y3dzZDTHJ2R2s3eTBfd2I2WmptS0dpXy03RG5fTWlfVFZsOHVWcVBLTDd6V3l6MWhLTUtsSVNaZ19rbEZKQl9DTFdOSjVybGdjcnpwM0hiXzF4Q1ZaZHJKY09idDlTaXNCVjNsNnpwSDdHbnJiSHctUGc3WUZqbHdreUl4bGtpVmJPWDFYUFFLdW0zbHI2b0RDbnBlaUo?oc=5) — 12-21 10:00
+   <br>英文原题：Hong Kong’s IPO boom is back. Can HKEX make it last?
+11. [风格编辑：香奈儿的芭蕾舞短裙、皇冠和百年芭蕾恋情](https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ3I1OERKN1VoQnRoLUd4b3pqaUc3VUUtOFZ4NDJ2NHdJMDN2Y09BdW9KX1ZlTkVFeVlYaE96cGMwd3ZmUnhlTnI1Y1B2dGJuVXJRWE1KMlNVWTlvMjNJNzVseC1vQzE4a1Jza0RlOC04VGVBYVJfNHdOVnZNb2p4YV9fa3hma0NpelQ3OWtkZlVFNFR1clljSTdJdzVETEh0Rl9kOGtDTEhlX1cyakRITXVmaVE5SjFqN281ZVhlMnktajloOHdXQTMyWS3SAcwBQVVfeXFMTmtvbUQ0bEx6bVpxSk9CMzd1TlhtNEE1NFdCS0JNelhmZmRJMDRiV21CYWlKbXRmd2xsUVE0a2I1ZTBpczcwYzZ4dUVUbXhKeFZkWks3LVFSMmRNQk95cXk5S0ZTb0hEOVJXdG1XaVNpdzZEYzIybHVjTW1jRmV5ZXh2ZFBnNkFzLV9pOG9WTDA4WTh6UXh2aDh4aVAwNzFYdnBSOUVoZm1oQ1d6bnBzQ2oxREdDczVlMHdkWTFGRUo2a2ZFV2VNaGxabGpR?oc=5) — 12-21 10:00
+   <br>英文原题：Style Edit: Chanel’s tutus, tiaras and a century-old ballet love affair
+12. [突发中国、亚洲、香港新闻、观点和见解 |南华早报](https://news.google.com/rss/articles/CBMiOEFVX3lxTE1Hekl2UV9sUlAxUW83c0RuTnFtR1dMRXZkM3pTZUNyWXphOWN4X0F1X2o2Wk5QdzFO?oc=5) — 12-21 09:44
+   <br>英文原题：Breaking China, Asia, HK News, Opinions and Insights | South China Morning Post
+13. [意见 |让人工智能肆意妄为正在播下人类毁灭的种子](https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXhMSk9ONF9RbE1SanFNN3VyOWR3cEVwb050ZjNqTkdud0NZTU83azR1YVFBWUo4eUJTUkN2T2NmTGlYV3FFaVk5RkRHYi1BaFI4THVhNUFfTE40azFGcHNmN0FDTzVNLUNNX05wZUgtYllBZUM1Um81YjRVc2tXMnlxRFdNYUcyak1fU0VtcVZKN1ZWOHRranRDaXB2bE5iZmNTSlEtNFBnV1JSZXM3WldFWdIBswFBVV95cUxNTGtjZkZkRE1LeG03R2RmcVVLbzlROXZKcU1weWtMRDJLYWwyQmoyY0lqR1k3LWZrS3hEUjFuOXBRZUNVRlR6MmJQbjFTSnNTQmNOa0wzMXBoUGVyRkllSGdGT2JIeXZEUTRockhkRE1JcS1ZcDBrbHVUY28wYm54aWh6MWNOQjU1WEQ3MDdmaEVkaWNkbElNc1B2QkpOVS1YaHVaajUyQ2ZZWl8zYXI5OVE1TQ?oc=5) — 12-21 09:30
+   <br>英文原题：Opinion | Letting AI run wild is sowing the seeds of humanity’s destruction
+14. [尽管退休浪潮迫在眉睫，中国仍将提高全民养老金](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdU1zMGRjUzV5bmhoN3h6aEw2cWJxcm15dkNWN1dtdjl3enBXOTh0R25nakhlWk45cnhMdDNHdDR5djBHTFNzQzF5aF9iUG5ZWlpURkVzdlZfbWxvTGc5UXlfdks5TnRYcHh2THdsQW82XzBZWWNqWEcyVldZYzZSUnlPLVJSN3pkVEQwUEdXeTNMNTNmeVJZQjBoVWFVM2dEZjNhLVgtU0poUTE1VGpnS1lXWVA0emlzUjlCU1VaaTJ0bXRVMXhMY1FCLWFqckh2ZHh5N9IB1AFBVV95cUxQbG50NFZFblF1eW5jbXFYc0FwOWRaRWtDQ2NqZ3V4RzRROEZiekVPMlo4Q0RaZ201c0NoS0FCNmllNENfT2hjM3p3RUV3Q0Q0c21VLTlsNTc0cUdKUWRZd29lV1JaeGRHWUR4UHZsR0xoY0RxYy1SZFJsb0RxaDhJLUtZbGRxajZUXy1jcHNvVlpmU2NTRjg5VDlFR0dXZTJDZDF5TF9hcHVtQmQtTHlGXzdLV1FPTkNiXzVMRmtRS1ZxTUpHUEM0OUkwTTJrdlFjS2c2UA?oc=5) — 12-21 09:00
+   <br>英文原题：China to raise pensions for all despite looming retirement wave
+15. [腾讯支持的微医新香港IPO计划或筹集10亿美元：消息人士](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMmN2YjFhaHYtN0tuU1RKRWlmeVE1RGdGVUwwNUNIRDIzZk9Yd0IteGphTmZSRE1iNExXOTJoMjlIM1BSM2lNOUo4ZlFLTDJuMHhGX2FWVnhTMEI1bDYyLWs5Y0lqVXA5WE1md09YYkVnVGk4eUx4ZFBVeDROV1RmX1RHNDg0MDlpcnVHSXhRd05OX0JzTm92R09rQjlFTC1jZVh6NUJ4b0FBNHYtU2l6Tmo4Vnp5bm1zRXNEWWl5ZDM5TndVRmZTdklsRXVoYkV5eXZWZ2hpUTYtTnPSAdsBQVVfeXFMTkgwS25sV3VHb1FFSmV2eU1kX1hDN0tXbkpIcHZGREJaT201OUJKSm5KRWQyaWNnZXJOTEZBZTJqNy1vaXdxMjJzakQtX0c1ekRoWTg5UE9WVi1vR2FCMDlvM0p4R0ZLVWU5LXZIcFhtQjR2NXRuTF9rNnp6WHRZTU5KQXJzdG1XZkNhRkhNY1JHRUlIb1B2V1h5Y3hzdzRVb2IzRmwzX0xkTTdIN0szOTA2WDdtcVhvZE1yMUhuQUEtUllNcVBlVkhHOTYwVDFrT2YxU0pUUEtJazZz?oc=5) — 12-21 08:31
+   <br>英文原题：Tencent-backed WeDoctor’s new Hong Kong IPO plan may raise US$1 billion: sources
 
 ## MarketWatch (MarketWatch)
 
-1. [Micron如何演变成美国最大的财阀之一——在三个图表中](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXJBNXpBUnlzeUd2NXp3TjAzdGNfZW1OZDhzME1SdFZOYkJDMkNFNUdOVkpGM2ZGQjZRRGpHQjRBd2xscmZaYjBLVkVWMUI3eVkzSWtDbjJJeHVKRUVNczl5WGpoX0sySElPWUYxd0hhNGRPZ3phamdGdE1HV3hhMnhHNDVkeFd2bUtTTlNBUW1lSGJKWVFPRmJSb2hoVDJrMjB6MlkxbjVSMzZkVW9YY3JkUTBmLXh3Znc?oc=5) — 12-20 23:01
-   <br>英文原题：How Micron morphed into one of America’s biggest moneymakers — in three charts
-2. [股票能实现我们18年来从未见过的圣诞奇迹吗?](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ0w5em1Hem5CQkVlUVV5RVg4NEZzYUxQUVl5SXdVYWtFanpBekF5RVZKdGYxbnhiNWloWDludWFyVnJSMlRmZ1FCVlRCd2xjRkVOcTJqMmhoWFlvOEdHVlMtelZDSjFkNGdndVA0WFlMVmw1Rk1Gd2ppME9RaGdYM2wzeXpsX2FENm4xRnJFYm5iVWdCTXFHZ3RUVE5fbkotWGdCX216cnRmS0VTN2NEVXl0UGM?oc=5) — 12-20 22:59
-   <br>英文原题：Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?
-3. [- 市场观察](https://news.google.com/rss/articles/CBMiggFBVV95cUxPR185cGdqNl9nOXM2Qk42enlyb3JScl85bnNmaktRSjdaVWVmUXNjQ3JNRk9iQ1ppTDBmZmpMMVpoZXJjNThsVVZmY2VqdlRPeDN1dHhaWWFNcjNwOTJxT0FLc1RoNHNVY0tfUzNnLU5CQUp0UzdBRzA3bFNBWWdDMndn?oc=5) — 12-20 22:20
-   <br>英文原题：- MarketWatch
-4. [- 市场观察](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KUVhtd2lSODR0M0lFQkJPU2xzUUFjc3liVVdWZ1JySm8xNGRoeUdKWk5lWEZya2MtaFVjQ3RzZERqajhTa1ZfbEJBbzFDNmVkUjNMSjJUQU1qNzNmV2V1RG56T2FGUQ?oc=5) — 12-20 22:10
-   <br>英文原题：- MarketWatch
-5. [我 45 岁退休，拥有 500 万美元，没有任何债务。为什么我只能证明花钱购买商务舱旅行是合理的？](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMDc2b1V4VXNKSW1ZNHZ6LUFoajhXcnRFWmdKRVBJZkhTcGQwekhGSVN6bFRaSjZwMS04RE1jZWhycEFSM1h6aS1YdkEybUhQZHZpOWxPeHhfSjJnTW02UER4SGMtR0gwSnhXT3VQNVNIdnlMNjVRVjIzMG1NbE5WUW1yZDRReHdiZHVqNzZfd2JWMFZGNU5FZ3hQRFFUalg3OFdneTZhVXhON2t1dWVBUFVPZXJTZk02VU93eWUtcmIwQ1F3XzVKNDcxY05jT2lQTHg1QWd6aGtuRkd1ZUkxQ0hJZ2dlcjVCRjNrV3Z1VUhEcG1sdVN1ZC12WQ?oc=5) — 12-20 22:00
-   <br>英文原题：I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?
-6. [股票能否像我们18年来所没有看到的那样, 实现一个圣诞奇迹?](https://news.google.com/rss/articles/CBMizwFBVV95cUxPdVU3XzNGeE9jdUdwaGRXV1dWRUpVWVktTk9IMzd3M1VkVkd6Ql9SbVd5XzRoNWZMYjRMRUVfSXdmMFRuQ3gxNVNGV0pKcUJ0N1pSTUdEcWtHcnV4Zi03Zy0wcG5ndjJMTWdBY3R5QU10Unl6cjlRSm52Zjd2VXVZSkRNTnl4Vm9ETm9iQ3RoTlpnSi1sZFpCR1JPS3RiRTZDVWZqYjlrS2cxRkV3YTZaZHFZMkYtM2tIRGhCa0ExdFA1NVhVWHpDWTdqWUVuYXc?oc=5) — 12-20 22:00
-   <br>英文原题：Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?
-7. [‘这让我在晚上清醒起来':无赖的AI特工能清空我的银行账户和生活储蓄吗?](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5) — 12-20 21:30
-   <br>英文原题：‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
-8. [我的兄弟破产了。我父母正以折扣价卖给他价值 85 万美元的房子。我反对是自私吗？](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRmRDZHYzMnA4a1VMSXFWaGpzLTM2aE9ZRi1IVVNFbS13MDluWmlzSE5pTVNzYU50TVlRaXVhRVJhSzd2RW5laDZvOU5qVUNQcEF3WnBrY25yX00weVlCdTFtVnJOanRSdHNfQTZ0ZmJuaktjQW5hb3BfRWhsdExHeGlXblpDczhKalNiQ1JkbTBYSG1LcnhMS1hjWmRySDBCOWx1eEhzck9iQ212Yk9OS0M3S29TampReHBya2J5RV82WVZobFFlQ1BsS0NKcVp0VEJEWVBiazI0UmlqWU84?oc=5) — 12-20 21:00
-   <br>英文原题：My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?
-9. [股市刚从校正区涌出, 这对公牛来说其实是个坏消息。](https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGplNlFQNHY2Z3ZvNWh1ZW9SRE1WSWs5NWZCTkJkNjVlYkRoRVVwdERPdjNIa18tb0x4Z0pxd2FLNVdyRWgwM01McnlWZDMxLVkwc1B5cUM3RHBlRU5EenhaalVrNkZpMG5sUF9SMGpZU0tITjQ4ZmxHSmdfZVdqb1lIbnJ0TWhUVVk3c1R4emw1MHJPMVVFbnpmbnlNMWtYUEtLRGEyWGFYLWRrbWlmbUZJRmF1b2RiQXpUQklrcVhwRzQwQ0ZUNklDUQ?oc=5) — 12-20 21:00
-   <br>英文原题：Stocks just surged out of correction territory — why that’s actually bad news for the bulls
-10. [- 市场观察](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHdwcmFvUW55WVdNamhqVlUxV3B0VE14YlNGTms3OWxNdjJqNXBFTGJBVXFwNWg0WUIwck9TMmloNGJvSjBwV2FYUFlqNHc2ek5VcnhFcHpuX1QzdDFQNUNkWHFmUUxnSnpaYjdKVm5IOUNGekpuYmxweV9LNzNwUU4xNm9MOXZtR1FGV1FYZmZ2VlRER29aR2IyaUE5Ry1ZN2otcVdpRHkxMXJQZkYyRw?oc=5) — 12-20 20:57
-   <br>英文原题：- MarketWatch
-11. [- 市场观察](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcE1HaXJuUk5kZFgxcHZUb2pDTzB6SjVXb2FLVEZWVlp4aDc1cTUtTVdkY3lSd2s1bzNuampva1lYM3NnbzRMaENyTmk0eE1TT3NvMUtKN3p1SnJWZGdtSmc5dTNiZ1BCY2txX0Vqb29weU40bUVmdnIxLVJDbFBDdW1xNlg?oc=5) — 12-20 20:57
-   <br>英文原题：- MarketWatch
-12. [- 市场观察](https://news.google.com/rss/articles/CBMi7wJBVV95cUxOTk0zZThfX3FzT1ZSVG9nb3NrTy1EOVl0TzdleHV3clZhdVBVcEZ1ajN2MHdBT2FlV1R1bnhNQjQ4QzAwM0FCeUFTaFE1a2JTMXY3OXE5NFotODdDOXRpeVBCQTlrRGoxdnZlMmdGb0hwZVZLUDB6eGZFcUl3YUNHaVRjXzlZZC1vWmVYT3VXSEpSdjVIb3BEZ2NoRU5laWlvRGw4ZTJlUkxGMldRYUZlT3hLbjU0bDVybkl2aERyOTIzcHI4V3hPeUs0WFdhekUtS0ttT0Z0WFltR3pvR2pzUVJpVGdyWkVOMkg1d05URVZhU0dJOW5uellRNFRudFRrbmNOWkFKVVBsaGQ1dFdWSU1LOHYwNWh0NWpNUEowa1IwN1gzWU5neGdaYVByUkNjaThtNkJBMzlzWjRUMFhSbGdnYThiNEN6Q3dTUUxlTmpxQXI3YnBhWEl0cGRTbTk2OHh4cnRlVHVqYk5GUE5V?oc=5) — 12-20 19:39
-   <br>英文原题：- MarketWatch
-13. [登录 - 市场观察](https://news.google.com/rss/articles/CBMihwNBVV95cUxOeUhtRG1VZkRLR1MyeDlYdnNZdFhYbDEwbnNqOHM4Y1FFUTVmSEZINXZzMnFMTHJ4a29hbkNjMnNrMFl4eW9VWmhCQU5wUW5MekZpNWhZcG9wUi0yd3kxVVBHejRpdTdhNzVKa1drc1czN0RtVkJhX3Y5aklkRWFGWEpYZlJPM1dnaWRIWnc2c09HYzV0SGM1cEdWcVExMkh4Qnk0d19sX1VTZXN0ZlhXcHZ4cGM0eEVPM0dFRGpQa20xY0hYZ1M5S3BfVkdYSmFDTWFqSm92TkpfRTYxR1JUcjJnS3NHTmR1VkZwU25JLXU3TlJnUUJ5bHJjV1VBSGtwX0poMmFQaGhvQlpMSDdjWjhzRWxRbEZ3UjAtVmdjNEYzTlhyeE80OXFnS256T29weU9XeHF2SG4xaU44emN3bC1EanpMYllENDdkSzM4SVZIM3hRakdFcmVtZGVtR0Z5RGF5UVIxMGJFSHJEdE9xU1VFdFhhQmE4Y29UN2RJV2FyNVRIX1RJ?oc=5) — 12-20 19:26
-   <br>英文原题：Log In - MarketWatch
-14. [登录 - 市场观察](https://news.google.com/rss/articles/CBMixgFBVV95cUxQcW9XMl8tUGNiajlfQU1nLUZETzVTQVhHX2N5ZjFLaUlTUVBrUmpwSG1ucTZ3XzJSb3hsekQ4NTJMUmxsWGdyYnlHT19Fc05zWEMtUE9aQ3NVanhQdnI2SC1VeXhqdElrSjBKOHpXT0dRZXNxdTNqaEZRQVdzVVhib2dvamUwRmM3TnRIWkZSb25jUmlTMnVIdDN6UmdKX3lkQmNIVDFGUk5TZWRUWUZna01jbkdnWWZSaHo2eGFwV3poamRNYlE?oc=5) — 12-20 19:04
-   <br>英文原题：Log In - MarketWatch
-15. [- 市场观察](https://news.google.com/rss/articles/CBMikAFBVV95cUxONXdqUF9rYjYwYzMzNGIyWHh2aHVkZ1ZiZE81MzZiOE9RUnVORDVXSFJ5UVpvNHV5NHFWZVNBcmlDY2ozazNnZUs3TVpoZDlST01zVUZPTTF0VDliNTE4enpDazB0QkJnZ3hfTE5ja052U2tTRFZqVzJCVE9kQWV2VXFTa1pYOEpVLVJEMU1ESnU?oc=5) — 12-20 18:45
-   <br>英文原题：- MarketWatch
+1. [新加坡劳动力市场扩张，但企业对招聘和加薪持谨慎态度](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTFBscWhQZzJ6TDhNdlUxTVVtcm80QWs2cGR5TFFieDlfYVB2M0QwTkt2WXlBQWJGZkh4cnFzd1BteWZxTDZ0Zk5VZXl1em45dGRWbGxKQVg2aC1JaE5tS0RtUC1TcjRqY212T1Y5WURTMWQ4ZWVMWHhINGNTS1RXQWFYc2dCWnhxN2dkNXdUd2l2Smk4OG5lY0J3Ym9aQjJxdVlIU3BlZEFYZkFJRGdPNDFxQU1WWS1MMFdNQmpUaE1VWXc?oc=5) — 12-21 10:31
+   <br>英文原题：Singapore's Labor Market Expands, But Firms Cautious on Hiring, Pay Rise
+2. [四家中国公司寻求通过香港 IPO 筹集至多 2.73 亿美元](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1BnNzZMSC1TQ0lHaGJhdG91cUVXTEZxbXBEOUtiM0J5bE9LUmpoSlBmWkxPdWxJSVJXbTc1Rm8zNnhuaGRwdzRMRHVNVkxzNHdYOUxmQWxVQXgwWVZxRTNVem1GOUVUNGwtSjJ0RmxsWF9ucVREMERZSGtWb3MzR19vbEM4T3k0cXhqd2gxeThSR3Rjek1leGxhcEhnSWI4cXdrZkR0eVZoVTR5VWloYTZtYVBXbUdWRlVoaElJcUg0Zw?oc=5) — 12-21 10:24
+   <br>英文原题：Four Chinese Companies Seek to Raise Up to $273 Mln via Hong Kong IPOs
+3. [公元 37 年 |谷物经典指数微型安全高级图表](https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ2lSZ0dzbGo2ZEZCTFJONTFhT1pYdjFyaFMxSkF1dGFxeF8teWZEbUpIdmpTRG1sSVlsSlJkR0NkUHk2SlNTRGdwTWpBMDZaeW5wV0NzalpNV2tpNGJ4Z29UOThSQlZ2TVpreDVYX1N5d0NNeEJnbWJka0ZOMmxKb2tCMVNOOVl4OUN2aXlQQ09GNkNkaWc?oc=5) — 12-21 07:40
+   <br>英文原题：37AD | Grains Classic Index Micro Security Advanced Charts
+4. [下载37AL数据|工业金属 Ld 指数微观证券价格数据](https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1VBaG5FcmR0ZjEzUC1mekVub2tUMDBjUm5wNF81QUR1b3RXY3ZwUlU5R0lGc0N4eVBfQ2NRUTZzQ0R4anVmTVBMQi1LSlZFbDNHbm8wamY3M1kxUUM3Z2RTNWZvcWI3RFNVcDBPOTJRcm1WbkNIdDZ4ZkpjdjRheU9R?oc=5) — 12-21 04:57
+   <br>英文原题：Download 37AL Data | Industrial Metals Ld Index Micro Security Price Data
+5. [37AL | 37AL工业金属 Ld 指数微型安全高级图表](https://news.google.com/rss/articles/CBMieEFVX3lxTE9UVU5Mdk90MlJ2NlVCZ0dnMUtrRlY2RkJVb0lRRExKM1MtRWMyYllzRS04WTgxQWoyelVsNHF2OXR5eXlkcjg5NHVqVm9SbzVXbFBILVpPdktybHJLZ09XYjR4aC1yMmp6b0Zra0l1QmFTQVgzclplVQ?oc=5) — 12-21 04:56
+   <br>英文原题：37AL | Industrial Metals Ld Index Micro Security Advanced Charts
+6. [37AH控股](https://news.google.com/rss/articles/CBMie0FVX3lxTFBGb0V1YU42VTNLTUt5VTBDb2ZleWxxR1BOQ1pMbFNGOUNvYm0wcG1aUU91TEJ6VTZxTFlMN25jNDBVSG8xMnNaWGdkS3JCSW9odVV1QVlxajBPUmg0RkFDNzdWcnZGbzR1bWloQ0dlRnNKOFNDVkNiaWtkYw?oc=5) — 12-21 04:36
+   <br>英文原题：37AH Holdings
+7. [37AI控股](https://news.google.com/rss/articles/CBMie0FVX3lxTFBVRFJEWlZmcnpRdmlBQUZJaHRvM2J5OEpDWUh4MHdqbEJyUmxhQWgzend3cTRCOWZyS1RSWWFyLU84VjU4NlhYeE5FQ1VwSWRRMGhBNzhlcURVV3BhQkpVaFZYblR1aVJRMGVrNnA0akZoWDNzbDg1R3ZTUQ?oc=5) — 12-21 04:36
+   <br>英文原题：37AI Holdings
+8. [托米·基尔戈的最新作品](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oOGhWdTc4bEE3Rmw2TURTV2RPRENUUTVBN3FJN0d3OWhxMG1jRkRRUUxUSlFGU0hTMC1nblZhYkdRcEk5SlE3OTJlLW9qaU03R0FFTnlVcm5GaUVKU1VfSHBlQ01vMkE?oc=5) — 12-21 04:23
+   <br>英文原题：Latest from Tomi Kilgore
+9. [CNTM.WT | ConnectM Technology Solutions Inc. 重量简介](https://news.google.com/rss/articles/CBMidkFVX3lxTE9LZnJSYzZGN3BycFhHWDVMUFJ2X2dUYkhOQ3JoeVZvazg5eFZDSVZPVllOOTBqSnI0V3JiSjlJUTVzUHpoRWV0b1RhbVRCczVUYUNzNGd2YWU3NFR3VWN6MHhpbEtLUEhrODVCUUpwWUpxakxOSkE?oc=5) — 12-21 04:22
+   <br>英文原题：CNTM.WT | ConnectM Technology Solutions Inc. Wt Profile
+10. [CNTM.WT | ConnectM Technology Solutions Inc. 分析师预测](https://news.google.com/rss/articles/CBMid0FVX3lxTE9MaGVPek9MZkhkd09fTnNyS1ByLXpQOFRXUEEtOWsycVpQOXpXVUMxYTlsbXdmLWtCRHhCVGdkVWI3S2xhbUdGV0tVZG5GZjlWeTY3em9QMUZGenF2TWFNZThjS0NiOFg4ZGQ2ZW9YN0Y1anRQYU1j?oc=5) — 12-21 04:04
+   <br>英文原题：CNTM.WT | ConnectM Technology Solutions Inc. Wt Analyst Estimates
+11. [下载37AC数据|能源经典指数微型证券价格数据](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGV3R0VqeVgweXVYcDJxVTlXLVVTajJLQnVXMDM1Vy1seU5SUmxucW82YVRyN1lTdHRzZVc3NF84ZlNlZHZOWjBCQTJSSWJJOGF1dFBlN29LTy1DdDBRSy16ZzlXUDNtRzg0a0NXdjBmUkV1RVhTQ2lPQTUtTGNFc3Nn?oc=5) — 12-21 03:45
+   <br>英文原题：Download 37AC Data | Energy Classic Index Micro Security Price Data
+12. [37AL控股](https://news.google.com/rss/articles/CBMie0FVX3lxTFBCVFJrVUstV0l2aWNJYmhhU2pKVVFwTS1HeUVHS0NUanpSOVV0aFV6RU1YYVBpdTdvcjgyUlp6TnN5Sl9tSmhnQUtkcHVESXhGbmloQ3lLeHl4S09VSkNkaXk2TDAxaHc3Q1VTSmtqRHVPaXZaVmZjNEdhUQ?oc=5) — 12-21 03:34
+   <br>英文原题：37AL Holdings
+13. [CNTM.WT 股票价格| CNTM.WT ConnectM Technology Solutions Inc. Wt 股票报价（美国：NYSE American）](https://news.google.com/rss/articles/CBMiYEFVX3lxTE93NXV3ODNrbHBCQ1dYYWJPS2pXZVo2eTlGeC1DbV9OWkhLcVlESlV6WkNmUXY3MllEVFpCSG55c0g2Y3pEblBKVzJkR3A3c0xNTHlmYVpDaERtQmNfdVpsZw?oc=5) — 12-21 03:30
+   <br>英文原题：CNTM.WT Stock Price | ConnectM Technology Solutions Inc. Wt Stock Quote (U.S.: NYSE American)
+14. [优科克斯控股](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoMzdFXzBXdkZCWTJ6WW1ya1Y3UDZDYXhKVVl6cnJaUUxsSlFLUW5OMGdQSjkwVENlejNyNlpweUNiV2djZlVOa09IcnVxeFI0dXdzbDQ3ZnhTUGRGT2YzVG1vMXpHblV5?oc=5) — 12-21 03:30
+   <br>英文原题：UCOPX Holdings
+15. [480200 | InterX Co. Ltd 年度现金流量表](https://news.google.com/rss/articles/CBMijwFBVV95cUxPc2RmZ0hWeEw2MF8tRXRvZG9xeUFUTE1NWUlKeDhIVXliT29RSVBuM19wOEVYV3gtV3g5VTBtWXRHbGxzNlpMZG42S3JlSE9udlFTWnRkNm1rY1VYRzdOc3N5MXRTUXNjOXhpcmZlOWU3dEFscGpJLXMtdmpBczg4c0tKZkI2RmFXa0dsRDhWZw?oc=5) — 12-21 03:22
+   <br>英文原题：480200 | InterX Co. Ltd. Annual Cash Flow Statement
 
 ## 雅虎财经 (Yahoo Finance)
 
-1. [AI繁荣背后的160年悖论可能正在打破:日图](https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ0FuV2JEVWJSLUxTQWd5YThQbDBSay12UmpaWnVaRTFZVlp2WlY4R2ZYd0lrVG9jbUNDWjVLVlFYanAxaWx6NmlCRHVONkpNY21mMTN6eHpZYzNvQ2tzc0VzQ3lUaGdMcEhaS21OQk5RblhtR2xJakVwNG9xWWFJRENPbVdueVlyRVNwVHJpRVA3aGh2Z3VYQ25NOHkyMS1fX1A3NWZWdlN3QTRZTHBXT3JwWDdRd0gydjF6V1U1VXRROWFQdURYTlpOZw?oc=5) — 12-20 22:00
-   <br>英文原题：A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day
-2. [为什么等市场崩溃?](https://news.google.com/rss/articles/CBMikgFBVV95cUxPeDlON01DWW5mMEc4MnU4X0s5X3lfblhPano0WW4tX25xN0tHR1gweGJiTjRoTXlxZUJqNklqVkhEUmdwd1JsYmdEY0xrVTU2cXRoZ1ZyRVFOX19ES2ExWHljR0NOY05td3FkSVFPQWxEYk1YU0Z1dDA0M2lXSUxZblhlOERKYTZ5NEJ5TTdlaFViZw?oc=5) — 12-20 20:20
-   <br>英文原题：Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.
-3. [“彻底崩溃”:汤姆·李将集会视为1941年以来从未见过的亏损。 现在买还是等?](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnNoZmRFUDBDT0d6Mm40b0ltcmxDZE9QNHFJSGFqV0NudlhURkhVQzFEcTJPMlNpU2VGdlE1VWpBS09UQ043YkxSSzBhN0tmcTNNcHlGQmI1akJ4dnpTMXY3bVpYdnRoVmhLcXhRRV9RVVEwUkk2TFlUaldoUGYtd01fSlZKaWlHeWs0UGpqRXRvb3FkeFk3VS0xeUktREU?oc=5) — 12-20 20:15
-   <br>英文原题：‘Completely shattered’: Tom Lee sees a rally as stocks near a losing streak not seen since 1941. Buy now or wait?
-4. [中国AI黑客工具助长全球银行袭击激增 - WSJ](https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGNXOVk1X0FIYnhvNjZFNndWSFp5MHA2ekVkd1dHMWhVYTNOc0hXZDZNMWZwRzlraFpHUnVseEZhUFFOOXF5RmdCRzZTUk5HRkR4ajYwOWVlWHVVRDV6bnF6OXQwUFpoYXNDU0o2UWhLOEhrN2VER0wxeDd0TURtLUFtVm5tMHlqLW40WHZHNHd6WjRJdUhrcQ?oc=5) — 12-20 19:31
-   <br>英文原题：Chinese AI hacking tool fuels surge in attacks on global banks - WSJ
-5. [梅塔·蒂特尔·乌奥特](https://news.google.com/rss/articles/CBMiTkFVX3lxTE54ZVotSXZzdkNBbkRxM2g4YkNEdEVSa0ZkdjhGS2Nla0MzVWs0SWNtWFJ1blJTcGV3d3JEQWtweHhmTHFSWWFWMGRSQnh4Zw?oc=5) — 12-20 19:23
+1. [Anthropic 收紧 Claude 培训规则后值得关注的 3 只人工智能基础设施股票](https://news.google.com/rss/articles/CBMinAFBVV95cUxOWUNrelVwc1JnRFFMTzVzei1kYmljbTl2NmpJZlBKd1hhVGRmRUtuUjVvRnRLRzc3d0FJYjFKTF90SXpkckxFWnJ1S21qUUtkRFpUeDRjdWV4Z1FuMG9FcF9ZZTg5Y2JzTm5MZk1IZlpkMFA1XzM4d0NXQVZKMkgtT3VfOE1OTkJNZ0tzMjgtal9LVEd2ekt0cE5ldmI?oc=5) — 12-21 09:08
+   <br>英文原题：3 AI Infrastructure Stocks to Watch After Anthropic Tightens Claude Training Rules
+2. [马斯克表示 SpaceX 的星舰飞行延误是“谨慎的”，并着眼于周一的尝试](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZGxlN3F0bVcweWZjdTVSRDJRS3VsbkVhejJzd25GSURlcnQydGJ5Vm1oelE5TkVnNUQzWXJIUVl3SFYzeDBCc1c2UWItRURyUHhwN04tTklidmJKelZSZVdyODVFZjAxb3dBTkx3UW5VWDk0ZjNCV1E4MkFuMWhWcE1vT1VBNjA1Z0pfczBTeDRwVGd4d0ludHpnQlpFTTE1WGRuV3BlVHl3c1Uydm5iLUo0d0FHX2pnVUFfTFI5Y0FkcE1tTlE?oc=5) — 12-21 07:44
+   <br>英文原题：Musk says SpaceX's Starship flight delay is 'prudent,' eyes Monday attempt
+3. [数百万澳大利亚人敦促检查，因为 1,800 澳元的福利“一夜之间消失” - 雅虎财经澳大利亚](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYkFzMG1CZ2xhem5XakNoZ09qVUdjQVF3X0p6OWE4eDYtaURNdjlSUWxCV1ppS0w4MHVDTG14akRuTzQzNDRnV0hwTjBrQjc1U25UdWhLUXRtOGxCSVgzcXZKQi0xNUlHc3BRblpTTGdlQ3VBb0tWcmY4dVpXVDlkTnB2bFFVMU1MTnJlZDVaR3VabmpnWjlqYjRsdk1fRFBoajl4RzVCZGhkb08zUTFlTkRhUndsMlZiY0pLNWRjRnF3cXRI?oc=5) — 12-21 06:56
+   <br>英文原题：Millions of Aussies urged to check as $1,800 benefit 'vanishes overnight' - Yahoo Finance Australia
+4. [当他去世时，亚利桑那州的冬季别墅和明尼苏达州的夏季别墅可能意味着两起遗嘱认证案件。 72 岁时拥有 140 万美元，信托可以将其维持在 1 美元](https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFVPNjNFV2hwR3NaNWNlbF9aYnE3ZmpUeGRZd0hHSzB3Ykd0NENEWWw3aFg4WDd4SWlzcXZmZF8zTlBxelAwRDJUVU9sVW5oclBheFdTNHI3VTBDNFVERmpZTFlIck1KN1ZKSGZSSnp0TDZaRWJITDN4cUZPLXlzUkJzQnlVdkRxVk1ndUtjLV9mSXVGUm03Zw?oc=5) — 12-21 05:16
+   <br>英文原题：A Winter Home in Arizona and a Summer Home in Minnesota Could Mean Two Probate Cases When He Dies. At 72 With $1.4 Million, a Trust Can Keep It to One
+5. [IREN (IREN) 最新公布的 600 MW 德克萨斯州项目发出了什么信号？](https://news.google.com/rss/articles/CBMinwFBVV95cUxNdlVMbjlxU29venZJdTh0bkVZZWNXQ053bTkxRW5EcURYV3I3ckh5VnNxczZJamFPQWw3bkVqYmIxNkVwZFk0MldZS3ZzamhHNDJHT0p5X3gwdFB0dGNtTGRVWmNiSnppTEhNOGxrZkI1amZIYkpVZG1VTnh1UDFIQktlaXQxMEtBVk5MNlJGdFprV2t3c2xMeElDSVNrY0E?oc=5) — 12-21 05:07
+   <br>英文原题：What Is IREN (IREN) Signaling With Its Newly Revealed 600 MW Texas Project?
+6. [随着参议院通过出口限制，英伟达 (NVDA) 推出人工智能芯片收入共享](https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5) — 12-21 05:07
+   <br>英文原题：Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs
+7. [澳大利亚房地产市场八年来未见转变：“重大决定暂缓” - 雅虎财经](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa1h4bWY5SmRsNDl5NjVLZDIwaW1LbjdZN1dncHFlUjlxSEVkSmxwUWYtOUp2dEZHVDVUVURTV2lXT2g1R0NheURXTzh0aG5RZ1R3c2h6cTN0dm96b3hEbkFVVWpieEpWcE1rR1JEeUFSRERmZGlmQkdHVW9ob2VQQVUyUF9HRGhuVm1xbUN0ZThJMkQ4bmw5czBoR0VEUF9uaU9idzg5UjFPelJNTU9KbUsta0RpUFR1UkJBejcyeFJycEp4blZKOUU2Yk0wSlFF?oc=5) — 12-21 05:03
+   <br>英文原题：Shift in Aussie housing market not seen for eight years: 'Big decisions on hold' - Yahoo Finance Australia
+8. [中东船只袭击加剧，两艘油轮驶离伊拉克](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1dSQ3pQMlpqOUxfUXlmMHhlaVVFdXlFT3FjRkZKVFNmNGVfdG91b0Nic0h6Qll1QnNwNTZud1hBSExDMkNKcE9CUmYydlVLMnpRYWdzOTJnM2lJZEI4bkxDc0F0OVhvUThQN3BUbk9MNGhEclBSVjV3YU1mVm5pQU5pVDM2dTBv?oc=5) — 12-21 04:36
+   <br>英文原题：Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify
+9. [即将举行和最近的 IPO - IPO 日历](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeWJteWliZzJ2RVRiSmtCZVV2Q2Jld3lZOGRvZUthREktZHRkbjJBTTRaWk5JS3pCeTZlaGExTzFsQmxuZUdLUVlNZ0JodXhDTjE4djVRSkZUX05QTGdEYlVyaTBHbFRZSzBCeG1pWHBVRE9RV09ob1lCbl9QY21oR0tubnNfSGk3d3pz?oc=5) — 12-21 04:30
+   <br>英文原题：Upcoming &amp; Recent IPO's - IPOs Calendar
+10. [债券交易员的目光超越假期并期待一月份的测试](https://news.google.com/rss/articles/CBMinwFBVV95cUxPUHNPX1ZBeVFjeUR6MWtIV0NadlJpSUo0MGZvblFtR205bnZuYmx6WlhUb3hJQ3g0NmEzWV9xNXF3bjVMMFVUc0luc1lUOXFQRS1vWFAwbG5reEQxWDUybG5ScHg5d2tkeUdDNncwT19Bbm5WbGpnMV8zUTRZaGEtVU1jTm1XbWcwNGk3RHNJcFZIdnliLXd6QWZrR0t6MFU?oc=5) — 12-21 04:00
+   <br>英文原题：Bond Traders Look Beyond Holidays And Expect Testing January
+11. [2 只太空股自 5 月份以来已损失一半以上。我认为到 2030 年这两者都值得拥有。](https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjZyeXJiYWtUdkxLemwzcW1BSzZyd01ydzdyX0JVRGJSc2REQWkzR1dDdV96UmRiQmp2YnQ3bUx0X3BiV2xYRDFOVjVCaFI3MWNxdzBuSjl1bTYwY1dhaS1SOWx1TllrRGhEVXFGTzFpdXZOR3FDQjlhVmZ6S05WcUFwNUhXS3hveE9MSGNjUGNoSms?oc=5) — 12-21 03:43
+   <br>英文原题：2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.
+12. [埃隆·马斯克与特朗普的前人工智能沙皇一起抨击沃伦·巴菲特的意志。他的妻子和孩子获得了他 $160B 财富的 0.1%](https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXpIWHhVWHRRa0xmcjVHb2ZNdzFqSVp6S0UzbUtnUVNTUjBLeTM5SDRPeEZVR29NaW1EZUZWZ2ExS2JiZ1Z0VFkwSGI4OTh0YlhGamFvTVNPanVaSFg1Y0tmRjVBWlB0RmpwQ0N5cHd1SnNJT0FRWThfNlNMUmZtcENwT2hLN25MdVRiVlppTjV2R1dWV0ZYYw?oc=5) — 12-21 03:15
+   <br>英文原题：Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches
+13. [梅塔·蒂特尔·乌奥特](https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Y05vbG9TX1JFRFFUaWhVZndiR1lfQXhXazlKcW1semw1WXBHcUlHdWgwZ1I0VHBaV1NKWnc2Q0NPNWlLa1ZLUmtXcUNFQQ?oc=5) — 12-21 02:26
    <br>英文原题：META_TITLE_QUOTE
-6. [1月1日,"雪鸟们把房子北上,买下佛罗里达康多"(Florida Condo)获得休息时间。 佛罗里达州现在以每年5 % 的速率封顶了康多的应纳税价值。](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMVRNTzJLdE5UejhQRkNVSmJGMUYzbENNREtpZm1aUWlJUmtwdFpxalhPTUsxNUUxNTdfWDk4a2tFUExFTU1WMTJXcXhJTHlIVV9hZ0RSVENUMWZOWDdDZ1BibDhKVWk3WFA3QjBKanpndzJ0N1pQR2otRFBpaFJ6NXVWdG12Y1lQVGVWRi1FZWJ4dWdmT1FFZFZ2SQ?oc=5) — 12-20 19:07
-   <br>英文原题：Snowbirds Who Kept the House Up North and Bought a Florida Condo Get a Break on January 1. Florida Now Caps How Fast the Condo’s Taxable Value Can Rise at 5% a Year, Down From 10%
-7. [梅塔·蒂特尔·乌奥特](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UYUE2dnV1bER6MmdkVkZmYlpFRGdjYlRoT3FucVRzczhKZHdCWjMtci1nWDRqVnA2dzFzSzdSNG1LS2o5WXpKcG83SHhyZw?oc=5) — 12-20 19:03
-   <br>英文原题：META_TITLE_QUOTE
-8. [出口管制是AI最热门的新问题:本周该看什么?](https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGZlQ2ZvTmwyMmZZamtFUG9BWEYwa3JpRVFKZVpTdHJRUUg3VDk1RHFJNGtvMkE3YTR6OExuNl9yanJhUUU2Ni1uckFjQVRUVllkNTZjUEtDN0lsaHdCQmg5VmxWWEUzX0R4YWJVOWpmODkxV3BPRUtrOXhHdmZWc3lVLXVmRFJXUTRGVzZEVnBYWFBra0dsQmFGWmhWSklqcTlqTTVwYWRZd0kwTk5KZ1k3ajhIcHNyMmw2NlFGU2hmbll6WEpr?oc=5) — 12-20 19:00
-   <br>英文原题：Export controls are the new hottest issue in AI: What to watch this week
-9. [这五大退休开支可以比预期的更快地从你的巢卵中燃烧出来,](https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3pCTzZUU0NPSFh1YnBybFN6SU9KTmw3bk02a0Nkdm5pSDFmSW5VSzl0RGdQWldMSkctZFF4MHAwTmwzNWxBMmN2MWhlODVRVzlLa0lZWWRwZl8tWU1oMl9aS01aVWM2YWppbi1rbzQxXzR1Q21OS3A2UzhLcDNfVmFhV0xFWUoxUHNDVHNOSDRwSW1J?oc=5) — 12-20 19:00
-   <br>英文原题：These 5 major retirement expenses can burn through your nest egg faster than you’d expect — will you be prepared?
-10. [Berkshire Hathaway Owns Alphabet. 这就是为什么沃伦·巴菲特的继承人可以买更多。](https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjBwRFFEQzlTQ2t2bkdZZUxxNmwtS3JRR2IybHRqbU5xUHRCYWVxM2NSSmQwek5YZkhRajgyQ2xsTW1hUGtlbHpMR3NFQVM4bFdUeHMzT0NpdGdGci1ZN1ZISTlnVVM4eDJmNTNIaTZDbFhpTTNfSlYydmtiVEcyeGF4MWsxWUU1bUVHaVJjeVNtejhHZUdfZnJjUFB6VlprTWV1ZkpR?oc=5) — 12-20 18:48
-   <br>英文原题：Berkshire Hathaway Owns Alphabet. Here's Why Warren Buffett's Successor Might Buy More.
-11. [投资者必须停止追逐 下一个热门股票 在2027年](https://news.google.com/rss/articles/CBMitAFBVV95cUxNRThRYzhVT291dG1YYkFZdHdvTlZJc2lzb294NUVaUl9wYmc0VHVfb29MUzE2ZHYzbDVieXZaV3h4dU1MN2FsMkFjaXhYQVJRNEVWdGlxbzB6eHdFN2Y5cGotSERiNkU2X3dybFlrOVhoYnRELXF4SVpEb2wwc09admxaOEVGZGlCR0I5Y1k0NG1uZERrTmNBazJkbDlnX0VxbzJwdjdJMU5YMktrZDhkRHlQTTc?oc=5) — 12-20 18:30
-   <br>英文原题：Investors need to stop chasing the next hot stock in 2027
-12. [有500美元吗 2027年用1个加密货币买手掌拳](https://news.google.com/rss/articles/CBMimAFBVV95cUxONGZEZy0wNk40eW9pLTNrZjVWTERQYmhYa2tNcGlOdi16X2tVTG9VM2dnQkNSOE0yUlk0WDQzRzVDeTlKQ1YtamRtZDZ4T0hNVXBqR3ZIOEF2U0dqZlJMV2JfdmNQZjN5VUpUNEhmSDV0OVg2T3VmU21UT0pKTnZiZl91RERtVzZ2ZjN1M1E4NlllYi1ONXZncg?oc=5) — 12-20 18:20
-   <br>英文原题：Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.
-13. [DVY Jan 2027 162.830呼叫(DVY270115C00162830) 季节性回归图 - 雅虎财经 澳大利亚](https://news.google.com/rss/articles/CBMidEFVX3lxTE14VFZONEp4Sm9kYThnNU1EU1p3ZEFwV1NYZlR3ZG80cEJfVFZ1aVVxR1pHTE5IckU1a2RHOEJrTlBkWnY4ODY5VllwZU04c2pmWWdJNmpSWHd5QlRkbXZSQXUyanFzck5BQXRMZWhEWnktbnhT?oc=5) — 12-20 18:17
-   <br>英文原题：DVY Jan 2027 162.830 call (DVY270115C00162830) Seasonal returns chart - Yahoo Finance Australia
-14. [如果股票市场崩溃,沃伦·巴菲特说这是最聪明的移动投资者可以做的](https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUFTdEloeHoyZE1oTUJ4VUpfaUh3ME5zZUxfZ1lLREJ4M1MxaF9YSFFoS0lPaUdHZGdJYUI1bkkyLWFMXzRXb0s1VncwVEh1TVZLQklPdWRMOWJnSmpjaWNHcWpGV1RiRHZMeUF3cEZIc29yQ3ZicDltT0ZKeWJ3RDRibVFvOFBGdGhUamhqVi1tbEQ2WTlzYUlVc2tUaHFTVVE?oc=5) — 12-20 18:05
-   <br>英文原题：If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make
-15. [EWZ Jul 2027 34.830 pet (EWZ270716P00034830) 季回图 - 雅虎财经 澳大利亚.](https://news.google.com/rss/articles/CBMidEFVX3lxTE1FNEJhV0JZVXg0ZzZrRElaSDMzWHNHZkhKYXJTNmxlWF9XbjNtenZHUE14VVMtbkVHR2d3WXZ1VTZEZEhfZ1A4UEYybFBLdXIxaDhzYndQRnJQc0pOLUZSYmlpNzg1aHpNTU8tZXZOcVZlcWtN?oc=5) — 12-20 17:45
-   <br>英文原题：EWZ Jul 2027 34.830 put (EWZ270716P00034830) Seasonal returns chart - Yahoo Finance Australia
+14. [卢特尼克因 Nvidia 芯片面临新的共和党批评](https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDhaUzNBRGlubnpTU29EZ1JKMWFIUlJWNHZkcEZHQVBLUExkZ1hpU2xaS2J5SUJERll6Xzk1M1FCSGVHR0JPUjFmZlJDRTFQSDdmYjJTSG50ZnV4dGdYWkJLYS1iSm5hMVlPVW1NZm4wbl9CQkt3TFBhelpaWnZjak1KMkxpTDRiZFJqTWVRbHJhaXB1RDByclNtRkYtTEJ4eEJB?oc=5) — 12-21 02:24
+   <br>英文原题：Lutnick Faces Fresh Republican Criticism Over Nvidia Chips
+15. [英伟达 (Nvidia) 与超微计算机 (Super Micro Computer)：哪只遭受重创的人工智能 (AI) 股票更值得买入？](https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1sY0lHaEtGN2ZIaGVNbkloQ1UtdUJBY0NCUy1aS0lIYml1cnpDeHJPRWRBbDI1UTZsM2Z3eVJqc3RpMkNCOHBVLXhQeTNyWlhrUURnQlhhRUJ1QTFwbjcxZmVMOWt4enRMaG9iTEdYWTdpZW1Sc0E1SDFSeGlHVXQ3cGdFTUd3WTFweGY0XzVacXRNNkVNSG9Bdw?oc=5) — 12-21 01:50
+   <br>英文原题：Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?
