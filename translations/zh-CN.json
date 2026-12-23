@@ -15798,6 +15798,536 @@
       "original": "Are Trump Accounts worth it? Experts weigh in on pros, cons, and pitfalls.",
       "translated": "特朗普账户值得吗?",
       "provider": "Argos OPUS-MT"
+    },
+    "be8538c33cdbfe5df31d712ee90578dcb88fae8e2efeb981dcbcd662917735fc": {
+      "original": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+      "translated": "克林特·伊斯特伍德,著名硬汉演员和奥斯卡奖得主 96岁去世",
+      "provider": "Argos OPUS-MT"
+    },
+    "25c342fdcdac98a903d93dc263bdc5cad9ccded62414440511b7aa765cd7918b": {
+      "original": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+      "translated": "EXCLUSIVE:由于Nvidia动摇,英特尔赢得了中国AI芯片的主要承诺",
+      "provider": "Argos OPUS-MT"
+    },
+    "c2f29e4e691c68ca8c45d0748f8310ad8cfbb512f27ddc370ba0396b579cc9d3": {
+      "original": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
+      "translated": "川普支持以色列对抗哈马斯,",
+      "provider": "Argos OPUS-MT"
+    },
+    "a94a39e3778ba17074a8a24f3df9f78acf3c40b5571c5df47e0d1556bb8d5638": {
+      "original": "Oil prices fall slightly after Trump says no Iran attack plan",
+      "translated": "特朗普说伊朗没有攻击计划之后,油价略有下跌。",
+      "provider": "Argos OPUS-MT"
+    },
+    "238652455efcbd7a50f8fc710cb968967ab6c216de54b6b6ae1f533c2aebbc09": {
+      "original": "Brazil to grant approval for ​US ambassador, US to restore Brazilian diplomat's visa",
+      "translated": "巴西批准美国大使,美国恢复巴西外交官签证",
+      "provider": "Argos OPUS-MT"
+    },
+    "0eb9656bcc9488ae426190c8b0425527e679c9d59eaa8c126bc70ecedf06a35d": {
+      "original": "Clint Eastwood has died, aged 96, New York Times reports",
+      "translated": "克林特·伊斯特伍德去世 96岁 纽约时报报道",
+      "provider": "Argos OPUS-MT"
+    },
+    "5dd8f666d83b39072cb025fb849e09fcee9a712307ce776c214e611a0ec93d35": {
+      "original": "Five facts about the American Red Cross headquarters building in Washington",
+      "translated": "关于华盛顿美国红十字会总部大楼的五个事实",
+      "provider": "Argos OPUS-MT"
+    },
+    "bc7eb176f534b7554fad2ddb4658be86d9d17c330e05bfa96bc63e3bc8d8ba6d": {
+      "original": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+      "translated": "特朗普宣布将华盛顿的红十字会总部出售给他的总统图书馆基金会",
+      "provider": "Argos OPUS-MT"
+    },
+    "ac0e09c29929fe49628eb9d200923f6ad97a573093b1692fa94fcb3b449b13a8": {
+      "original": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+      "translated": "伊朗说,在伊拉克杀死伊朗人的攻击不会得到回应。",
+      "provider": "Argos OPUS-MT"
+    },
+    "3685e842ae5644d282e9b9bfbffa01ef2d7408e75eb52249111cc6078bb2ef3e": {
+      "original": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "translated": "特朗普说,\"我们会看到\" 当被问到他是否会签署AI芯片出口管制法案时",
+      "provider": "Argos OPUS-MT"
+    },
+    "5da13b03ebb816236fbdb8c3277c4193d04ea8fc1870527e8eaa358dbb5ad487": {
+      "original": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "translated": "新的美国芯片法案可能扩大 技术战争的痛苦给供应商,盟友。",
+      "provider": "Argos OPUS-MT"
+    },
+    "63f6714ad6470479174ce5522d7c690a2e40e232f08fc8e620b47b0d7e660bcb": {
+      "original": "SpaceX's Starship lands in Texas, completing first full recovery of an orbital rocket",
+      "translated": "SpaceX的星舰登陆德克萨斯州 完成轨道火箭首次完全回收",
+      "provider": "Argos OPUS-MT"
+    },
+    "7a3e62ac9b65541f2cae66027d44a0ffd4ce4906f8bb19824dd0f108c0061c8a": {
+      "original": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
+      "translated": "IMF警告乌克兰债务,",
+      "provider": "Argos OPUS-MT"
+    },
+    "c048e3049ea5f2e74b2114c42a33e94a34e58536304780b808f05f54e277ecae": {
+      "original": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+      "translated": "亚洲股票设定为美国芯片卷轴:市场包装",
+      "provider": "Argos OPUS-MT"
+    },
+    "9bb24b70591ae51483cdc1fd97bf3c6ccf487ab804cd3d3e5cdd86feb897e58c": {
+      "original": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "translated": "Gold Holds 3天抛锚作为更高的石油粉丝通胀风险",
+      "provider": "Argos OPUS-MT"
+    },
+    "f8497f884bb7bb22834cb6c6ac2b39c838c100c96ca0cecf00896a56df284f8c": {
+      "original": "New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back",
+      "translated": "新美国芯片幕后贸易休战 达林中国击退",
+      "provider": "Argos OPUS-MT"
+    },
+    "a52f9e41d03df45b45088d4fdafa5df2c722d2ce2b2442435e24d3cf336693b8": {
+      "original": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies",
+      "translated": "石油持有量作为船只攻击中挑取的石油",
+      "provider": "Argos OPUS-MT"
+    },
+    "52371f6ae2d7f02607b790b716c6c840aaca8b017e3a1b10042ca94da183c8b4": {
+      "original": "Clint Eastwood, Actor and Oscar-Winning Director, Dies at 96",
+      "translated": "克林特·伊斯特伍德,演员和奥斯卡-维宁导演,死亡96分",
+      "provider": "Argos OPUS-MT"
+    },
+    "7b8c61cf3eb12ffcc1e6077effe046439dc3279fb00a2bde233e159ff8d11f94": {
+      "original": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
+      "translated": "乒乓球贸易世界第1号准证市场中的井<unk>",
+      "provider": "Argos OPUS-MT"
+    },
+    "36a3e71b668d349d2ba4018ab7b4e1b3e10094b062626281be3ceea1ea7646c6": {
+      "original": "Trump Plans to Use Red Cross Site for White House Offices",
+      "translated": "特朗普计划为白宫办公室使用红十字遗址",
+      "provider": "Argos OPUS-MT"
+    },
+    "75e9190ab7c87f76f1daf35db8f36576d8e06c6b9f3ec37aef6c4b41b2113e80": {
+      "original": "Trump Says He’ll Discuss Military Aid With Israel’s Eisenkot",
+      "translated": "特朗普说,他会与以色列的Eisenkot讨论军事援助",
+      "provider": "Argos OPUS-MT"
+    },
+    "964583f3f91756cba499f83a9c3cf5c0bad69a3caca6d2bfd63ed8e1728a9523": {
+      "original": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
+      "translated": "Trump Cornered Over Chip Curbs that risk blowback by Xi, Allies 互联网档案馆的存檔,存档日期2013-12-22., 互联网电影数据库(IMDb)上\"Chip Curps\"的资料(英文)",
+      "provider": "Argos OPUS-MT"
+    },
+    "7e5318968468b88a0dbb8dd236aec10ff063aea7632f98aa1def6a0afda4752b": {
+      "original": "Hollywood Box Office Tops $10 Billion for First Time Since 2019",
+      "translated": "好莱坞拳击办公室自2019年起首次出场10亿元",
+      "provider": "Argos OPUS-MT"
+    },
+    "fe14a70c307c5ce947b62c373faa174bd67027174807c1965b37d35c12de750f": {
+      "original": "Thailand’s Gen Z Led a Protest Wave. Then the Streets Went Quiet",
+      "translated": "泰国的Gen Z领导了一场抗议浪潮。",
+      "provider": "Argos OPUS-MT"
+    },
+    "37503894f5b035886d8fb5ec9a8f20dd55d47d7b0c8afa6569e425a7db2148dd": {
+      "original": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "translated": "最大的美国网格监视犬呼叫停止到数据中心",
+      "provider": "Argos OPUS-MT"
+    },
+    "4ae759024768cb3ff290d33cf23e4dec7e4c29700473c49a4fccf89cbc530b04": {
+      "original": "NYC’s Delivery-Driver Deactivation Law Put on Hold by Judge",
+      "translated": "由法官搁置的《纽约市交货司机停用法》",
+      "provider": "Argos OPUS-MT"
+    },
+    "955a248779bb9c2dc14f44f2b0f648f158329c0facef2356cb87303dd54c730e": {
+      "original": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+      "translated": "向新加坡的客户收取基金工人养恤金费",
+      "provider": "Argos OPUS-MT"
+    },
+    "cc241ce108a60a68763af5a992d83074b101b5dcd80b01cbf1f25b0b7773c47f": {
+      "original": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+      "translated": "1,250亿美元斯卡伯勒项目产生的第一批LNG",
+      "provider": "Argos OPUS-MT"
+    },
+    "8f148dc6d8426978d055a031b0e70fb6f8335de383d66fb92dadd9ad65948d3b": {
+      "original": "Nathan Fielder and the Rise of a New Kind of Sex Symbol",
+      "translated": "内森·菲尔德(Nathan Fielder)和新的性象征的崛起",
+      "provider": "Argos OPUS-MT"
+    },
+    "1113ab340bcb57f2d1f2599a458a73d8f46bb0d5352b1f82ea7a8b7bf28e0244": {
+      "original": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+      "translated": "克林特·伊斯特伍德,好莱坞巨人 安静的硬汉,96岁就死了",
+      "provider": "Argos OPUS-MT"
+    },
+    "c61d05be4e99ca15567b9891a951e544ccf4bd56896ee365ebb54efbf0a3bd89": {
+      "original": "What’s Next for the Epstein Files After Congress Overrides Trump’s Veto",
+      "translated": "国会推翻特朗普的维托之后,爱泼斯坦档案的下一步是什么?",
+      "provider": "Argos OPUS-MT"
+    },
+    "48f5d45397acb598451e7b9c08a70d074dd9a39888a2b3081055aa76dd951cba": {
+      "original": "Exclusive | Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
+      "translated": "独家商业公司对列入黑名单的数十家公司,包括巨型高速公司持低调态度",
+      "provider": "Argos OPUS-MT"
+    },
+    "c1bd79585570f4651a28308e302e264dd6dcc6fb75537219c0d58159c89fdf2c": {
+      "original": "The AI Spending Spree Is Biting Back",
+      "translated": "艾尔·斯普雷正在回咬",
+      "provider": "Argos OPUS-MT"
+    },
+    "3bc4c69c8bef58f8d7e2348212701208d04a23f8b1a48b86a73b5976c3077720": {
+      "original": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+      "translated": "WSJ美元指数本周上升0.69%,达到100.65.",
+      "provider": "Argos OPUS-MT"
+    },
+    "60a4bda4ff1e1e28fea66ef7d57fcf8f6499457911481afb3989bf93197fe247": {
+      "original": "Stock Volatility Forces a Rethink on Retirement Portfolios",
+      "translated": "股票波动力对退休组合的反思",
+      "provider": "Argos OPUS-MT"
+    },
+    "08d1b131da92cc8176c986a9b4e710c898919e808183c130cd3ee461aae9d9d7": {
+      "original": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims",
+      "translated": "BP、Flush 与战乱利润、资金、最后深水地平线索赔",
+      "provider": "Argos OPUS-MT"
+    },
+    "a22d6dd4ddd97d41023e5e5c87da7539620ab799e9c9ac330a345381ac127864": {
+      "original": "Gold Ticks Higher as Key U.S. Data Loom",
+      "translated": "Gold Ticks 作为美国关键数据库更高",
+      "provider": "Argos OPUS-MT"
+    },
+    "4ac63897b80dd68ab07e52adbf5390f23372490a95fac15fa5b6164d5e734a20": {
+      "original": "The Case For Moving Your Best Finance Employee Into a New Role",
+      "translated": "将你的最佳财务雇员引入新角色的个案",
+      "provider": "Argos OPUS-MT"
+    },
+    "aa613fe5bffbd0aa3b46b0780461d578136ea257f6299550580c27ac8a4bc991": {
+      "original": "CSC Collective Holdings (CSC) Financials - The Wall Street Journal",
+      "translated": "CSC 集体控股(CSC) 财务 - 华尔街日报",
+      "provider": "Argos OPUS-MT"
+    },
+    "d06bc03e72df844ba8a5ebf399ca5a3b2b36e577e79d94d87dd162775f761b31": {
+      "original": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+      "translated": "发现中国境内被禁的Nvidia芯片的意外侦探",
+      "provider": "Argos OPUS-MT"
+    },
+    "7e7536a95dcfb769ac5b4d76bf4b3752745e3ac5235fb2decdf4443367b74765": {
+      "original": "Television",
+      "translated": "电视",
+      "provider": "Argos OPUS-MT"
+    },
+    "d46f3fc821aa2ee3da39d534ca255a441bb7a678f5ae7b9975c39a07ed88df97": {
+      "original": "Clint Eastwood, actor and director, 1930-2026",
+      "translated": "克林特·伊斯特伍德(Clint Eastwood,1930年-2026年),演员和导演.",
+      "provider": "Argos OPUS-MT"
+    },
+    "4c15a37c62882f8e44b88373ad5a43951fc8fe45b68dc6f730995fef36e9e8fd": {
+      "original": "Issuance of Shares Under 2026 Employee Bonus Share Plan – Company Announcement",
+      "translated": "2026年雇员增益股份计划 -- -- 公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "fd4c405926a423303939259bec6c2a60ba91b329bee9f5e4e9ae81b9ef5f9060": {
+      "original": "Largest US grid operator fails to secure full power supply it targeted",
+      "translated": "最大的美国电网运营商未能确保它所针对的全部电力供应",
+      "provider": "Argos OPUS-MT"
+    },
+    "0075f456a872a3493bcdd2c48c629b94e654ad27d7662daf7e78ce2920b48841": {
+      "original": "PwC international executives rush to limit damage from Japan accounting fraud",
+      "translated": "PwC国际高管急于限制日本会计欺诈造成的损害",
+      "provider": "Argos OPUS-MT"
+    },
+    "ea1688f42252189b66d6646136c6438c1fd5f52e654c44c72d961040b1e007bf": {
+      "original": "Woodside Energy's Scarborough Achieves First Cargo – Company Announcement",
+      "translated": "Woodside Energy的Scarborough 实现第一货物-公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "06e4e535dafe53bb38abc30118f91ef031c68c80b00734a1edc46f2f39bf75e6": {
+      "original": "Japan is exposed by its cyber-risk vulnerability",
+      "translated": "日本因网络风险的脆弱性而暴露",
+      "provider": "Argos OPUS-MT"
+    },
+    "336095dddfa2747c888a0abdc5651cd4396ec97905928dc73a682badda10fb89": {
+      "original": "FT Crossword: Number 18,566",
+      "translated": "FT 交叉词:18,566号",
+      "provider": "Argos OPUS-MT"
+    },
+    "77a1f51f59a28a9ae680fdf62331228ca27f78360c1c5732cdee666a73f892a8": {
+      "original": "Hong Kong’s Jimmy Lai hospitalised",
+      "translated": "香港的Jimmy Lai住院治疗",
+      "provider": "Argos OPUS-MT"
+    },
+    "697df302758569db72f56ddb6be850731c2eb47ca7093e88b7b94415c56ad670": {
+      "original": "Diego Maradona medical team sentenced to prison for role in footballer’s death",
+      "translated": "迭戈·马拉多纳医疗队因在足球运动员死亡中扮演的角色被判入狱.",
+      "provider": "Argos OPUS-MT"
+    },
+    "4750e003022a5740082659562b2bdc8eadeccbf82103b70b598bc613ba5bf009": {
+      "original": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "translated": "Anthropic的内部控制不足以检测 ' rogue ' AI毒剂,研究发现",
+      "provider": "Argos OPUS-MT"
+    },
+    "49aa46f06a40d42d66bbf7c448cd476c9e220ea8d91b0fa849e50ef03c8afa9b": {
+      "original": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
+      "translated": "民主党人发誓要阻止特朗普政府削减红十字总部的售价",
+      "provider": "Argos OPUS-MT"
+    },
+    "8b177e149d464ed400c902a017c6c4851c625c2b8ce98f467ba6eab72234bcff": {
+      "original": "The good, the bad and the ugly in 2026",
+      "translated": "2026年的好坏丑恶",
+      "provider": "Argos OPUS-MT"
+    },
+    "72dc3c19d62a6a33cf4c2b30c9bfd04d0b65b1b824cb70eea626b40e974cc1c8": {
+      "original": "A year of economic progress and pitfalls",
+      "translated": "一年的经济进步和陷阱",
+      "provider": "Argos OPUS-MT"
+    },
+    "5952bcf5f7f16a39e24a80ea559af0747aaf6393ff51f7909537d65bf5d8d428": {
+      "original": "RBC Wealth Management sees an AI adoption cycle in 2027",
+      "translated": "RBC 财富管理 2027年AI 领养周期",
+      "provider": "Argos OPUS-MT"
+    },
+    "70a5420b986f6eb9b1ca1a93f94f4976b77c07b9514af6b69c6cd5a1f66d51a9": {
+      "original": "Trump says 'no immediate plan' for new military action against Iran",
+      "translated": "特朗普表示\"没有立即计划\"对伊朗采取新的军事行动.",
+      "provider": "Argos OPUS-MT"
+    },
+    "aca219f2ac8494d8f5bc84a58ee0a6faa8995556a877cd8f78d15e96f1883959": {
+      "original": "Fast Money: Post Market News, First and Final Trades, Stocks to Watch",
+      "translated": "快钱:邮政市场新闻,第一和最后交易,股票看",
+      "provider": "Argos OPUS-MT"
+    },
+    "87ecd62804fdb525f83b200e7007730a5d477e68c834f9b34d650cff406b5fd2": {
+      "original": "Higher rates won't slow AI boom, Fed is using 'the wrong tool': Fitz-Gerald Group",
+      "translated": "高利率不会减缓AI繁荣,美联储使用\"错误工具\":菲茨-杰拉尔德集团",
+      "provider": "Argos OPUS-MT"
+    },
+    "74ac524389c9e869c69122ffd14c8b320c760c9d45a46337b7fef98c4ce33813": {
+      "original": "Jim Cramer talks stocks that could benefit from the new chip export bill",
+      "translated": "Jim Cramer谈股票 可以从新的芯片出口单中受益",
+      "provider": "Argos OPUS-MT"
+    },
+    "9a76f27969cb3bcd76aa91e397f69fbe325c523ed5b3f5404a9daf8fa6eacf9b": {
+      "original": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "translated": "Jim Cramer说这5种股票会给你的孩子 带来巨大的圣诞礼物",
+      "provider": "Argos OPUS-MT"
+    },
+    "360c21de30ce9145cd97d8fb4e4547f9d4e0abff4532d0e586f08d7ea66efd46": {
+      "original": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "translated": "为什么富有的亚洲买家 在瑞士阿尔卑斯山的房屋上花费了数百万美元",
+      "provider": "Argos OPUS-MT"
+    },
+    "e2e7a1025a94accb952481528c77d6b322723495a28e7e090962a45e4f8a4bce": {
+      "original": "Watch Morgan Brennan’s full interview with Astranis CEO John Gedmark",
+      "translated": "观看摩根·布伦南与Astranis首席执行官John Gedmark的完整访谈",
+      "provider": "Argos OPUS-MT"
+    },
+    "a74a6b55a5f3b1949b016be489c1bc363ced7f9ce89bb524ee2c25137f1258dd": {
+      "original": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "translated": "Bitcoin在Anthropic研究后集会,",
+      "provider": "Argos OPUS-MT"
+    },
+    "6288e126ff8096652ac8c6aba556039717584f3a2b2eb20231b067f207dd7d97": {
+      "original": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "translated": "Jim Cramer确定5个股票市场 \" 禁飞区 \" ,供投资者避免",
+      "provider": "Argos OPUS-MT"
+    },
+    "2ef634c5c94c4382e204906b704e0b153ad9ba8b06b3e3b28b63f098deb0523f": {
+      "original": "Chip export is 'right move but wrong time,' says David Riedel",
+      "translated": "David Riedel说,芯片导出是“正确的动作,但错误的时间”",
+      "provider": "Argos OPUS-MT"
+    },
+    "81bcc2ca720fe2794cbd94081c8c7d88739f75d298766070f72a09b5b4144d52": {
+      "original": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "translated": "特朗普对是否签署AI芯片出口管制法案持开放态度。",
+      "provider": "Argos OPUS-MT"
+    },
+    "3f55163f1118cd9677a8e08ca121fbf517abea4596c9979817997b204e223d04": {
+      "original": "Fairlead's Katie Stockton shares the technical read on semiconductor charts",
+      "translated": "Fairlead的凯蒂·斯托克顿分享半导体图的技术读数",
+      "provider": "Argos OPUS-MT"
+    },
+    "c77033a104ba7f10b874c81e1e6c4ef1b3ef7fe4158c045df2ce8160e7669467": {
+      "original": "Media and biotech are top AI-adjacent plays, says ASA's Ralph Davidson",
+      "translated": "媒体和生物技术是AI的顶尖配乐, 说ASA的拉尔夫·戴维森",
+      "provider": "Argos OPUS-MT"
+    },
+    "425755443820dd9d335ce71c2ad527388cc922a00f1000edd158850fae64942c": {
+      "original": "Diver brings festive twist to feeding fish in Taipei department store aquarium",
+      "translated": "台北百货公司水族馆的鱼食 带来节日的曲折",
+      "provider": "Argos OPUS-MT"
+    },
+    "3acfb0c69e24aff37af79fb0087c06b4cf574b881facf0e2f214f202a421e6bf": {
+      "original": "China’s modernising army makes running repairs on damaged drone with 3D printers",
+      "translated": "中国现代化军队用3D打印机对受损的无人机进行维修",
+      "provider": "Argos OPUS-MT"
+    },
+    "3dab59e02b5cd4a4c5c0611700366eb05da9bf6e4d3dff417ddae10c377162b3": {
+      "original": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China",
+      "translated": "特工们掌舵:Robinhood的AI交易飞跃与中国形成对比",
+      "provider": "Argos OPUS-MT"
+    },
+    "d05fb1a6a58b25f0b62f3d4051523a08023ca60a949229f81a4b6bd81a4d2c3a": {
+      "original": "Bank of East Asia’s ‘Your Home for Wealth’ value proposition ensures clients’ long-term success",
+      "translated": "东亚银行的 \" 您的财富家园 \" 价值主张确保客户的长期成功",
+      "provider": "Argos OPUS-MT"
+    },
+    "2c64612cf61038312273dcd06b8e5708e8bf2a810e4eead988a481e247d7616f": {
+      "original": "Killers of Russian siblings and Thai family sentenced to death in Pattaya",
+      "translated": "在帕塔亚杀害俄罗斯兄弟姐妹和泰国家庭的人被判处死刑",
+      "provider": "Argos OPUS-MT"
+    },
+    "0f5435d21afdf6a1b687ec4c87c0d641160589ad033dcc0b2430acf344f65e48": {
+      "original": "How Hong Kong can ensure its anti-smoking images spark change",
+      "translated": "香港如何确保反吸烟的影像能闪现变化?",
+      "provider": "Argos OPUS-MT"
+    },
+    "032a6c71fc61ef9f690bc1734ff43f0b6cc37ea4fa988c51af6316db4c3e0a2e": {
+      "original": "Peng Liyuan’s year in spotlight: fashion soft power, pitch-perfect diplomacy",
+      "translated": "彭丽媛\"聚光灯之年:时尚软实力,投球完美外交\".",
+      "provider": "Argos OPUS-MT"
+    },
+    "69090d6d191c62e65b1a7e037348d1d812538c484ffff28718dbc605ef249311": {
+      "original": "Exclusive | Hong Kong club hit by merger row halts new perpetual memberships, fixes resale fee",
+      "translated": "独家香港俱乐部遭兼并连锁店冲击 终止新会员资格 固定转售费",
+      "provider": "Argos OPUS-MT"
+    },
+    "5ee739f40cd548ee19852bf9eb43e8b61f66c295b621628664e15f5c525a4af1": {
+      "original": "Celebrating Christmas in Hong Kong? Where to catch festive lights, shop and dine",
+      "translated": "在香港庆祝圣诞节?",
+      "provider": "Argos OPUS-MT"
+    },
+    "fae043ec7f8b65691c913208e99531eafa536486d6fded89de8776311da49560": {
+      "original": "Hacks sting Australian grocery giant, handing rival US$234 million windfall",
+      "translated": "Hacks刺澳洲杂货巨头,交对对手2.34亿美元暴利",
+      "provider": "Argos OPUS-MT"
+    },
+    "e8dce822d6aec54dcb38d923a40e49bb0cb69a71e30233f3ccf25eda12b33b16": {
+      "original": "China exam proctors slammed for cutting candidates’ eyelashes before arts test",
+      "translated": "中国考试预科生因在艺术考试前剪下考生的睫毛而遭批斗",
+      "provider": "Argos OPUS-MT"
+    },
+    "d4e151211aa06a3980ea1f47de6fcd13382900559479b3f8fca57b1963a0f51c": {
+      "original": "Why some Chinese universities are helping students bypass ‘Great Firewall’",
+      "translated": "中国一些大学为何帮助学生绕过防火墙(Great Firewal)?",
+      "provider": "Argos OPUS-MT"
+    },
+    "ae12bf1984eb515c5764dce41349f5a8d0b9109f68a1c3123fc90bfb440ef2fa": {
+      "original": "Hollywood titan Clint Eastwood dead at 96",
+      "translated": "好莱坞泰坦·克林特·伊斯特伍德96岁去世",
+      "provider": "Argos OPUS-MT"
+    },
+    "35d7cbac42f3adb53ce56a21a24e8305bcb7dea3174a6d9823a3191d77a0ccba": {
+      "original": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to employees",
+      "translated": "中国热点连锁公司海迪劳给员工1500万美元金奖.",
+      "provider": "Argos OPUS-MT"
+    },
+    "570d65bf9f09bca36c92e65d52439b0601ff9928cb52238bfe380fc58e2ce5a1": {
+      "original": "Opinion | Will 2027 bring US-China mutually assured construction?",
+      "translated": "2027年将带来美中相互保证的建设吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "78a2102b8ee3817b2efaeb90ba47c9aca6671f91b6bd0fed63f0eee89e991801": {
+      "original": "KLAC Stock Price | KLA Corp. Stock Quote (U.S.: Nasdaq)",
+      "translated": "KLAC 股价 QQ KPA公司 股价引文(美国:Nasdaq)",
+      "provider": "Argos OPUS-MT"
+    },
+    "448a4b5a169a34745b17f3e002b488321af64183d666755618aeb368b3e36c75": {
+      "original": "Virgin Galactic Holdings Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争者相比,Virgin Galactic控股公司星期二的股票业绩不佳",
+      "provider": "Argos OPUS-MT"
+    },
+    "bcd5f8976d339592166d432f3814719e883b5b25f7ef02fa4515e6ef6af49fa2": {
+      "original": "Match Group Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比,Match Group Inc.的股票业绩不佳",
+      "provider": "Argos OPUS-MT"
+    },
+    "3b98700c443a0ac4eef45ffc6525e110b1ba14da6dd6508a440298d8b17d1770": {
+      "original": "Corbus Pharmaceuticals Holdings Inc. stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争者相比,Corbus制药控股公司星期二的股票业绩不佳",
+      "provider": "Argos OPUS-MT"
+    },
+    "d3c09517322fa80c31caddc3d8c538e50653b8e7bfeeb764e528b3cd710bb006": {
+      "original": "Coty Inc. Cl A stock underperforms Tuesday when compared to competitors",
+      "translated": "与竞争对手相比,Coty Inc. Cl A 的股票在周二表现不佳",
+      "provider": "Argos OPUS-MT"
+    },
+    "df1b3abd1cb5f63f90d2a90e0f6100b49c0a41e2a241bd8057377dab982869dc": {
+      "original": "BP PLC ADR outperforms competitors on strong trading day",
+      "translated": "BP PLC ADR 在强大的交易日优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "42bcad1703274f5788822476da83d07e2d3a1bb7f94108502e96d60dc7c7da75": {
+      "original": "Insulet Corp. stock underperforms Tuesday when compared to competitors",
+      "translated": "周二,与竞争对手相比,Insulet公司股票业绩不佳",
+      "provider": "Argos OPUS-MT"
+    },
+    "a38bf58f521551cd6e0ae4968833afe274fb6dad870a9e6dc6c00e129169dfba": {
+      "original": "Essex Property Trust Inc. stock outperforms competitors on strong trading day",
+      "translated": "Essex财产信托公司在强劲交易日的股票业绩优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "73c7e9382fa7c2251469092cd745ab5506dc19e939ab30374cbcaf06a79cbbd5": {
+      "original": "Las Vegas Sands Corp. stock falls Tuesday, still outperforms market",
+      "translated": "拉斯维加斯沙滩公司周二股票跌落 仍然超市",
+      "provider": "Argos OPUS-MT"
+    },
+    "ef07375920d3d3dcc579527518d8bf78cdebb4dbc2e3cf86eacaf287a2c626bc": {
+      "original": "Otis Worldwide Corp. stock rises Tuesday, outperforms market",
+      "translated": "Otis Worldwide Corp. 周二股票上涨,业绩超市",
+      "provider": "Argos OPUS-MT"
+    },
+    "becc2f1c253e15c4b9eb2e8eb725b9eda91afbe7e2d5319a1cbf440098a548f3": {
+      "original": "Microchip Technology Inc. stock outperforms competitors on strong trading day",
+      "translated": "微芯片技术公司在强有力的交易日的股票业绩优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "706f07d58968d89d908d40ec8432db10aa7a1ce4f00a340e6d1a95f32e5f64cc": {
+      "original": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
+      "translated": "Synophys (SNPS) 可能是2027年在Nvidia复线上以 Michael Burry Bets 身份获得AI大赢家",
+      "provider": "Argos OPUS-MT"
+    },
+    "110c7897d517aaf68a0503dbad3a124490cc68d75656702755abb41e82b22117": {
+      "original": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+      "translated": "5 最佳AI股票 2027年作为 Michael Burry Bets 在Nvidia Reblood上购买",
+      "provider": "Argos OPUS-MT"
+    },
+    "f369a91e09509235ae0c519c5851a1307eb60dfa0ecdb24bb168cee296dafd4d": {
+      "original": "Illinois doctor, 44, decapitated after his Tesla on Autopilot didn’t stop for a semi truck, family’s lawsuit alleges",
+      "translated": "伊利诺伊州医生,44岁, 在他驾驶自动驾驶的Tesla没有停在半卡车后被斩首,",
+      "provider": "Argos OPUS-MT"
+    },
+    "e613e227e49b5fa49427c910873fc1f5e7ab87fa19fda8679ca4a4c6d816d320": {
+      "original": "Trump signals skepticism on chip export bill in WSJ interview",
+      "translated": "特朗普在WSJ采访中表示对芯片出口账单的怀疑",
+      "provider": "Argos OPUS-MT"
+    },
+    "b1a72d838ef4f0ee9fa382ecd1ad1eca3e8efbf1f87cd51ae592029892f99cf2": {
+      "original": "American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks",
+      "translated": "美国快递CEO史蒂夫·斯奎里被他的保镖起诉,他声称他听到种族主义,性别歧视和反酋长言论.",
+      "provider": "Argos OPUS-MT"
+    },
+    "6db03aa8db5c283c5e23d5480bb437c4cc385d6991c91db1a77ac2fe8b544f0a": {
+      "original": "Trump signals hesitation over signing chip export control bill",
+      "translated": "特朗普表示对签署芯片出口管制法案犹豫不决",
+      "provider": "Argos OPUS-MT"
+    },
+    "1c7ac13b67bffa729434cb6d6a122eb367abc4d3ca563200159da06022a137d6": {
+      "original": "Aecon Group Inc. (ARE.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "爱康集团股份有限公司(ARE.TO) 股价,新闻,引文和历史 - Yahoo! Financial Canada",
+      "provider": "Argos OPUS-MT"
+    },
+    "1d09ef586f725757ceecf9845a3bc25c1f3e1c4de4df85d197c0a16e15bdb36e": {
+      "original": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+      "translated": "随着比特币在Anthropic量子研究上跳跃, 隐形股票聚集",
+      "provider": "Argos OPUS-MT"
+    },
+    "12693ce1cfc05f9c2a46f740808b2708b662c6cd0c423e7cb674d382b8127427": {
+      "original": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg",
+      "translated": "Brookfield在PJM电网短缺加剧时出售3B水力发电桩-彭博",
+      "provider": "Argos OPUS-MT"
+    },
+    "ff320d83decb49c600065fbc04f93ee64ab5b5d151e036079460fdb9727fb735": {
+      "original": "Biggest US Grid PJM’s Power Auction Falls Short of Target",
+      "translated": "美国最大网格 PJM 的电源拍卖瀑布 目标不足",
+      "provider": "Argos OPUS-MT"
+    },
+    "e9c3e6f61b8cd115f5d6a7c0e96c130cf83cfcdbd34926f17383ba05bbcd6081": {
+      "original": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+      "translated": "S&P 500, Nasdaq 芯片出口控制板上较低端, Nvidia 降级",
+      "provider": "Argos OPUS-MT"
+    },
+    "b0ef3ff7444581d3b877627616a7127db70705cbab24b20f7024a9bdec51547e": {
+      "original": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
+      "translated": "芯片制造者被国会的AI出口管制法案击中 库存结束了四天的拉力赛和费尔赛",
+      "provider": "Argos OPUS-MT"
     }
   }
 }
