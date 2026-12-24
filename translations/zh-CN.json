@@ -16838,6 +16838,546 @@
       "original": "Western Digital vs. SanDisk: Inference Data Is Booming, So Why Are Both Still Trapped in the Penalty Box?",
       "translated": "西部数据 vs. SanDisk：推理数据蓬勃发展，为何两者仍陷困境？",
       "provider": "Google Translate"
+    },
+    "6a7e93d05da560dfb8128929b48bed69565bf1cf1cda1a0abfe779c5cba0d088": {
+      "original": "Indian shares subdued at the open as US inflation data reinforces rate hike bets",
+      "translated": "由于美国通货膨胀数据强化了利率上升的下注,印度的股票在开放时被压低了",
+      "provider": "Argos OPUS-MT"
+    },
+    "5dd60300901a6179857cb44b8bd674fc974239bd85699ff61054a1415d1cc823": {
+      "original": "US, China trade truce lends Christmas lift to stocks",
+      "translated": "美国,中国贸易休战令 将圣诞电梯借给股票",
+      "provider": "Argos OPUS-MT"
+    },
+    "e5aeef72207c81fc48d557b78e0e21a3fb89a048e0d75d8196c665a1187b9c4b": {
+      "original": "Ukraine premieres Christmas Eve ballet at theater hit by Russian drone",
+      "translated": "乌克兰在被俄罗斯无人机击中的剧院首映圣诞夜芭蕾舞",
+      "provider": "Argos OPUS-MT"
+    },
+    "46794a89239a5089f874f199eaf30b6ab5467184e50c0a78302fe10eb85ecbae": {
+      "original": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "translated": "在圣诞节停火前数小时,俄罗斯对乌克兰的导弹袭击至少造成20人死亡",
+      "provider": "Argos OPUS-MT"
+    },
+    "01210553222c28f991fcbf854be8e8965060ff75bfcf2e87a82ee3e6c646b79a": {
+      "original": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments",
+      "translated": "Fortescue结束中国会谈,旗下库存建设为H1销售线索货运.",
+      "provider": "Argos OPUS-MT"
+    },
+    "eb444644c34ed323dd511add29aef57cd18145ae1dcc34af674c4e0d34849884": {
+      "original": "House Democrats hire new top lawyer to take on Trump's 'abuse of power'",
+      "translated": "众议院民主党聘请了新的顶级律师来承担特朗普的\"滥用权力\".",
+      "provider": "Argos OPUS-MT"
+    },
+    "e44b0bdacfb448cf0a806f3f7ad17fda0548a3bed32e8d131363405c8c07eb0c": {
+      "original": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+      "translated": "沙特领导的联军拦截了胡塞导弹 作为集团声称攻击王国",
+      "provider": "Argos OPUS-MT"
+    },
+    "79c6a0d45688c655012cd13f8b5b1ecafe3d4739633d654a525f1e325c237c5d": {
+      "original": "US judge temporarily blocks Trump effort to deport Somali refugees",
+      "translated": "美国法官暂时阻止了特朗普驱逐索马里难民的努力.",
+      "provider": "Argos OPUS-MT"
+    },
+    "bb495c04533bc3cede89e3f7710911742d5a4177d8c754b849a34a782b0bb31b": {
+      "original": "Toyota and Nissan in talks on engine cooperation, source says",
+      "translated": "丰田和尼相在讨论引擎合作时,",
+      "provider": "Argos OPUS-MT"
+    },
+    "c0c396c949fea5554ac7d29356eb4d46f4d0e3392f35f5ed94b5048a50a65394": {
+      "original": "South Korean students march on parliament for democracy over judge impeachment",
+      "translated": "韩国学生游行议会 争取民主 而不是法官弹劾",
+      "provider": "Argos OPUS-MT"
+    },
+    "7ababc031a0af3b2996d06d51773ce5f8e6f3a7c808634df41f6328997fc6698": {
+      "original": "US, China to extend trade truce for six months despite chip tensions",
+      "translated": "美国、中国不顾芯片紧张,将贸易休战延长六个月",
+      "provider": "Argos OPUS-MT"
+    },
+    "be35c72560e412fd9f87888127e1cfc971852fd4e59ecfc56b2be4e9d6a118b0": {
+      "original": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+      "translated": "新加坡警方在危险驾驶致21人受伤后开枪打死公交司机",
+      "provider": "Argos OPUS-MT"
+    },
+    "067bc385b4afdd58ec4b55192cd9dcbc25739f3ff1954c0f84a10fdfd2f2fdb7": {
+      "original": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+      "translated": "在特朗普排除伊朗的立即行动后,由于供应恐惧而退缩,油价下跌.",
+      "provider": "Argos OPUS-MT"
+    },
+    "820e6da5fe991d264dd2ac06c93b8bba8e306b0a241c16bb776a3fd26428effe": {
+      "original": "UN appoints senior insider as caretaker chief after deadlock",
+      "translated": "联合国任命高级内部人员在僵局后担任看守主任",
+      "provider": "Argos OPUS-MT"
+    },
+    "73cf4101bea02523bc6d1eddd46085adae0020a56234a62deedf301d4c98e9f7": {
+      "original": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+      "translated": "特朗普签署自2018年以来的第一个美国农场法案,因为种植者与高成本相搏.",
+      "provider": "Argos OPUS-MT"
+    },
+    "84c5e2e586c3796d8d3ab41753804a5ac3736e41bf5b20925948529f3215e0df": {
+      "original": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
+      "translated": "OpenAI 在更强大的控制下使用实验性AI的总结",
+      "provider": "Argos OPUS-MT"
+    },
+    "caee97f0a5642b59e804ff15f669c569c619409698fac088260ade4c5fa623ce": {
+      "original": "China Threatens to Retaliate Against US Over Latest Tech Curbs",
+      "translated": "中国威胁要报复美国最新科技产品",
+      "provider": "Argos OPUS-MT"
+    },
+    "d5ace8b9e9872c0fe00a04130eedbb568c44828c8b75c177497952f69176a098": {
+      "original": "Oil Steadies With Attacks on Middle Eastern Shipping in Focus",
+      "translated": "重点打击中东航运的石油蒸发剂",
+      "provider": "Argos OPUS-MT"
+    },
+    "d82840d744f939d2f09422f4efaf07f1d650cf18f07bb1d273833ee403fecf1b": {
+      "original": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
+      "translated": "中美贸易休战延期后稀有地产退后",
+      "provider": "Argos OPUS-MT"
+    },
+    "f935dea8a7f8f2e29e5f84505701a9389b384e38c5131216aa72f35e0cc115e1": {
+      "original": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+      "translated": "亚洲股票在贸易休战中崛起,技术回归:市场包装",
+      "provider": "Argos OPUS-MT"
+    },
+    "e3b913224874a2eeb3cacb5c39eb230d8c2062e92b085c0c2fe5608d828339cc": {
+      "original": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "translated": "Gold Holds 增益作为向美联储利率路径提供数据线索的通货膨胀收益",
+      "provider": "Argos OPUS-MT"
+    },
+    "c9ec151331f6a45fec61a69679f83fd844ad0356f719cf4d0caafbda12674e0c": {
+      "original": "Japan Said to More Than Double Retail JGB Sales to $95.8 billion",
+      "translated": "日本对多双零售JGB的销售额为958亿美元",
+      "provider": "Argos OPUS-MT"
+    },
+    "c735a953de45fa43788f9f29fedcb0b9641443966055fd49922c90ae2e327186": {
+      "original": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts",
+      "translated": "金正恩的军火管道,作为乌克兰战争的转折,向普京的干线",
+      "provider": "Argos OPUS-MT"
+    },
+    "c5ab9aab4a5436223d14bc232b05d589942d96b28d706949a598abfac91c2437": {
+      "original": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
+      "translated": "股票经纪公司 列入AI 将 Bots 交易到燃料零售贸易",
+      "provider": "Argos OPUS-MT"
+    },
+    "4f55d731117b4b70532503f2c37767552c6a34254a893b66694ab6df13ff00c1": {
+      "original": "Nissan Resumes Talks to Combine With Honda, Financial Times Says",
+      "translated": "尼相续会谈与本田结合,金融时报说",
+      "provider": "Argos OPUS-MT"
+    },
+    "d9d6d57d7b18fa6a7f951c1fc2090c92d5b2a2044e39d8263eca6925df1108d2": {
+      "original": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use",
+      "translated": "SpaceX 确认在乌克兰的无人驾驶使用上慢跑的星链",
+      "provider": "Argos OPUS-MT"
+    },
+    "b34c529cc6906ec66c44df3295e553acfe4ae8a3817d03d9dccd0331b289d002": {
+      "original": "Abu Dhabi’s XRG Extends Australian LNG Push With Browse Deal",
+      "translated": "阿布扎比的XRG 扩展澳大利亚 LNG 浏览协议",
+      "provider": "Argos OPUS-MT"
+    },
+    "7dd99425b6c8f7fcf5744dd71b94f973240b27024748e70f4fa379593d5f141b": {
+      "original": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
+      "translated": "SK Hynix 向 AI,半导体基金承诺10亿元",
+      "provider": "Argos OPUS-MT"
+    },
+    "0723c26ded1556b304e8ef4e60cf35987669783b2240f8d41ea74a98693cc83d": {
+      "original": "Takaichi’s Record Budget Allays Bond Fears While Risks Remain",
+      "translated": "高一的创纪录预算在风险存续时会给债券带来恐惧",
+      "provider": "Argos OPUS-MT"
+    },
+    "80bebd55d9a74bc827dc8b69a5b84e93e985507e43830d6e9fa25da8ab04f1fa": {
+      "original": "Exclusive | Watch Point Capital Raises $687 Million for Government- and Defense-Tech Bets",
+      "translated": "专为政府及国防科技公司募集6.87亿美元,",
+      "provider": "Argos OPUS-MT"
+    },
+    "f68b152942cf21a86cf5ec96d91acab0aec56de2b3f5da2b7a29a9542a96d678": {
+      "original": "I Hit the Town for a Night Out With Gen Z. It Was Quiet, Sober—and Kind of Fun.",
+      "translated": "{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我和Gen Z出去过夜了 {\\fn黑体\\3cH808080}很安静 索伯 很有趣",
+      "provider": "Argos OPUS-MT"
+    },
+    "7e285be29a92ce515dcac5abb64052a435696adf6f801a491876d1286b9abb1e": {
+      "original": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+      "translated": "特朗普正在古巴发动军事打击,",
+      "provider": "Argos OPUS-MT"
+    },
+    "266cc05ca3ba60bea2c3cf5c15b6e8b6b900d589912b2888c72bfb64c68ab9a9": {
+      "original": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
+      "translated": "作为美国信号的石油混合,不对伊朗立即采取行动",
+      "provider": "Argos OPUS-MT"
+    },
+    "c2dfbc659cc617aefd0775fcd04438a6738391ad6e4b30b264548735626e0ce1": {
+      "original": "Asian Equities Rise on Hopes for Trump Veto of U.S. Chip-Export Bill",
+      "translated": "美国芯片出口法案的特朗普·韦托的亚洲股票在希望上崛起",
+      "provider": "Argos OPUS-MT"
+    },
+    "b62214abfe7e005120ed71ad576abf542245370707a16f0497614b778dda2b22": {
+      "original": "SK Hynix to Begin Next Year With $10 Billion AI Bet",
+      "translated": "SK Hynix 到明年开始 10亿艾尔贝特",
+      "provider": "Argos OPUS-MT"
+    },
+    "6548a7b8c09a28b4a4b528d96acdc9057a903929610bb5cc674ab652720f3457": {
+      "original": "SpaceX Confirms It Was Behind Starlink Slowdowns in Ukraine",
+      "translated": "SpaceX确认它是在Starlink在乌克兰的减速之后",
+      "provider": "Argos OPUS-MT"
+    },
+    "531efdfa7d0a525b7527163261c2644be3247dafc261d5d22b7a74be54577a73": {
+      "original": "Opinion | Clint Eastwood, American Classic",
+      "translated": "美国经典克林特·伊斯特伍德",
+      "provider": "Argos OPUS-MT"
+    },
+    "55b0c3b6f2ad5b27d73799409a9c20a8e86240a08a9750024854162497f3ef7d": {
+      "original": "Opinion | Tariffs Aim at Canada, Hit an American Small Business",
+      "translated": "《加拿大关税问题意见》,《打击美国的小企业》",
+      "provider": "Argos OPUS-MT"
+    },
+    "9627538ee37cf1a3f166217ce1a5c4c665376e2d48704012c419eab010f840d1": {
+      "original": "Opinion | Will Either Party Ditch Its Freakish Fringe?",
+      "translated": "任何党派都会放弃其怪异的弗林格吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "a169bc8ceb006060ab1c6addb1015896c05e0332a4255cdd4cbce846fa6f0c2e": {
+      "original": "Opinion | Taxi, the 9/11 Christmas Puppy",
+      "translated": "9·11圣诞小狗的出租车",
+      "provider": "Argos OPUS-MT"
+    },
+    "744f85b0d848fdd8664622aa91900f8a6bef314b21a764599626098b231ca227": {
+      "original": "FT Edit",
+      "translated": "FT 编辑",
+      "provider": "Argos OPUS-MT"
+    },
+    "76c5a3db525f1eff883082ca9384c97de104a54900e2cde50c831447318daccc": {
+      "original": "Is this the end for Nvidia in China?",
+      "translated": "这是Nvidia在中国的结局吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "be642b5fc43a8d241e99df5ec4e9931fc0850731063ea6eac5b3b41cf17d9cd8": {
+      "original": "China’s robot takeover",
+      "translated": "中国的机器人收购",
+      "provider": "Argos OPUS-MT"
+    },
+    "b1cdc98836f32512e82a969e070918633d33d69af260beb2d5bf1416c21a71ee": {
+      "original": "Tokyo’s dying nightlife",
+      "translated": "东京临终的夜生活",
+      "provider": "Argos OPUS-MT"
+    },
+    "0096f2a652537547a0a6127089efae3da5ea56091b7305f1c4c6702d5fb8a526": {
+      "original": "Anime goes from local hit to global licensing machine",
+      "translated": "Anime从本地打到全球发证机",
+      "provider": "Argos OPUS-MT"
+    },
+    "62cc4d1bff7eb24dbe3fa458cb3759d366920c449caaae4bb086900cf5db87e6": {
+      "original": "SpaceX confirms it slowed satellite communication system in Ukraine",
+      "translated": "SpaceX证实它减缓了乌克兰的卫星通信系统",
+      "provider": "Argos OPUS-MT"
+    },
+    "f9c4d7c5dd30790f043b3328b7a2090f8845cf1592582edd085a8d6a373d6952": {
+      "original": "Brazil police foil group alleged to be plotting violence before Lula’s inauguration",
+      "translated": "巴西警方挫败了卢拉就职前策划暴力的团体",
+      "provider": "Argos OPUS-MT"
+    },
+    "bac72df3520f2760436c5afaf7b54f1d558647f3f622b176606ccb9e4e4462e6": {
+      "original": "IDEX Biometrics: Change of Chief Financial Officer – Company Announcement",
+      "translated": "IDEX 生物计量:首席财务官变动-公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "64e97591f9942d477f626958dcdc9733f8f624536a91706d1380ae5e0b6c4eec": {
+      "original": "Canada Nickel Closes $4 Million Private Placement of Flow-Through Sharesand Provides Corporate Updates",
+      "translated": "加拿大镍矿关闭400万 私人放置流-通过Sharesand提供公司最新消息",
+      "provider": "Argos OPUS-MT"
+    },
+    "c0d1a9be667159168e029cbb48f491541d03133cedb39ae4df4df665d8ba7c15": {
+      "original": "Nigerian judges uphold ruling that voids opposition leader’s presidential bid",
+      "translated": "尼日利亚法官坚持宣布反对派领袖总统竞选无效的裁决。",
+      "provider": "Argos OPUS-MT"
+    },
+    "481a40bc5889fb4c27a09cb1bad1fb19c2793f70f9fe0768053aef6b9c2c7328": {
+      "original": "Sylvamo Announces Dividend",
+      "translated": "希尔瓦莫公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "f2a9d4fea369a8af5ac821fd0332ab022e9b3ad93d2e8b83951819556528571a": {
+      "original": "US and China agree 6-month extension to trade truce",
+      "translated": "美国和中国同意将贸易休战延长6个月",
+      "provider": "Argos OPUS-MT"
+    },
+    "b52952c44f26d2c926e5e11139e7cad1587d9450e687f68ddfd9488bdf5e1abf": {
+      "original": "India’s Christians complain of rising threats",
+      "translated": "印度基督徒抱怨威胁不断上升",
+      "provider": "Argos OPUS-MT"
+    },
+    "001aca45730cdae504a99ee1deb85d1300464c9d5da764609848bc9931ba9e47": {
+      "original": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+      "translated": "由阿联酋王室从特朗普密码公司撤资支持的投资者",
+      "provider": "Argos OPUS-MT"
+    },
+    "546c3d09e7d82a68f3eb7c012e73a5bdaa721ff65242f703c1a1330b56d7d0a7": {
+      "original": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+      "translated": "日本将年度政府债券销售额稳定在下一个财政年度的一万亿美元,文件显示",
+      "provider": "Argos OPUS-MT"
+    },
+    "844591cdac859245654fa37265f2b51ca8d8ade5c5fc1022b4dda4d66f361ef3": {
+      "original": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "translated": "SK Hynix说,它将投资100亿美元 在AI,半导体",
+      "provider": "Argos OPUS-MT"
+    },
+    "c1c8526e987b18416e52048ea140c396708b521e05046bd714b51ed7e3dc2374": {
+      "original": "Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue",
+      "translated": "在OpenAI自己的特工叛逆之后,Sam Altman呼吁联邦限制AI的情报。",
+      "provider": "Argos OPUS-MT"
+    },
+    "1e77792619819f50ad68606235f403606ecf72fe7b674686ac96781a42b3f61d": {
+      "original": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "translated": "Tom Lee为1.88亿的Bitmine支付套装辩护,因为股票和乙醚遭受了巨大损失。",
+      "provider": "Argos OPUS-MT"
+    },
+    "29efa05ebb67c3bcece1eff51ca32d3443724bd0da14520cde25a737dbea6bfd": {
+      "original": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "translated": "印度国内通讯:世界上最大的数字市场之一,",
+      "provider": "Argos OPUS-MT"
+    },
+    "3385697c427920274cc393e7ac3206f0a5148db3a8f960ab389e76ecb2b923b6": {
+      "original": "Final Trade: VST, AMZN, SOXX, DAL",
+      "translated": "最后贸易:VST、AMZN、SOXX、DAL",
+      "provider": "Argos OPUS-MT"
+    },
+    "e8d7a19a886a8112dfe505aa9abd18c95f6bef353d2417d8ed0ab6141f40fe6b": {
+      "original": "'Fast Money' traders react to extension of U.S.-China trade truce",
+      "translated": "\"快钱\"交易商回应美中贸易休战延期.",
+      "provider": "Argos OPUS-MT"
+    },
+    "d7e3aef52c70466799ef04962823a97257df24369c2333e0d70748f2a66436f4": {
+      "original": "Deepwater's Gene Munster shares his top tech predictions for 2027",
+      "translated": "Deepwater的Gene Munster分享了他2027年的顶尖技术预测",
+      "provider": "Argos OPUS-MT"
+    },
+    "c3f238602171a08cb69ff6c0d1fff4d89498e8bffaad14fec8b0c6d1813a22f1": {
+      "original": "Oil prices fall after Trump comments",
+      "translated": "在特朗普评论后油价下跌",
+      "provider": "Argos OPUS-MT"
+    },
+    "46edf7c6759e6f9a1f8113fb4217bde7d685b1e25f62715d6c184a4dc2b52497": {
+      "original": "Post Market Wrap: December 23, 2026",
+      "translated": "后市场包装:2026年12月23日",
+      "provider": "Argos OPUS-MT"
+    },
+    "93669ab20f0cbe6ab7a9cbf83151480bbc8c7676195dddaf1ff53c95a437c47e": {
+      "original": "S&P 500 could fall to 6,800 in 2027, says Piper Sandler's Craig Johnson",
+      "translated": "S&P 500可能会在2027年跌到6800分, 皮伯·桑德勒的克瑞格·约翰逊说",
+      "provider": "Argos OPUS-MT"
+    },
+    "03799fde15d8e539cf70635cba2f43a1653dcf2323d640c8a51454e535b15d63": {
+      "original": "Fed likely hikes in January and maybe March, says J.P. Morgan's Kriti Gupta",
+      "translated": "美联储可能在一月,也许三月, 说J. P. Morgan的克里蒂·古普塔",
+      "provider": "Argos OPUS-MT"
+    },
+    "2e7e64ae9c87184baf05f37b07e65b747e4bafdd0f08ebdb499779cc3c8f5006": {
+      "original": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "translated": "美国,中国将贸易休战延长了6个月,因为特朗普重了AI芯片出口法案.",
+      "provider": "Argos OPUS-MT"
+    },
+    "3476dbc3fe218f1554e3d4195e64e09131340c32ee29bc042325e4d7cb0c285d": {
+      "original": "Bessent and Greer announce six-month extension of U.S.-China trade truce",
+      "translated": "贝森特和格里尔宣布将美中贸易停战延长6个月.",
+      "provider": "Argos OPUS-MT"
+    },
+    "c3a9be595f63c129baf915b94bd5b400f712832ef69f982bb2e86a58ddf0e934": {
+      "original": "Tom Lee addresses his $188 million BitMine pay package",
+      "translated": "汤姆・李在他1.88亿的BitMine薪酬套装上",
+      "provider": "Argos OPUS-MT"
+    },
+    "791240a253cb11d21f2a9196b8068b0259f6d3b90b6495d1d4cdaa6d58f230f4": {
+      "original": "On The Menu | 6 of the best dishes in Hong Kong in 2026, from fusion dim sum to Fujian flavour",
+      "translated": "2026年香港最出名的六道菜,从聚变平分到福建风味",
+      "provider": "Argos OPUS-MT"
+    },
+    "5fad0a32d217d99bfd483065787a9dfb6854abfcf2fd6e29a7293783c4678e72": {
+      "original": "CityU’s School of Continuing and Professional Education to close on January 1",
+      "translated": "CityU的继续和专业教育学校将于1月1日关闭",
+      "provider": "Argos OPUS-MT"
+    },
+    "970a99a8ff504c263ee3363506d56e4b66e6332b9ce3966900bd59e3f89b69c3": {
+      "original": "Tencent leads Hong Kong’s US$19b buy-backs in 2026 as share prices slump",
+      "translated": "随着股价下跌,香港在2026年的19b美元回购中,",
+      "provider": "Argos OPUS-MT"
+    },
+    "be25d1414ccd1455e8d8ce70399ff699fa3c407bb986fae265d9cc6b1590c4e9": {
+      "original": "Delta Air Lines flight from LA experiences overheated brake at Hong Kong airport",
+      "translated": "Delta航空公司在香港机场的LA体验过热刹车航班",
+      "provider": "Argos OPUS-MT"
+    },
+    "1794879fb1bf41ad7078295caec9239de85b05624473d0dd931db25d15e7917f": {
+      "original": "Year of the Fire Goat, Singaporean’s weight-loss journey: 7 Lifestyle highlights",
+      "translated": "火羊之年,新加坡减重之行:7\"生活风格\"亮相.",
+      "provider": "Argos OPUS-MT"
+    },
+    "47ec6abf6ac9d653c0178ed2744172bd0fc8a0305901c15ad17c7daeb8ec7418": {
+      "original": "Letters | Mental health insurance must enable Hongkongers to seek timely care",
+      "translated": "精神医疗保险必须使Hongkungers能够及时寻求治疗",
+      "provider": "Argos OPUS-MT"
+    },
+    "92c79895a3c7a61852179c6b30b972414ac3696f5abfa5457e23f58ca86a1235": {
+      "original": "Chinese student saves collapsed classmate using CPR learned from doctor parents",
+      "translated": "中国学生用医生父母的心肺复苏疗法 挽救崩溃的同学",
+      "provider": "Argos OPUS-MT"
+    },
+    "06715803a86232132755a85bf6fce0ee09fe22f14268a8e32f427da7d3486001": {
+      "original": "Man’s undying love for his wife; overnight ice rink: China’s viral stories of 2026",
+      "translated": "人对妻子的不朽爱;一夜冰河:2026年中国的病毒故事",
+      "provider": "Argos OPUS-MT"
+    },
+    "dbd47682216b795d9f1cbc37ad14910572fd6c3991e985ab2c4fa4d52fe435ff": {
+      "original": "Man’s undying love for wife; overnight ice rink: China’s viral stories of 2026",
+      "translated": "人对妻子的不朽爱;一夜冰河:2026年中国的病毒故事",
+      "provider": "Argos OPUS-MT"
+    },
+    "5cb07ca48dc70390cffba11fac9d07339b2e60c57a5ff66d323780b6cd633810": {
+      "original": "Finnish fighter jet shoots down unmanned object that crossed border",
+      "translated": "芬兰战斗机击落跨越边境的无人驾驶物体",
+      "provider": "Argos OPUS-MT"
+    },
+    "64f125cfba313a71f4b58ddffd41677aa2f2c6148f43559cb8a13a63452b1b39": {
+      "original": "Malaysia’s king orders resigned ministers to stay in Anwar’s cabinet",
+      "translated": "马来西亚国王命令辞职的大臣留在安华内阁",
+      "provider": "Argos OPUS-MT"
+    },
+    "8b5593c55707f3772f83b86d2633eae994166b79c4a7729ccc324b6fbefd4e34": {
+      "original": "Secondary explosions risk after at least 2 killed in chemical plant blast in China",
+      "translated": "在中国化学工厂爆炸中至少造成2人死亡后,二次爆炸风险",
+      "provider": "Argos OPUS-MT"
+    },
+    "dd257cd324d4019769b975653df41acb0a3391eb990491aee55ba58a0c9e76f5": {
+      "original": "China’s robotics industry hungers for high-quality data – and a way to find it",
+      "translated": "中国机器人工业对高质量数据的渴望 — — 以及找到这些数据的方法",
+      "provider": "Argos OPUS-MT"
+    },
+    "7850b0cf1231a1c1471474ba7d673ebe61df3c624890b7857c9b23fe3238bddf": {
+      "original": "Airport Authority sacks contractor who used traveller email addresses to rig poll",
+      "translated": "机场管理局解雇了使用旅行者电子邮件地址进行民意调查的承包商",
+      "provider": "Argos OPUS-MT"
+    },
+    "5847e2ec45d7814826ddd269c2e414be381b91c3dc31b79e6d20e89b698644a3": {
+      "original": "ZML0 Stock Price | Golden Cross Resources Inc. Stock Quote (Germany: Frankfurt)",
+      "translated": "ZML0 股票价格 QQ金十字资源股份有限公司 股票引文 (德国:法兰克福)",
+      "provider": "Argos OPUS-MT"
+    },
+    "0fd59326e7f1fa9040233baeb0e8ae4547a9261d27af0ef38ce73f0be3c555ca": {
+      "original": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "translated": "Sam Altman警告说, AI比人聪明得多,",
+      "provider": "Argos OPUS-MT"
+    },
+    "de924938c9c9477ffa3070dabf2f41ddbb169aa0b7b240b8a1bdeca077c8eefe": {
+      "original": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "translated": "“我不是沃伦·巴菲特 ” : 我以250万美元的价格出售了房产。 我如何取代每年15万美元的租金收入? ”",
+      "provider": "Argos OPUS-MT"
+    },
+    "9114f95aedea2aa6f8f9bba7ea2aca1228929f5ebdd6cdcac6d39dda1bc1e37f": {
+      "original": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "translated": "我女儿39岁,收入一万一万五千元,过着免收租金的生活——退休有三万元,追上来为时已晚?",
+      "provider": "Argos OPUS-MT"
+    },
+    "69dc72a3761644238e992a3b63b7dc5e3d0e27b5dd6e38df022ebc7bfe706541": {
+      "original": "Commerce Agrees to $380M Go-Private Deal From Haveli Investments",
+      "translated": "商业公司同意从哈维利投资公司获得3.80亿美元",
+      "provider": "Argos OPUS-MT"
+    },
+    "b0987432db75a81f8585558ccba469170fd7e4b6f5aa42a7c9a8878c195ca8be": {
+      "original": "Tech Up After Trump Skepticism on Chip Export Bill -- Tech Roundup",
+      "translated": "在特朗普对芯片出口法案持怀疑态度之后的技术 - 技术综述",
+      "provider": "Argos OPUS-MT"
+    },
+    "1a8856041ce18fd27da8b90d105acd0ad1f169993df21a425581d6479f75c6f1": {
+      "original": "Novavax Inc. stock outperforms competitors on strong trading day",
+      "translated": "Novavax股份有限公司的股票在强劲的交易日中超越竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "9f20580de641d7d337b909b72a39857657d6f1313d4bbb4da60527be0cce331a": {
+      "original": "Consumer Cos Up as Oil Futures Slide -- Consumer Roundup",
+      "translated": "消费者作为石油期货的幻灯片 -- -- 消费者回合",
+      "provider": "Argos OPUS-MT"
+    },
+    "6d3232d2e6c734598afe629882677ea20fd75a113f89995b6aefc719086635b6": {
+      "original": "Mosaic Co. stock outperforms competitors on strong trading day",
+      "translated": "Mosaic Co. 股票在强劲交易日的表现优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "060fecb5686edac099f69dca10ba421d535155feebe8d989b2354d51287d3b19": {
+      "original": "Corbus Pharmaceuticals Holdings Inc. stock outperforms competitors despite losses on the day",
+      "translated": "Corbus制药控股公司尽管在当天亏损,但股票业绩优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "c513819cfaae7ce36942e6db02f2f59797fc9612f5b044d7571205fffd6d0d99": {
+      "original": "BorgWarner Inc. stock outperforms competitors on strong trading day",
+      "translated": "BorgWarner股份有限公司在强有力的交易日的股票业绩超过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "75c8f24d7f3d7b8630d5c81e13f0cb021f011149f0e238d6d36fa9e5879a36e2": {
+      "original": "MGM Resorts International stock outperforms competitors on strong trading day",
+      "translated": "MGM 国际股票在强劲交易日的表现优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "0ff12cb5f3e5cae0b0f19e8477dcbfc8a19216dcb486f9edaa1b66d31c10cf77": {
+      "original": "Weyerhaeuser Co. stock underperforms Wednesday when compared to competitors despite daily gains",
+      "translated": "与竞争者相比,Weyerhaeuser公司每周三的股票表现不佳,尽管每天都有收益",
+      "provider": "Argos OPUS-MT"
+    },
+    "019ae9377a48ff65da920982682377655ac31c8095c235e32a43150ec9c3e13b": {
+      "original": "DGXX 8-K & SEC Filings",
+      "translated": "DGXX 8-K 和SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "9ad4169ba5f74f864c5c0acf4336da2f4e7861a5d8e620efdb2960b058d17203": {
+      "original": "BHLL 8-K & SEC Filings",
+      "translated": "BHLL 8-K & SEC 档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "9ea8369fde1fb81232b6754dc01c9b77141c618cf1c68c7acc2727e5604d0f7d": {
+      "original": "BEAM S-3ASR & SEC Filings",
+      "translated": "BEAM S-3ASR和证交会档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "42597a37e1545e58a1b9d33abe3cfbd79ef3cd24c7f565c3ac0c0c3ca8c191d3": {
+      "original": "CACI 8-K & SEC Filings",
+      "translated": "CACI 8-K & SEC 文件目录",
+      "provider": "Argos OPUS-MT"
+    },
+    "2a63cab741844da876bd9bf859355ee3c7d9633938cfded1876ddeea7f958725": {
+      "original": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+      "translated": "预测:这些将会是亚马逊和Alphabet的股票价格, by Year- End 2027(提示: 只有 1 Is a buy)",
+      "provider": "Argos OPUS-MT"
+    },
+    "520c6f551595f55adf468b3c87a0fc4573948d54bcb1a77acd90ed0f4d3df7d6": {
+      "original": "KEEL 8-K & SEC Filings",
+      "translated": "KEEL 8-K & SEC 存档",
+      "provider": "Argos OPUS-MT"
+    },
+    "6e5a281565cbdb2c378112d8bd26a00236ecada52e7c9604b8e508bd35c9d548": {
+      "original": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
+      "translated": "预测:这里是2028年底的微量股票价格",
+      "provider": "Argos OPUS-MT"
+    },
+    "8e0f4e149fd4db0da7baf8729dfec7e2035b28d71b9f6d8cc12e5c1a7545b5d1": {
+      "original": "SK Hynix to invest $10 billion in AI, semiconductor fund",
+      "translated": "SK Hynix将投资100亿美元给AI,半导体基金.",
+      "provider": "Argos OPUS-MT"
+    },
+    "31eb7d4476a1fe405cd7b0735ac117326a328565e388fe4ebad2388dfa566291": {
+      "original": "AREC 10-Q & SEC Filings",
+      "translated": "ARC 10-Q & SEC 存档",
+      "provider": "Argos OPUS-MT"
+    },
+    "b15717e109acc40c991ef67f6a4c2ac777b2fa509c08c1243f1e016b6bc07a45": {
+      "original": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "translated": "美国,中国同意将贸易停战再延长6个月,特朗普说:",
+      "provider": "Argos OPUS-MT"
+    },
+    "4937e34312f81b5b30215cef3b963435fc00d1ff311bbd12e2a34759a7016005": {
+      "original": "Did Tesla Really Sell 75% of Its Bitcoin?",
+      "translated": "特斯拉真的卖了75%的比特币吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "9ef1fac367dc38c72ca0d5539c01148d38017070bda5d5ab1ba5840228c24bf0": {
+      "original": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
+      "translated": "{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}Robinhood刚给首席执行官Vlad Tenev 一份不可能的 Elon Musk 风格的薪酬套餐 {\\fn黑体\\3cH202020}",
+      "provider": "Argos OPUS-MT"
     }
   }
 }
