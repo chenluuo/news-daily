@@ -17883,6 +17883,476 @@
       "original": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
       "translated": "华尔街希望AMD股票在2027年末跳出33%,能交付吗?.",
       "provider": "Argos OPUS-MT"
+    },
+    "6945a16b3bf739d30749768e26e782533182df1211dddbbb49ff11ccf17335ce": {
+      "original": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+      "translated": "日本的创纪录预算会迎来税收暴利,但长期的财政风险却在望而却步",
+      "provider": "Argos OPUS-MT"
+    },
+    "f3d1ab17549fa756f1a5ed2b9e4dd0798ce7ff82924bd56b039e3d0ed25ee186": {
+      "original": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "translated": "教宗利奥在平安夜呼吁在\"复杂\"的世界中团结一致",
+      "provider": "Argos OPUS-MT"
+    },
+    "63dcc91ba5dfdb0b7a56cbf570ad97ef299ca6fd6ac9873adec08bc48fe190c5": {
+      "original": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+      "translated": "台湾谴责中国的海上演习,敦促船只无视命令",
+      "provider": "Argos OPUS-MT"
+    },
+    "07bd9cd754f81c8ff4884973909a8718c66d38688418b730905d03017e8a9df3": {
+      "original": "Japan agrees record $10 bln in US troop hosting payment",
+      "translated": "日本同意美国驻军10英磅的付款记录",
+      "provider": "Argos OPUS-MT"
+    },
+    "57e36405febdb97087383b19f0b25806fefed68df4e56a50e486f8895c045d47": {
+      "original": "Six killed after lightning strikes soccer game in South Africa",
+      "translated": "南非闪电击倒足球比赛后六人被击毙",
+      "provider": "Argos OPUS-MT"
+    },
+    "2d5ae00709130a36ae8016e137161ccfbb664fbae7d827f694a1dae5af25b144": {
+      "original": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+      "translated": "航天员进行6小时的太空行走,以修复关键的空间站冷却系统",
+      "provider": "Argos OPUS-MT"
+    },
+    "e6e486f9b610e064b34e74c83733adbe3c7f1c9a1da88d1424fc17c029235f69": {
+      "original": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
+      "translated": "日本资本核心通胀创下一年半高点,",
+      "provider": "Argos OPUS-MT"
+    },
+    "c69d7e2b7ac312193fbaa2b3de11ea1e70af441f9b90501f3626f2a2ad5d5cf8": {
+      "original": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "translated": "特朗普签署法案限制中国获得AI芯片;北京威胁报复.",
+      "provider": "Argos OPUS-MT"
+    },
+    "adcebd95b27ed0582f9dd677d302e1941996673a9674473c24374c1b53dca09d": {
+      "original": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
+      "translated": "福特警告说 Bronco有两起死亡事故 逃生SUV也会在移动时发生",
+      "provider": "Argos OPUS-MT"
+    },
+    "216390536f03b01bd289cc181e4c06a30ed15af196d86078e3ac3dca6851504c": {
+      "original": "US student loan firm Navient investigates alleged theft of 1.1 million records",
+      "translated": "美国学生贷款公司Navient调查110万份记录被窃的指控",
+      "provider": "Argos OPUS-MT"
+    },
+    "9876d0c5f5af20c8a310f9a2dfcfbc59dee9d78c2772d049d1d698db751a45de": {
+      "original": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+      "translated": "特朗普说鲁比奥在古巴演讲,",
+      "provider": "Argos OPUS-MT"
+    },
+    "28b7853e7df51cd158a1f708b8c04e2cc554bf06369d367725e9447ea4c358eb": {
+      "original": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+      "translated": "乌克兰一线士兵欢迎节日停火,但称之为短暂的暂停",
+      "provider": "Argos OPUS-MT"
+    },
+    "f6645fd9a7ee2e51afb20622478a5cdd8c86c32f7894fe600c51d04652d3cfb3": {
+      "original": "Japan’s Cabinet Approves Record $937 Billion Budget for FY2027",
+      "translated": "日本内阁批准937亿澳元2027财政年度预算",
+      "provider": "Argos OPUS-MT"
+    },
+    "80d0752aa0a689df46719e6e975d1b7467dadaca12d72a3583c6b7e655788b69": {
+      "original": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause",
+      "translated": "Masayoshi Son的500亿美元数据中心 Bet 由单位 IPO 暂停测试",
+      "provider": "Argos OPUS-MT"
+    },
+    "0cd47fcd0c9043741819a3222c25a4aae3da9e98e54f5622725752d8a1e59fff": {
+      "original": "Imperial Brands Says It’s Ready to Agree to a Takeover",
+      "translated": "帝国品牌说,它已经准备好同意接管",
+      "provider": "Argos OPUS-MT"
+    },
+    "a438a21f4d603e1f7e84a81aaa068fdd904af6d915f16df1b9cc6a58b092d220": {
+      "original": "Trump Says Ukraine Will Get US Air Defense Interceptors Soon",
+      "translated": "特朗普说乌克兰很快就会得到美国防空拦截器",
+      "provider": "Argos OPUS-MT"
+    },
+    "e22a8dc41811bf67955a3545c5092e8e2d89e832d5fdad01cf02861695d5178c": {
+      "original": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
+      "translated": "东京通胀率突破了3%,",
+      "provider": "Argos OPUS-MT"
+    },
+    "c0a6678cc218d8ad46531a4f14640854432aa956b9f24d7551ee4167ab92b70d": {
+      "original": "Goldman Sachs to Buy Korea’s Top Navigation App for $449 Million",
+      "translated": "高盛以4.49亿美元买下韩国的顶级导航App",
+      "provider": "Argos OPUS-MT"
+    },
+    "48c66494bb26de6e900b30042585847ffb5b3e38c97f5272a2c58a764013d1d8": {
+      "original": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
+      "translated": "2026年日本股票外资流入率13高",
+      "provider": "Argos OPUS-MT"
+    },
+    "b6bd78e84a09727723c91903bf6ea06a463817dcba0880998373b0f8b5cbeba3": {
+      "original": "North Korea’s Arms Pipeline to Russia Dries Up as War in Ukraine Shifts",
+      "translated": "朝鲜对俄罗斯的军火管道作为乌克兰战争的干线",
+      "provider": "Argos OPUS-MT"
+    },
+    "1a4343d3465fc8f270476ca2c8f5b7fdf364ab60b4b913bd0fbd6deefb0bf745": {
+      "original": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
+      "translated": "特朗普告诉NBC他会很快签署芯片出口管制措施",
+      "provider": "Argos OPUS-MT"
+    },
+    "6c4d0dceddc062c9cde6ca6f11c755ea5b03998b5563ad846fa881f336ffb379": {
+      "original": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "translated": "墨西哥对46个可再生能源项目的公用事业赠款批准",
+      "provider": "Argos OPUS-MT"
+    },
+    "82f7d9b2beae778b30865329640dd1b9133ee947cb63ed3064f0c7787d3ee2ae": {
+      "original": "Sumax Engineering Ltd",
+      "translated": "Sumax工程有限公司",
+      "provider": "Argos OPUS-MT"
+    },
+    "b21b109d3377cd7cb55baa0b493dc433ed218570146b70c7df0fd864f642fca7": {
+      "original": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "translated": "EM 股票、利率收益作为美中贸易休战的延伸",
+      "provider": "Argos OPUS-MT"
+    },
+    "8adb666d817d7cdc1ad32f1e22a0265f9ce8fa532ac3a56d5eff5fe72ed4f543": {
+      "original": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+      "translated": "他们订购了谷歌的价格智能手机。他们得到了空包。",
+      "provider": "Argos OPUS-MT"
+    },
+    "eac3389b2b2b7c6f21126a8e535de5358bbca93521f894888145ae1e157bafb4": {
+      "original": "What Tucker Carlson’s Absence From This Event Says About MAGA’s Problems",
+      "translated": "Tucker Carlson对此事的缺席,",
+      "provider": "Argos OPUS-MT"
+    },
+    "b468d41a738a574c92f547ec3727b479b24578ff79f63ec64ee1a15ec5ac8657": {
+      "original": "Ro Khanna Sets Out Long-Shot Case to Be the Left’s Candidate in 2028",
+      "translated": "Ro Khanna在2028年为左派候选人举办长期热身赛",
+      "provider": "Argos OPUS-MT"
+    },
+    "742c826a3f6dac529ccb88a07de07dd2a1a274136fce41d935777a63f759fdcf": {
+      "original": "House Democrats Target Trump Allies, Including Susie Wiles’s Daughters",
+      "translated": "众议院民主党人目标特朗普盟友,包括苏西·威尔斯的女儿们",
+      "provider": "Argos OPUS-MT"
+    },
+    "476cf8125c9628bbf1b1117d0402116c5d704f158d1ce1385e3495031ccee62c": {
+      "original": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million",
+      "translated": "独家Jim Carrey以三千万卖出夏威夷洋滨住宅",
+      "provider": "Argos OPUS-MT"
+    },
+    "ab8f3c272eda8898e6ce5fabcf4a47b24a989e8886fa74071ee5d02d5f4acf94": {
+      "original": "Stephanie Courtney’s Mom Inspired Her Zany ‘Flo’ Character for Progressive",
+      "translated": "Stephanie Courtney的妈妈启发了她的赞尼 \" 进步的花花样\"",
+      "provider": "Argos OPUS-MT"
+    },
+    "f5e5c548582c65dda528f37da183a68547667a0a9fadcc162bc22e7a35dbf21e": {
+      "original": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates",
+      "translated": "蓝色城市突然缩回其负担得起的住房任务",
+      "provider": "Argos OPUS-MT"
+    },
+    "c29f08f05aedd58d4f0f6672015e59374112d0b22c1d1390629aeb8385b6b21a": {
+      "original": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+      "translated": "古巴正在争取美国对空降警报器和学校钻探器的打击。",
+      "provider": "Argos OPUS-MT"
+    },
+    "629478ae6de8bc477da6105f17044c71fdec40931963bec564028a716f40e135": {
+      "original": "Japan’s Record Budget Could Deepen Fiscal Concerns",
+      "translated": "日本创纪录的预算可以加深财政关切",
+      "provider": "Argos OPUS-MT"
+    },
+    "ec1194f0166344b40cdfda9c26d8c9347d6bc6da34d58c9dcf222a99a8a8a868": {
+      "original": "Opinion | A Broken Juvenile Justice System Led to Jacky Liang’s Murder",
+      "translated": "一个破败的青少年司法制度 导致Jacky Liang被谋杀",
+      "provider": "Argos OPUS-MT"
+    },
+    "57478d00ffd705f3ff0dbc76eee7e4d896367909d63b58f967a285e7478fe7e2": {
+      "original": "His $3.5 Million Montauk House Was Assembled Like an IKEA Bookcase",
+      "translated": "他的350万元蒙陶克家像宜家书柜一样被聚集起来",
+      "provider": "Argos OPUS-MT"
+    },
+    "adca3118302aed05fe32bf2887cf487a4f05383fbe15384014b3d7c347e77c0f": {
+      "original": "News Feed",
+      "translated": "新闻种子",
+      "provider": "Argos OPUS-MT"
+    },
+    "b216ff37210cf5ca7d1de34c9077fd7121ab75dc3210749a594aca4a5ed15a82": {
+      "original": "FT Crossword: Number 18,568",
+      "translated": "FT 横词: 第18,568号",
+      "provider": "Argos OPUS-MT"
+    },
+    "004711478333553c646792b0068249321ef3394b52ae694a0e978413075749df": {
+      "original": "Donald Trump set to impose export controls on AI chips to China",
+      "translated": "唐纳德·特朗普定下对中国的AI芯片实行出口管制",
+      "provider": "Argos OPUS-MT"
+    },
+    "379b8f2298b80bad8f6df680aede6055258ffec33af2266cb0eda97e5563ad5f": {
+      "original": "From The Story of Money: Was Jesus an anticapitalist?",
+      "translated": "从\"钱的故事\":耶稣是反资本主义的吗?",
+      "provider": "Argos OPUS-MT"
+    },
+    "e6f69dcbbb092ae200ead6c7b69ddcda92ad8d6176efdc6aac77cec8220dfb55": {
+      "original": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "translated": "毕马威全球老板批准拯救澳大利亚丑闻的生意",
+      "provider": "Argos OPUS-MT"
+    },
+    "90144fd48d29400ec073fd8a08b46d4916256ed63e9e6eb44000ab5cb8f4f15d": {
+      "original": "BlackRock Smaller Companies Trust Plc - Net Asset Value(s)",
+      "translated": "BlackRock小公司信托公司 -- -- 净资产价值",
+      "provider": "Argos OPUS-MT"
+    },
+    "b685faad31e0986e5a7c8c3e2e4643951c2712cc2578e4758f1ad84dba173ecd": {
+      "original": "Form 8.3 - The Vanguard Group, Inc.: Rotork plc – Company Announcement",
+      "translated": "表格8.3 - 先锋集团公司:Rotork plc - 公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "ee068d42f5ff878ec8cbbbe529700e1e9446cc059bc41ffbf05b2ee2a3d29534": {
+      "original": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "translated": "铜面临3 320亿美元的矿业投资缺口,即使价格下跌",
+      "provider": "Argos OPUS-MT"
+    },
+    "9b9497158c167127c9a7d8cc39613083ec0f49a4aa15fed36e65b00bc262d823": {
+      "original": "Vaporized: America's E-Cigarette Addiction",
+      "translated": "被蒸发:美国\"E-Cigette\"成瘾",
+      "provider": "Argos OPUS-MT"
+    },
+    "e31097d78a278f0ce45f72973e49b8836438b079169f6f53ff16c9940df8a0e8": {
+      "original": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "translated": "Tech CEO的顶级访谈提示:准备好解释你是如何发现AI错误的",
+      "provider": "Argos OPUS-MT"
+    },
+    "9d06762972488dd74326764de30cc13b22ddec0c26bbe674b01706308c63c56a": {
+      "original": "Check out Nomura Holdings, Inc.'s stock price (8604-JP) in real time",
+      "translated": "请检查access-date=中的日期值 (帮助) Nomura Holdings, Inc.",
+      "provider": "Argos OPUS-MT"
+    },
+    "4fdc9950cce1cb6158ef6770294471c9bf0e47c46d56bf8fd377559a25437925": {
+      "original": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "translated": "阿联酋`Spy Sheikh'放弃了特朗普家族提议的秘密银行49%的股权,",
+      "provider": "Argos OPUS-MT"
+    },
+    "ea077aea5820e4e779cd7ba059eab57f03cc8e9eae42220843d6b71ebc86a2aa": {
+      "original": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference",
+      "translated": "OpenAI 在将AI代理的无赖行为与人类干扰联系起来后, 恢复测试实验模型",
+      "provider": "Argos OPUS-MT"
+    },
+    "d01988a3116fb99d19e65b27700ba4ccf49dc147a27012344eca213559f27c5b": {
+      "original": "The Week Ahead: December 24, 2026",
+      "translated": "周前:2026年12月24日 (中文(简体) ).",
+      "provider": "Argos OPUS-MT"
+    },
+    "709c8931aeea9a282707e51dd5f047434e1011cce949c09074c75661b46c641a": {
+      "original": "The Week That Was: December 24, 2026",
+      "translated": "那一周:2026年12月24日",
+      "provider": "Argos OPUS-MT"
+    },
+    "794a69026d7beaa3a243ff75274f18dd462537ffd413635ea2fad190cb0a44cd": {
+      "original": "Latest Videos",
+      "translated": "最新视频",
+      "provider": "Argos OPUS-MT"
+    },
+    "bd0ff827d1cdee9dd528b840aab8bbfd2016a1856ddb6e230ce492e07781965c": {
+      "original": "MacKenzie Sigalos",
+      "translated": "麦肯齐·西加洛斯(英语:McKenzie Sigalos)",
+      "provider": "Argos OPUS-MT"
+    },
+    "d8e6388c6969817ab31a01d8b5b4922c332ea06041d99f3c97367ce0cff4b360": {
+      "original": "CNBC Markets Now: December 24, 2026",
+      "translated": "CNBC市场现在:2026年12月24日",
+      "provider": "Argos OPUS-MT"
+    },
+    "08d27d1818fa0e935d6d55f00f0a4eebb12b4aeee6f3f6d3b249ffa86006a07b": {
+      "original": "Mizuho's Jared Holz talks if there is more upside ahead for the healthcare sector",
+      "translated": "Mizuho的Jared Holz的演讲 如果医疗部门有更大的优势",
+      "provider": "Argos OPUS-MT"
+    },
+    "fa09299c653c07934d3d144abba7d9860bae0da9ecc85f6924ef132cd5596603": {
+      "original": "2027 will likely bring more inflationary pressure to retail shoppers, says Neuberger's John San Marco",
+      "translated": "Neuberger的约翰·圣马可说,2027年可能会给零售商带来更大的通胀压力",
+      "provider": "Argos OPUS-MT"
+    },
+    "cc4678507991d319da706eb71ea8d495a843361d7a220e2cd1f89bc001ca80f2": {
+      "original": "Chip stocks are way oversold, says Yorkville Ives' Dan Ives",
+      "translated": "Yorkville Ives' Dan Ives说,芯片股票已经超额售出",
+      "provider": "Argos OPUS-MT"
+    },
+    "5ed7409b025ddc90f556f0fb8fe88b5edb17319fc37f261a06c7e372fcc01bef": {
+      "original": "After facing eviction, Hong Kong dog shelter secures permission to stay open – for now",
+      "translated": "在面临驱逐后,香港的狗收容所获得继续开放的许可。",
+      "provider": "Argos OPUS-MT"
+    },
+    "f09265a32be0646aa0fe296222f83d2a1aebb3c63f666e9747111ce02a9fc8f7": {
+      "original": "‘100% domestic’ desktop, AI milestones: China’s year in tech breakthroughs",
+      "translated": "\" 100%国内 \" 桌面,AI里程碑:中国技术突破之年",
+      "provider": "Argos OPUS-MT"
+    },
+    "f155744cc7228f5bab1861f7c7d9182588730334b620ca9e4f5026f0e1043f0d": {
+      "original": "On This Day | 5,000 people take to the streets in 1981 Hong Kong Christmas riot – SCMP archive",
+      "translated": "1981年香港圣诞暴动-SCMP档案",
+      "provider": "Argos OPUS-MT"
+    },
+    "eddc3ea5fe4efa534b67e57d8ab6e4e2af2051059139fa125bce53bb58d8ec18": {
+      "original": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
+      "translated": "Tencent在\"生死之争\"中重组了Hunyuan AI团队:来源",
+      "provider": "Argos OPUS-MT"
+    },
+    "f69e077f708190d9eda59ab426fe1f4143c31d628deb9196e395346543c11482": {
+      "original": "Insured but not assured: the high cost of falling ill in Southeast Asia",
+      "translated": "有保险但不能保证:东南亚患病费用高",
+      "provider": "Argos OPUS-MT"
+    },
+    "ff29a1d145d482b282b8d3977ec10f99ebcb4f5ca162efda49ba2752f0f0ad5f": {
+      "original": "Study estimates Venezuela twin quakes killed 5 times more than official toll",
+      "translated": "估计委内瑞拉的两起地震死亡人数是官方死亡人数的5倍",
+      "provider": "Argos OPUS-MT"
+    },
+    "ea4c6ee00be6fb40cf2a3b510c096b6798e2e30f1786caadcfba67715ec84185": {
+      "original": "Lavish China dowry of 5 flats, 2 cars, 3kg gold, US$300,000 cash sparks hilarity online",
+      "translated": "Lavish China的嫁妆 有5个平地,2个汽车,3公斤黄金,30万美元的现金火花在线",
+      "provider": "Argos OPUS-MT"
+    },
+    "d2eee8793e796a5c88e654caabf3dc18a6c1d2aaa64c36aae2756a97fc0ec495": {
+      "original": "Argentina’s Milei bets on Trump ties to ‘recover’ Falklands from UK",
+      "translated": "阿根廷的麦莉赌特朗普与英国的福克兰群岛的“复苏”关系",
+      "provider": "Argos OPUS-MT"
+    },
+    "48a16e4c653349d955f203b201875ad7028b9e37226cd4b5d7a18a51c0f0be00": {
+      "original": "Hong Kong’s strong IPO market driving investment bank hiring spree: recruiter",
+      "translated": "香港强大的IPO市场驱动投资银行的招聘:招聘者",
+      "provider": "Argos OPUS-MT"
+    },
+    "5b0a024c2b7a5bc9c5c17f42f45497441ba3c4abecfe557196e31d584e12a81a": {
+      "original": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+      "translated": "2026年的战争如何重塑了中国未来一年的军事战略",
+      "provider": "Argos OPUS-MT"
+    },
+    "652740732267b12a95ea46fd9ba46865e311a05c96897527648140b1f0f448df": {
+      "original": "Opinion | Hong Kong’s child protection reforms are a start, not the finish line",
+      "translated": "香港的儿童保护改革是一个起步,不是终点",
+      "provider": "Argos OPUS-MT"
+    },
+    "fa3d849a08c4623dd1a5e578f301cb094ad39e206954f942db50618404845a53": {
+      "original": "China’s Liaoning province proposes 1,350km inland waterway after Pinglu Canal",
+      "translated": "中国辽宁省在平卢运河后提出1,350公里内河航道",
+      "provider": "Argos OPUS-MT"
+    },
+    "62f5676d0554d4070a8de0d5691377b35167780dc50c5abae1eb64e7a2ecebed": {
+      "original": "Inspired by Koreans, Christian group brings ‘Jesus Birthday Market’ to Hong Kong",
+      "translated": "受韩国人启发, 基督教团体将「耶稣生日市场」带到香港,",
+      "provider": "Argos OPUS-MT"
+    },
+    "c694bb5749eeaf985bc4c729612f3701856dfc0084cc0dd31bca8caa01dacdda": {
+      "original": "India’s ‘manual scavengers’ face deadly hazards in illegal sewer cleaning",
+      "translated": "印度的\"人工拾荒者\"在非法下水道清洁中面临致命危险.",
+      "provider": "Argos OPUS-MT"
+    },
+    "484db5123c86cfa7c3f6e3d10e46b8ff487e95ef3a289b029f48e7227bf1908d": {
+      "original": "V Stock Price | Visa Inc. Cl A Stock Quote (U.S.: NYSE)",
+      "translated": "V Stock Price QQ Visa Inc. Cl A Stock Quote (美国:NYSE) 互联网档案馆的存檔,存档日期2013-12-21.",
+      "provider": "Argos OPUS-MT"
+    },
+    "3fef072da0adc38f50976b25ccfa6ee1cedb748f4e39b660d94dc5d19e8beeca": {
+      "original": "NIO Inc. ADR rises Thursday, outperforms market",
+      "translated": "NIO Inc. ADR起步 周四,超市",
+      "provider": "Argos OPUS-MT"
+    },
+    "400423a114a4bb74fbe918809ee4c6e4f4d766a68f3080e4f3759c5f62a25631": {
+      "original": "AMC Entertainment Holdings Inc. Cl A stock outperforms competitors on strong trading day",
+      "translated": "AMC娱乐控股公司 Cl A股票在强劲的交易日上超越竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "fb0d6c007d17db99a5346a03f1368b4d7a92455e8457fac94a9ca9192a46dcbb": {
+      "original": "Aurora Cannabis Inc. stock rises Thursday, outperforms market",
+      "translated": "奥罗拉大麻股份有限公司的股票在星期四上升,业绩高于市场",
+      "provider": "Argos OPUS-MT"
+    },
+    "6b40f5fc0aa736538c3682e42f7c854236e693e783a2eff75dce8b17039f2080": {
+      "original": "DaVita Inc. stock outperforms competitors on strong trading day",
+      "translated": "DaVita股份有限公司在强劲交易日的股票业绩优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "853575fae06c70bc9bf7c3b589ff3440f8684347a39dd46b68f134906e8658d8": {
+      "original": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "translated": "我是一个不受欢迎的同工的秘密圣诞老人。 我是否要给他买一本25美元的“如何赢得朋友和影响人民”的拷贝?",
+      "provider": "Argos OPUS-MT"
+    },
+    "3711d42289b6b20f7f76fd882012a2d30ec2b11e1378fd5eed686f40f7b8a615": {
+      "original": "INVESCO Ltd. stock outperforms competitors on strong trading day",
+      "translated": "INVESCO有限公司的股票在强劲的交易日中超过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "84d58ba2db0d680d0f2d50fb5a4ed360d6ffd315a4974c83000895218181674f": {
+      "original": "General Mills Inc. stock outperforms competitors on strong trading day",
+      "translated": "General Mills Inc. 股票在强劲的交易日上超越竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "290db6b9eeb430ca42f0cca64b4acfc612262b7421031342dd4fd2eb86acb918": {
+      "original": "Halliburton Co. stock outperforms competitors on strong trading day",
+      "translated": "Halliburton公司股票在有力的交易日上超过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "33d0c9b610fb8d71cf8f6812c6e303f8bebc811b104d1b40fafd5f7ad0bc6778": {
+      "original": "W.R. Berkley Corp. stock outperforms competitors on strong trading day",
+      "translated": "W.R. Berkley公司的股票在强劲的交易日中超过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "06b25435b97504b28f642653f6bf25ce197833ae8dbe022688c7146cf18d1ccc": {
+      "original": "Ameren Corp. stock outperforms competitors on strong trading day",
+      "translated": "Ameren公司股票在强大的交易日上超过竞争对手",
+      "provider": "Argos OPUS-MT"
+    },
+    "71bf3d0dc94b122ad00e133f31dd7df01f5609e1e78f4c5f12903dd5c9eb871d": {
+      "original": "VeriSign Inc. stock outperforms competitors on strong trading day",
+      "translated": "VeriSign股份有限公司在强有力的交易日的股票业绩优于竞争者",
+      "provider": "Argos OPUS-MT"
+    },
+    "4a8f134a7b08863adb1d2cb722b854907fe819004c80ed47307ccc6650e06763": {
+      "original": "Uber founder sends Elon Musk a rare message",
+      "translated": "Uber 创建者向 Elon Musk 发送一个罕见的消息",
+      "provider": "Argos OPUS-MT"
+    },
+    "9f84b81e9b12aac422663c85a178a5ef30cffcd41b3374ad61a4216ec4a180b0": {
+      "original": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+      "translated": "5种股票 让你在未来5年里发财",
+      "provider": "Argos OPUS-MT"
+    },
+    "2b5d23e6a5770a5c591c4933ba54b1d0b6247c29a48c09c61bfebf9166d5784c": {
+      "original": "Tradr 2X Short SNDK Daily ETF (SNDQ) Stock Price, News, Quote & History",
+      "translated": "Tradr 2X Short SNDK Daily ETF (SNDQ) 股票价格,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "c6b9f16e2188fd2857ebaf2efbde5bfc61bb3fc1df994f5611ed55f603a84287": {
+      "original": "BLOOM ENERGY CORP (BE.NE) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "BLOOM ENERGY CORP (BE.NE) 季回图 - 雅虎财经 - 雅豪! 加拿大财经",
+      "provider": "Argos OPUS-MT"
+    },
+    "04ddd30cc3c7383a9c3431e93179fc5fca0f563d590ea5195402a6e5aa4fcc26": {
+      "original": "Quanta Services Inc (QAA.HM) Stock Major Holders",
+      "translated": "Quanta服务公司(QAA.HM)",
+      "provider": "Argos OPUS-MT"
+    },
+    "b608ed4697ee8567403f23dee0988fe83f7cbe98346283cfa2196196e17b0e6a": {
+      "original": "UnitedHealth Group Incorporated (UNH.SW) Seasonal Returns Chart",
+      "translated": "联合健康集团公司(UNH.SW)季节性回归图",
+      "provider": "Argos OPUS-MT"
+    },
+    "89875cf3878366be857d7501bd4d6c71344b5da08c0fbf2f3ff271689a7c0b88": {
+      "original": "UnitedHealth Group Incorporated (UNH.SW) Stock Earnings Call Transcripts",
+      "translated": "联合保健集团公司(UNH.SW)",
+      "provider": "Argos OPUS-MT"
+    },
+    "3a7ec7066f86a9b730a6a8c86dea36123a3309a2e79b4fcf46a15d0c7596eaf1": {
+      "original": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
+      "translated": "Broadcom `Safest' Bet 这名分析师选择Bloom能源作为他2027年的“单一最佳思想”",
+      "provider": "Argos OPUS-MT"
+    },
+    "f8cbf06e2961213b79680c534b024f29004cc569a3df015d2e8aa36b921d98f4": {
+      "original": "Canadian Tire Corporation, Limited (CTC-A.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "加拿大轮胎公司有限公司(CTC-A.TO) 股票价格,新闻,引文和历史 - Yahoo! Financial Canada",
+      "provider": "Argos OPUS-MT"
+    },
+    "89c8f59e588b8c00e374cee966c9c2ffa8211b14fba097316918ec6bfb770a44": {
+      "original": "Jersey Mike's Subs Inc. (JMKE) Stock Price, News, Quote & History",
+      "translated": "Jersey Mike's Subs Inc. (JMKE) 股票价格,新闻,引文和历史",
+      "provider": "Argos OPUS-MT"
+    },
+    "70b84fb9315d116bae6fb427df26e31023e82e69f655dba032fa2939b6162564": {
+      "original": "Amcor PLC (4850.HA) Stock Earnings Call Transcripts",
+      "translated": "Amcor PLC (4850.HA) 股票收益呼叫记录",
+      "provider": "Argos OPUS-MT"
+    },
+    "542e734492506be04f7a12736720d894c14b099ec52ed7a01d6b091a55a96fc4": {
+      "original": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+      "translated": "华尔街更高,美元跌出特朗普 签署芯片镇压",
+      "provider": "Argos OPUS-MT"
     }
   }
 }
