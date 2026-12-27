@@ -20088,6 +20088,461 @@
       "original": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll. - Yahoo! Finance Canada",
       "translated": "卡车司机一直在等待电动半音。 现在特斯拉的车已经准备好了。 - Yahoo! Finance Canada",
       "provider": "Argos OPUS-MT"
+    },
+    "b8b57565a44f4fa3784524828bea084f65d43c98ebfb85841dd9daa084581185": {
+      "original": "Tatyana Tarasova, coach of many Olympic champions, dies at 79",
+      "translated": "许多奥运冠军的教练塔蒂亚娜·塔拉索娃在79岁时去世.",
+      "provider": "Argos OPUS-MT"
+    },
+    "a31f6506ba59956184341c2bbe659f7f63b040453fdedbd0b73b01fa3987fdc6": {
+      "original": "Israel's central bank governor to step down early in March after eight years",
+      "translated": "以色列中央银行行长八年后三月初下台",
+      "provider": "Argos OPUS-MT"
+    },
+    "a58bc20c115add2e440dd6def8c8808fc63342761bcd954e6f8f63e2f41ce216": {
+      "original": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+      "translated": "11人死于也门沙特罢工 胡塞电视台报道",
+      "provider": "Argos OPUS-MT"
+    },
+    "fb12288e3b670955f497157b9cb364bd43b7c94c15ce5101a6624b2525fe9fa8": {
+      "original": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "translated": "以色列在杀害真主党军事指挥官之后,向黎巴嫩东部发动了攻击浪潮。",
+      "provider": "Argos OPUS-MT"
+    },
+    "4693295227403fcf14f53ff690bbf996d35943080447dbb799d143a36a77364f": {
+      "original": "Vodafone says it was hit by cyberattack before Christmas",
+      "translated": "Vodafone说圣诞节前被网络攻击",
+      "provider": "Argos OPUS-MT"
+    },
+    "ffc65c140bda768ecfccfd57b4b3465258bd3dd2fcbc2d14ba1c4b5bcdfbe14e": {
+      "original": "Haiti omits former president from candidate list for 2027 presidential election",
+      "translated": "海地在2027年总统选举候选人名单中省略前总统",
+      "provider": "Argos OPUS-MT"
+    },
+    "f3a14fd4171cc34f268f24bc336c5f5f2babb45f9548ef124269d1f20341ed7a": {
+      "original": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "translated": "在与伊朗支持的民兵关系日益紧张的情况下,伊拉克任命新的军事指挥官",
+      "provider": "Argos OPUS-MT"
+    },
+    "02a9adcd8f2d68bcd9cdb112e6e3e99d1c270f42724136ee807918b0050a8bcb": {
+      "original": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+      "translated": "斯洛伐克总理菲科前往莫斯科与普京会谈,",
+      "provider": "Argos OPUS-MT"
+    },
+    "618839a1ae22631caf16a7cfaf92e8bec9df1712b9d9a098497f9521412d2660": {
+      "original": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+      "translated": "在喀麦隆的说唱歌手演唱会上 至少有21人死亡",
+      "provider": "Argos OPUS-MT"
+    },
+    "aa3e457719869a46ae654ea22ce54f01296fd73cf7e5cb91e46ebdba196a9cb0": {
+      "original": "At least 21 killed in Cameroon stadium crush ahead of concert",
+      "translated": "喀麦隆体育场至少21人死亡 在音乐会前的粉碎",
+      "provider": "Argos OPUS-MT"
+    },
+    "210fe30842954b498bc55fa168a3ae901affe6780be78cb1a6bb9076198132d4": {
+      "original": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+      "translated": "Zelenskiy说,乌克兰第一次只使用国内导弹打击俄罗斯。",
+      "provider": "Argos OPUS-MT"
+    },
+    "0e84b83067ffd4d17c17de04383d3bf6efbb465c36ba454dbf0126686aa356f3": {
+      "original": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+      "translated": "PODCAST:乌克兰停战结束,美国军舰离开古巴和俄罗斯最寒冷城市的信使",
+      "provider": "Argos OPUS-MT"
+    },
+    "f1b7b56caa0e314ae439993d97a23d235fa5fab1ceaa0fa5099e1772c3c8d369": {
+      "original": "Islanders look to shake off loss as rested Senators visit",
+      "translated": "参议员来访时 岛民希望摆脱损失",
+      "provider": "Argos OPUS-MT"
+    },
+    "92c5ae8b260b154bc05483dd7b657466819eda5095b3f6c2f67d6cbeeb2a2826": {
+      "original": "Too soon to blame Russia for blast: Serbia's presidential frontrunner",
+      "translated": "塞尔维亚的总统前锋,",
+      "provider": "Argos OPUS-MT"
+    },
+    "0739e26e95504ed3f387fb31b53324c9209dc307167eabd9e2507c72fecdfe05": {
+      "original": "GOP Senator Makes Case for Sanctions on Cuba, Israeli Protests",
+      "translated": "GOP 参议员提出制裁古巴的理由,",
+      "provider": "Argos OPUS-MT"
+    },
+    "80b41e4334fd26bfbb9da2c76f3cdd9a23cedbf3f7f700bb193ce89d6d420016": {
+      "original": "Byron D Finn, Carmichael's Cashway Pharmacy Inc: Profile and Biography",
+      "translated": "拜伦·D·芬恩,卡迈克尔的凯许威药业公司:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "db8469d7e904caf75d90111cacb170875feb9ff23645872caadc60e2a7e9894c": {
+      "original": "Diego Sanchez Sanudo, Nationwide Laboratory Services Inc: Profile and Biography",
+      "translated": "迭戈·桑切斯·萨努多,全国实验室服务公司:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "a02913b9a5ce72917d49c1b8c2f4ddddc5e34d8a1321b5aaff2bcf8674cf6fcf": {
+      "original": "John Turnbull, Innovation Sports Inc: Profile and Biography",
+      "translated": "约翰·特恩布尔,创新体育公司:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "45bc94f06e4008c995005bd54c0243217fb258fb65d4333c2f4e5a3f0e600d70": {
+      "original": "Il Jung, Miwon Commercial Co: Profile and Biography",
+      "translated": "Il Jung, Miwon商业公司:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "0212549bf1991a0df07a3a8176e0b28bff9ee20b78ceb3a68186d19db2b4ce62": {
+      "original": "Houthi Missile Attack Kills Two People, Injures Dozens in Riyadh",
+      "translated": "胡塞导弹袭击在利雅得杀死两人,数十人受伤",
+      "provider": "Argos OPUS-MT"
+    },
+    "ace536351c98761a1b766f948b6a1dc752c5bdabfbe74fe49575eef5d070c0dc": {
+      "original": "Cabot Expls Ltd",
+      "translated": "Cabot Expls有限公司",
+      "provider": "Argos OPUS-MT"
+    },
+    "a50d86659a1d0ecab0c4a10a3a2155191b817305f9fbc73c878b9d0e20a73b00": {
+      "original": "Michael Jaffe, Skymad Technology Corp: Profile and Biography",
+      "translated": "Michael Jaffe, Skymad科技公司:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "fe1d60b1a47ea2cef0e85360a70dc4a09ed62fd95326a193499c8e09ccc48f9b": {
+      "original": "Paolo A DiVincenzo, Arcametrics Systems Inc: Profile and Biography",
+      "translated": "Paolo A DiVincenzo,Arcametrics Systems Inc:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "01ebba1c318ad7e0e64fc2d650b9258180d9529be201a4c193398740a2646e88": {
+      "original": "Paul Dunn, 3w Cyber Logistics Inc: Profile and Biography",
+      "translated": "Paul Dunn, 3w 网络物流公司:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "4a5b628ec5f85d7e99b3d710cb8200c83ef5962f397ea7f35e6fae65875f9cea": {
+      "original": "Timothy O'Leary, Professional Nursing Personnel Pool: Profile and Biography",
+      "translated": "Timothy O'Leary,专业护理人员人才库:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "45d347b1f7aae31b245a3efeb4c75c31353c9d0fcb1dcc69c0a6ea95c9095b84": {
+      "original": "Cathy Smith, In-Touch Survey Systems Inc/Old: Profile and Biography",
+      "translated": "Cathy Smith,In-Touch勘测系统公司/老:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "04b6c9f5ac880a83d17c66202cf811b2a1832e07fd20f74335dc3615982dc39d": {
+      "original": "Joshua Steirman, Maine Health & Higher Educational Facilities Authority: Profile and Biography",
+      "translated": "Joshua Steirman,缅因州卫生和高等教育设施管理局:简介和传记",
+      "provider": "Argos OPUS-MT"
+    },
+    "f561fb7d34ecd564eec2aab9be520dd7ae4d60ae7051dc096cb73d580e559e3a": {
+      "original": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+      "translated": "以色列杀害真主党指挥官作为中东部紧张局势的火焰",
+      "provider": "Argos OPUS-MT"
+    },
+    "34b01fd32c73672fc5155cdca43c7d9bdd6dc768d348f68401d559056482edb3": {
+      "original": "U-Seong Shin, Harim Holdings Co Ltd: Profile and Biography",
+      "translated": "吴世新,哈林控股股份有限公司:简介与传记.",
+      "provider": "Argos OPUS-MT"
+    },
+    "2b6692a8a1377090a11b0e0b8a2d7ddcb6bb1b28c59788c672c9f4afdc8e36c8": {
+      "original": "How Democrats Plan to Turn Trump’s Presidency Upside Down",
+      "translated": "民主党人如何计划让特朗普总统下台",
+      "provider": "Argos OPUS-MT"
+    },
+    "055054ae52c697202dfc51b5fa9457231ef0f0f745a4405533694af982b2bdea": {
+      "original": "Opinion | A Golden Age for Americans in Their Golden Years",
+      "translated": "美国人黄金时代的黄金时代",
+      "provider": "Argos OPUS-MT"
+    },
+    "bb0dc0448d67b079ff1aecf50a6ec850e7d1554b250f7bb1c375b07d2b44cc54": {
+      "original": "Opinion | New Peril for Latin America’s Dictators",
+      "translated": "拉丁美洲独裁者的新危险",
+      "provider": "Argos OPUS-MT"
+    },
+    "da21c84be34e9e1b4934a0efa1dc5b527d7ecb8692a1f3a7d4bd2dd07ac63c00": {
+      "original": "Washington Is Anything but Quiet Ahead of Christmas",
+      "translated": "华盛顿是任何事情,但安静的圣诞节前",
+      "provider": "Argos OPUS-MT"
+    },
+    "58e5796f192d17f1730c34b86553f3bcd03f15eb19ecbb89dcfaea54f4eb2d0b": {
+      "original": "Canada Wholesale Sales Estimated to Have Risen in November",
+      "translated": "《加拿大批发销售估计11月上升》",
+      "provider": "Argos OPUS-MT"
+    },
+    "a47a77fd22c1f668d541aa11d75ef6085353811e2459197ed349dc1628d4bf82": {
+      "original": "‘Werwulf’ Review: Robert Eggers’s Gothic Gorefest",
+      "translated": "\" Werwulf \" 评论:罗伯特·埃格尔斯的哥特式歌舞剧",
+      "provider": "Argos OPUS-MT"
+    },
+    "ec97303c1ecb58b2ec3bc7f5b94c04e224528bc70afb6d79196dc7233d7f9d15": {
+      "original": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
+      "translated": "Megacap Tech Stocks Are Back on Top. 只是不要叫他们伟大七。",
+      "provider": "Argos OPUS-MT"
+    },
+    "7c71566103b1851fc423a4d9f4ef7594bd836e4b86ffeb367a131afae20d675c": {
+      "original": "Opinion | Independents Deserve a Voice in U.S. Politics",
+      "translated": "美国政治中的独立之声",
+      "provider": "Argos OPUS-MT"
+    },
+    "951ab0cc4f10c32f9dc22686d6db6639f7ce02c2ed4413cf1a2f60f1ba54cb07": {
+      "original": "Opinion | Our Income Taxes That Aren’t Income Taxes",
+      "translated": "我们的所得税不是所得税",
+      "provider": "Argos OPUS-MT"
+    },
+    "c250de59d5d8b6d9f13f33d7116877889924251604c07d7aa19b96fb864f1e72": {
+      "original": "Opinion | Who Knows What’s Middle Class Anymore?",
+      "translated": "“谁知道中产阶级是什么?",
+      "provider": "Argos OPUS-MT"
+    },
+    "89b462e0450139719334b67825fb2edb8550407c3eec375272c687a1e3666c69": {
+      "original": "Opinion | Riyadh Sets Its Own Policy",
+      "translated": "《利雅得意见》确定自己的政策",
+      "provider": "Argos OPUS-MT"
+    },
+    "bf9626530c91e25770defc5fc2df8236f909b6b9a8614ff4746b522c6110c911": {
+      "original": "Opinion | The Marxist Approach to AI",
+      "translated": "对大赦国际的马克思主义态度",
+      "provider": "Argos OPUS-MT"
+    },
+    "71cf09051283d775492ebd713801c0d4a0f30b51dfe2a565c28a7bd4a2de2473": {
+      "original": "U.S. Stocks Fall as AI, War Worries Return",
+      "translated": "美国股票跌落为AI,战争烦恼回归",
+      "provider": "Argos OPUS-MT"
+    },
+    "8ad87c9f7bbcc60a302525aa36a76437fbb9a915727ce09f6f0827430ec346ea": {
+      "original": "AI debt insurance surges to record level",
+      "translated": "AI 债务保险激增到创纪录的水平",
+      "provider": "Argos OPUS-MT"
+    },
+    "b7e16844d7b36c2c93fbfd4ad2dfda0105033524a1d84c35ef71b0fc80560b13": {
+      "original": "Kremlin’s war against Ukraine spills across Nato borders",
+      "translated": "克里姆林宫对乌克兰的战争横跨纳托边境",
+      "provider": "Argos OPUS-MT"
+    },
+    "49258053161ac7a6ac985553aabd1f48e1bc09a2961caab5ff81b7979cf49db3": {
+      "original": "MISSION SUCCESS: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch",
+      "translated": "任务SUCCESS:火箭实验室关闭 2026年破纪录 105次电子发射",
+      "provider": "Argos OPUS-MT"
+    },
+    "cc37e86ef32cf464498ad9195cd4a7e523fb02be8c89cd0afe55febec77ee99b": {
+      "original": "Unlimit Group A/S: Nedjusterer forventningerne til 2026 – Company Announcement",
+      "translated": "无限制集团A/S:2026年之前的耐德军发明家 – 公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "eeb39c6b1b9382d301078d690e892cd509490f2f0ae647b828188d3357c0c507": {
+      "original": "Serbs vote for president to succeed Vučić in new political era",
+      "translated": "在新的政治时代,塞族人投票支持总统接替武契奇",
+      "provider": "Argos OPUS-MT"
+    },
+    "0160c40d98ea4a1e93de0e2ce0d5bdd6e573fd14e11125351f78da753aa60dd5": {
+      "original": "Hydropower crunch opens new faultline in US-Canada relations",
+      "translated": "水力发电紧缩开启了美加关系的新断层",
+      "provider": "Argos OPUS-MT"
+    },
+    "2e93ca495cc8c30b4c446582526f9be60837bcee63de78937c7a85f43ab4c2d5": {
+      "original": "What if we all lived to 120?",
+      "translated": "如果我们都活到120岁呢?",
+      "provider": "Argos OPUS-MT"
+    },
+    "d0fb42d70dfdf9567d2f46cb4be97b941adc46c6de2053f235026c80fc6df319": {
+      "original": "LUNAR NEW YEAR: STEP INTO THE YEAR OF THE GOAT WITH DR. MARTENS – Company Announcement",
+      "translated": "新年:与Martens博士一起步入山地之年 -- -- 公司公告",
+      "provider": "Argos OPUS-MT"
+    },
+    "6c4a1eade0ff5ff5862b98bfd434dd874f0bd2c3905c8bd1c64b079c510ace78": {
+      "original": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+      "translated": "以色列杀害真主党指挥官,作为反对Eisenkot政府的抗议信号弹",
+      "provider": "Argos OPUS-MT"
+    },
+    "2b33ce7f63d5338fa6b672b32c910e780dc289ed5b853150ac488c40cbf4f2bf": {
+      "original": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+      "translated": "圣诞老人集会希望与芯片出口问题相冲突,我们如何定位我们的组合",
+      "provider": "Argos OPUS-MT"
+    },
+    "e8db65033ebf71312942ec1c6680d3f14dc890866d8c583a012198eda9432b61": {
+      "original": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
+      "translated": "我和一千多名孩子一起工作过,",
+      "provider": "Argos OPUS-MT"
+    },
+    "d5024491fec61ac8903f57d5e0037ca730837ed535222a19755c71c6b88f929c": {
+      "original": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "translated": "伊朗的核活动比以前强,",
+      "provider": "Argos OPUS-MT"
+    },
+    "1947fae0b16218b924ce30a9327345efe023edd93895c33eef83785bdcfefd6f": {
+      "original": "China completes U.S. trade barrier probes, holds back findings",
+      "translated": "中国完成美国贸易屏障探测 阻碍发现",
+      "provider": "Argos OPUS-MT"
+    },
+    "1bd51d8c216f2b50dffcb23ad4078cfb4342e3a5adf116be9672c5079e472d88": {
+      "original": "Israeli military kills Hezbollah commander, group says",
+      "translated": "以色列军方杀害真主党指挥官,",
+      "provider": "Argos OPUS-MT"
+    },
+    "02be9f3fb1e4358613f951c3996bec10112b489cbfce1b5525b8aebb74998374": {
+      "original": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "translated": "中国的外观车 迫使西方的汽车制造商 在两条战线上打斗",
+      "provider": "Argos OPUS-MT"
+    },
+    "5e875bc90a3601477b5edf4d7640cbf77483971b3735facb115b3125add68c49": {
+      "original": "Shopify",
+      "translated": "购买( S)",
+      "provider": "Argos OPUS-MT"
+    },
+    "8599dda8e8007b1ba22df90602a29ddaaea236496e3f8c00495be6dc5782b1f3": {
+      "original": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+      "translated": "英国移动巨头Vodafone表示其数字业务受到网络攻击,",
+      "provider": "Argos OPUS-MT"
+    },
+    "26aa274d820fc74b2605d4d67d852f6ff615ff791eccede26bed8e6b8b5b2c7c": {
+      "original": "Russian attacks kill 12 in Ukraine as European nations report drone crashes",
+      "translated": "当欧洲国家报告无人机坠毁时,俄罗斯的攻击在乌克兰造成12人死亡",
+      "provider": "Argos OPUS-MT"
+    },
+    "5e1f4c07b963352ad0b260b7e51688a7213fe94fd6bcb85b13b7854ff1696ff2": {
+      "original": "The changing art of social drinking",
+      "translated": "社会饮酒艺术的改变",
+      "provider": "Argos OPUS-MT"
+    },
+    "4872d52645a1e0820808280abd1c1244ae00fb3298c39489213ce6da7769dc45": {
+      "original": "At least 21 killed in Cameroon crowd crush before French rapper’s show",
+      "translated": "在法国说唱歌手出道前,",
+      "provider": "Argos OPUS-MT"
+    },
+    "02ca2ae0c01944ae8b0a85434b78a761a98f89b073c5651bc7cb7a8675029f81": {
+      "original": "Flat fire linked to electric hot-water bottle sends Hong Kong couple to hospital",
+      "translated": "连着电热水瓶的火把香港夫妇送去医院",
+      "provider": "Argos OPUS-MT"
+    },
+    "fa62fca3eaf6296f75734bfa81194d4eb8ce8cab548ea68217c22aeb53515a09": {
+      "original": "Rublev and Bublik lead Team World to glory at tennis event ahead of Hong Kong Open",
+      "translated": "Rublev和Bublik带领球队世界在网球赛事上荣耀 领先于香港公开赛",
+      "provider": "Argos OPUS-MT"
+    },
+    "10f32bd2c10b9819c1b30842f81ff1d955e542510cf8578d1cba52f82a79e5e4": {
+      "original": "Just 10 pull-ups? US Navy Seal’s fitness test goes viral on Chinese social media",
+      "translated": "只有10个拉力? 美国海军印章的健身测试在中国社交媒体上传播",
+      "provider": "Argos OPUS-MT"
+    },
+    "cf0f6d6546a5de8dc688a011a28ee2f4fec0fea1c6ca6f0a6fc1f914fd9c95fc": {
+      "original": "Hong Kong police investigate suspected cigar bar burglary in Central",
+      "translated": "香港警方在中央调查疑似雪茄酒吧盗窃案",
+      "provider": "Argos OPUS-MT"
+    },
+    "fbe3747c2338d6a2a6488b3e62e762f749b96f5383b6c63b90638655ec7ba939": {
+      "original": "How China is boosting combat edge with new PLA joint drill data-sharing system",
+      "translated": "中国如何用新的解放军联合演练数据共享系统推进战斗边缘.",
+      "provider": "Argos OPUS-MT"
+    },
+    "4ce3989265b0183491303f8c18b6d2443c659fa8880ca9025de8f9a9a76e772b": {
+      "original": "‘Very difficult’: young Chinese find FIRE dreams out of reach as markets dip",
+      "translated": "`非常困难':年轻的中国人发现FIRE梦想在市场下滑时遥不可及",
+      "provider": "Argos OPUS-MT"
+    },
+    "296aebb546be006a5f6874b733b74f9849a4f1d498d7765fdc95508e734baa71": {
+      "original": "2 riders saddle up to save 27-year-old horse as Hong Kong riding school folds",
+      "translated": "2个骑手上马 省了27岁的马 香港骑马学校的折叠",
+      "provider": "Argos OPUS-MT"
+    },
+    "920030481715fbf03af1b64fc47e8aff954d464d437ba88c7b3ded708e970193": {
+      "original": "Nepal helicopter crash kills 4",
+      "translated": "尼泊尔直升机坠毁事件4人丧生",
+      "provider": "Argos OPUS-MT"
+    },
+    "d6b6776e62ce3c11505395da6a0ba3fcce9e110f1353a554621d98dc8b7c167a": {
+      "original": "Form, future of Yang Hansen in NBA spark debate after Portland Trail Blazers lose",
+      "translated": "形式,未来 杨汉森在NBA的火花争论 波特兰拖拉机战败后",
+      "provider": "Argos OPUS-MT"
+    },
+    "ce8ed7139286a61e0f4d9827a512ffe820637c7b30140abd38f84f7962efceb6": {
+      "original": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "translated": "为何历史让股市在2027年有74.1%的回升机会?",
+      "provider": "Argos OPUS-MT"
+    },
+    "6e3d4780da9f1291a96803c67f74991c8062528fcd99aaccd7dfb7d1fb3dd501": {
+      "original": "WSJ Opinion: The Hits of 2026",
+      "translated": "WSJ 意见:2026年的点击量",
+      "provider": "Argos OPUS-MT"
+    },
+    "67c6c15cd18c56fa5d40f4a6c708546b052a1c8b0fe575bc7f8035d6b5aabdf7": {
+      "original": "WSJ Opinion: Trump’s Long Foreign Policy To-Do List",
+      "translated": "WSJ 意见:特朗普长期外交政策待办清单",
+      "provider": "Argos OPUS-MT"
+    },
+    "dd699b98f3b6339167733dd13ed09830220f5c3ff56143e984abe5d5f20f9a71": {
+      "original": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "translated": "华尔街大年末担忧:圣诞老人会连续四年跳过城镇吗?.",
+      "provider": "Argos OPUS-MT"
+    },
+    "17fef064662c79d1011ceb54a87df4463e2e70a751a684ba29d2c438ddc9a1a6": {
+      "original": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "translated": "但这两个热门部门是另一个故事。",
+      "provider": "Argos OPUS-MT"
+    },
+    "0b08af99c162cb4c4b395170ac49c0ef648e4a5c3f5cf8972883abe92470f4cb": {
+      "original": "ICRL | Inpoint Commercial Real Estate Income Inc. SEC Filings",
+      "translated": "ICRL 高级商业房地产收入公司",
+      "provider": "Argos OPUS-MT"
+    },
+    "3d63ed265125d0ee378ad9e79afa7bbf5c3748f4a1c782ef22d7849ed47c00ef": {
+      "original": "MarketWatch",
+      "translated": "市场观察",
+      "provider": "Argos OPUS-MT"
+    },
+    "c4a94088abb81af37a1e49ceaf56fecfa4ea4db35ab1c66e88d909bd690b1d83": {
+      "original": "Netflix customers want answers after NFL Christmas mess",
+      "translated": "Netflix的客户在NFL圣诞乱七八糟后想要答案",
+      "provider": "Argos OPUS-MT"
+    },
+    "2bccc46ae8c8577be2eee67a99a59175df674bb49156313f5390dbf364f46b14": {
+      "original": "FNV Feb 2027 210.000 call (FNV270219C00210000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "FNV Feb 2027 210 000电话(FNV270219C0021000) 季节性回归图 - 雅虎财经 - 雅豪财经! 加拿大财经",
+      "provider": "Argos OPUS-MT"
+    },
+    "717861ba2dcf9940d8ff5231cef8608539cb1f7795665c92bc59829860c19cf0": {
+      "original": "STX Dec 2026 547.500 put (STX261231P00547500) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "STX Dec 2026 547.500 pet (STX261231P0057500) 季节性回归图 - 雅虎财经 - 雅胡财经! 加拿大财经",
+      "provider": "Argos OPUS-MT"
+    },
+    "e929dc232774b629547f1a46f05ad091c9ddf3577c4ba953d7813d94f34513f9": {
+      "original": "AGQ Dec 2026 33.500 put (AGQ261231P00033500) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "AGQ Dec 2026 33.500 pet (AGQ 261231P00033500) 季节性回归图 - 雅虎财经 - Yahoo! Finance Canada",
+      "provider": "Argos OPUS-MT"
+    },
+    "c952975c4890fcf5c03149241153b48323ecf26fd583a57582ebdc25332fd245": {
+      "original": "KHC Jan 2029 37.500 call (KHC290119C00037500) interactive stock chart - Yahoo Finance UK",
+      "translated": "KHC Jan 2029 37.500呼叫(KHC290119C00037500) 互动股票图 - 雅虎财经 - 英国",
+      "provider": "Argos OPUS-MT"
+    },
+    "5553a41774848312ee981f8023b03f7dcbf034b598336da71311c44834a4db6b": {
+      "original": "KSS Feb 2027 21.000 call (KSS270219C00021000) Seasonal returns chart - Yahoo Finance UK",
+      "translated": "KSS Feb 2027 21.000 呼叫 (KSS270219C000021000) 季回图 - Yahoo Financial UK",
+      "provider": "Argos OPUS-MT"
+    },
+    "9d85b420963e71d51540127f6ec0acfbfca5fb8736cfe87f726e6ea7daf525f0": {
+      "original": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+      "translated": "特朗普的指数式股票获胜,因为他的名牌品牌损失了30亿美元:日记图",
+      "provider": "Argos OPUS-MT"
+    },
+    "03fa07e688fc5e10c972f8278fd0c65a457ec9bd4a58fe537f55f88e9e73a503": {
+      "original": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - Yahoo Finance Singapore",
+      "translated": "随着数据中心反斜增长,OpenAI和Anthropic Are向社区管理人员提供大笔薪水,以引起对Assuage的关注-Yahoo Financial Singapore",
+      "provider": "Argos OPUS-MT"
+    },
+    "504af438ea1d632d96f876086fdc77c83b53dec9bd4d6c8d24397d54f9eb4517": {
+      "original": "IBIT Dec 2026 35.500 call (IBIT261228C00035500) interactive stock chart - Yahoo Finance UK",
+      "translated": "IBIT Dec 2026 35.500 呼叫(IBIT261228C00035500) 互动股票图 - 雅虎金融 英国",
+      "provider": "Argos OPUS-MT"
+    },
+    "8df16a4f57348f4d1b9e6e9db4d69569a89006117b62e1140ac54bdaf08d3171": {
+      "original": "Wall Street Billionaire Sees 25x Upside for SpaceX Stock",
+      "translated": "华尔街亿万富翁Sees 25x Upside for SpaceX Stock",
+      "provider": "Argos OPUS-MT"
+    },
+    "29512b0d04bc1bf7090e57d5396cb596b4d0d70cea4362dd75d1a2725f505086": {
+      "original": "QCOM Dec 2026 172.500 put (QCOM261231P00172500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "translated": "QCOM Dec 2026 172.500 pet (QCOM 261231P00172500) 互动股票图 - 雅虎财经 - 雅豪! 加拿大财经",
+      "provider": "Argos OPUS-MT"
+    },
+    "8797e5d6d36e0b8fc92a51901790a7255bd38d505ab3db7e99d900e06b5140fd": {
+      "original": "(DM8IB.NX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "translated": "(DM8IB.NX) 股价,新闻,引文与历史 - 雅虎!加拿大金融.",
+      "provider": "Argos OPUS-MT"
+    },
+    "d3207b491a9ab5e4b6b5b376bc304903fe7dfbaeef44c141f68e6c154ecbbc22": {
+      "original": "CAVA Apr 2027 70.000 put (CAVA270416P00070000) interactive stock chart - Yahoo Finance UK",
+      "translated": "CAVA Apr 2027 70000 pet (CAVA270416P00070000) 互动股票图 - Yahoo Financial UK",
+      "provider": "Argos OPUS-MT"
     }
   }
 }
